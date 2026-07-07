@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = castillian
+capital = 170
+
+0.1.1 = {
+	monarch = {
+		name = "Vic I"
+		dynasty = "of Vic"
+		adm = 1
+		dip = 6
+		mil = 2
+	}
+}

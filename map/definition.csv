@@ -1,0 +1,1217 @@
+province;red;green;blue;x;x
+1;245;38;0;Upsilon;x
+2;234;77;0;Tango;x
+3;223;116;0;Tommy;x
+4;212;155;0;Sextans;x
+5;201;194;0;Cetus;x
+6;190;233;0;Sigma;x
+7;179;16;1;Mercury;x
+8;168;55;1;Vega;x
+9;157;94;1;Virgo;x
+10;146;133;1;Soyuz;x
+11;135;172;1;William;x
+12;124;211;1;Beta;x
+13;113;250;1;Canis;x
+14;102;33;2;Centaurus;x
+15;91;72;2;Capricorn;x
+16;80;111;2;Nu;x
+17;69;150;2;Father;x
+18;58;189;2;Dog;x
+19;47;228;2;Phi;x
+20;36;11;3;Paris;x
+21;25;50;3;X-ray;x
+22;14;89;3;Elnath;x
+23;3;128;3;Tare;x
+24;248;166;3;Draco;x
+25;237;205;3;Cassiopeia;x
+26;226;244;3;Adam;x
+27;215;27;4;Pegasus;x
+28;204;66;4;Peter;x
+29;193;105;4;Achernar;x
+30;182;144;4;Aries;x
+31;171;183;4;Sugar;x
+32;160;222;4;Jerusalem;x
+33;149;5;5;Sirius;x
+34;138;44;5;Perseus;x
+35;127;83;5;Zulu;x
+36;116;122;5;Leo;x
+37;105;161;5;Eta;x
+38;94;200;5;Baker;x
+39;83;239;5;Regulus;x
+40;72;22;6;Alnitak;x
+41;61;61;6;Papa;x
+42;50;100;6;Henry;x
+43;39;139;6;Thomas;x
+44;28;178;6;Gamma;x
+45;17;217;6;Orion;x
+46;6;0;7;Delta;x
+47;251;38;7;Lincoln;x
+48;240;77;7;John;x
+49;229;116;7;Rigel;x
+50;218;155;7;Kilogramme;x
+51;207;194;7;Vela;x
+52;196;233;7;Denver;x
+53;185;16;8;Proton;x
+54;174;55;8;Baltimore;x
+55;163;94;8;Atlantis;x
+56;152;133;8;Spica;x
+57;141;172;8;Betelgeuse;x
+58;130;211;8;Flogger;x
+59;119;250;8;Boy;x
+60;108;33;9;Columbia;x
+61;97;72;9;Able;x
+62;86;111;9;Yoke;x
+63;75;150;9;Frogfoot;x
+64;64;189;9;Kilo;x
+65;53;228;9;Charles;x
+66;42;11;10;Alnilam;x
+67;31;50;10;Uncle;x
+68;20;89;10;Frank;x
+69;9;128;10;Jam;x
+70;254;166;10;Challenger;x
+71;243;205;10;Romeo;x
+72;232;244;10;Libra;x
+73;221;27;11;Paul;x
+74;210;66;11;Omicron;x
+75;199;105;11;Foxbat;x
+76;188;144;11;Discovery;x
+77;177;183;11;Zero;x
+78;166;222;11;David;x
+79;155;5;12;Dover;x
+80;144;44;12;Union;x
+81;133;83;12;Antares;x
+82;122;122;12;Boston;x
+83;111;161;12;Fox;x
+84;100;200;12;Roger;x
+85;89;239;12;Earth;x
+86;78;22;13;Polaris;x
+87;67;61;13;Mu;x
+88;56;100;13;Uranus;x
+89;45;139;13;Lambda;x
+90;34;178;13;Bravo;x
+91;23;217;13;Amsterdam;x
+92;12;0;14;Nora;x
+93;1;39;14;Edison;x
+94;246;77;14;Scorpio;x
+95;235;116;14;Bellatrix;x
+96;224;155;14;Sam;x
+97;213;194;14;Oslo;x
+98;202;233;14;Capella;x
+99;191;16;15;Hotel;x
+100;180;55;15;Fitter;x
+101;169;94;15;Phoenix;x
+102;158;133;15;Mira;x
+103;147;172;15;Bear;x
+104;136;211;15;Valencia;x
+105;125;250;15;Pisces;x
+106;114;33;16;Liverpool;x
+107;103;72;16;Zebra;x
+108;92;111;16;Rho;x
+109;81;150;16;Jig;x
+110;70;189;16;Lyra;x
+111;59;228;16;Love;x
+112;48;11;17;Neptune;x
+113;37;50;17;Xi;x
+114;26;89;17;Pi;x
+115;15;128;17;How;x
+116;4;167;17;Edward;x
+117;249;205;17;Queen;x
+118;238;244;17;Cygnus;x
+119;227;27;18;Zeta;x
+120;216;66;18;Uniform;x
+121;205;105;18;Crater;x
+122;194;144;18;Iota;x
+123;183;183;18;Santiago;x
+124;172;222;18;Xantippe;x
+125;161;5;19;Carina;x
+126;150;44;19;Procyon;x
+127;139;83;19;Blinder;x
+128;128;122;19;Oscar;x
+129;117;161;19;Chi;x
+130;106;200;19;Kappa;x
+131;95;239;19;Mars;x
+132;84;22;20;Deneb;x
+133;73;61;20;King;x
+134;62;100;20;Ocean;x
+135;51;139;20;Madagascar;x
+136;40;178;20;Casablanca;x
+137;29;217;20;Denmark;x
+138;18;0;21;Aldebaran;x
+139;7;39;21;Young;x
+140;252;77;21;Foxtrot;x
+141;241;116;21;India;x
+142;230;155;21;Mimosa;x
+143;219;194;21;Brewer;x
+144;208;233;21;Gemini;x
+145;197;16;22;Flanker;x
+146;186;55;22;Gallipoli;x
+147;175;94;22;Charlie;x
+148;164;133;22;Brother;x
+149;153;172;22;Ida;x
+150;142;211;22;Puppis;x
+151;131;250;22;Jupiter;x
+152;120;33;23;Italia;x
+153;109;72;23;Lepus;x
+154;98;111;23;New York;x
+155;87;150;23;Vostok;x
+156;76;189;23;Blackjack;x
+157;65;228;23;Pluto;x
+158;54;11;24;Endeavour;x
+159;43;50;24;Yorker;x
+160;32;89;24;Tripoli;x
+161;21;128;24;London;x
+162;10;167;24;Epsilon;x
+163;255;205;24;Upsala;x
+164;244;244;24;Zurich;x
+165;233;27;25;Pollux;x
+166;222;66;25;Sierra;x
+167;211;105;25;Aquila;x
+168;200;144;25;Mike;x
+169;189;183;25;Florida;x
+170;178;222;25;Vic;x
+171;167;5;26;Cosmos;x
+172;156;44;26;Taurus;x
+173;145;83;26;Venus;x
+174;134;122;26;Harry;x
+175;123;161;26;Eridanus;x
+176;112;200;26;Orange;x
+177;101;239;26;Hercules;x
+178;90;22;27;Chicago;x
+179;79;61;27;Saturn;x
+180;68;100;27;Psi;x
+181;57;139;27;Adams;x
+182;46;178;27;Echo;x
+183;35;217;27;Nuts;x
+184;24;0;28;Mary;x
+185;13;39;28;Golf;x
+186;2;78;28;Castor;x
+187;247;116;28;Fulcrum;x
+188;236;155;28;Victor;x
+189;225;194;28;Cancer;x
+190;214;233;28;Tau;x
+191;203;16;29;Tom;x
+192;192;55;29;Nan;x
+193;181;94;29;Apollo;x
+194;170;133;29;Sagittarius;x
+195;159;172;29;Hydra;x
+196;148;211;29;Quebec;x
+197;137;250;29;Raja Ampat;x
+198;126;33;30;Blue Ling;x
+199;115;72;30;Smelt;x
+200;104;111;30;Echo;x
+201;93;150;30;Thermocline;x
+202;82;189;30;Juba;x
+203;71;228;30;Lesser Siren;x
+204;60;11;31;Vanua Levu;x
+205;49;50;31;Fourhorn Sculpin;x
+206;38;89;31;Muskrat;x
+207;27;128;31;Trawler;x
+208;16;167;31;Hiva Oa;x
+209;5;206;31;Spoon;x
+210;250;244;31;River Otter;x
+211;239;27;32;Tokyo Rig;x
+212;228;66;32;Madeira;x
+213;217;105;32;Cheb;x
+214;206;144;32;Savaii;x
+215;195;183;32;Red Salamander;x
+216;184;222;32;Rotuma;x
+217;173;5;33;Lidar;x
+218;162;44;33;Nepean;x
+219;151;83;33;Cape Le Grand;x
+220;140;122;33;Ganges;x
+221;129;161;33;Mobula;x
+222;118;200;33;Kyushu;x
+223;107;239;33;Mississippi;x
+224;96;22;34;Tematangi;x
+225;85;61;34;Typhoon;x
+226;74;100;34;Funafuti;x
+227;63;139;34;Amphiuma;x
+228;52;178;34;Misty;x
+229;41;217;34;Yemaya;x
+230;30;0;35;Antipodes;x
+231;19;39;35;Coffinfish;x
+232;8;78;35;Rosette;x
+233;253;116;35;Hurricane;x
+234;242;155;35;Pollock;x
+235;231;194;35;Coral Bay;x
+236;220;233;35;Baffin;x
+237;209;16;36;Brook Trout;x
+238;198;55;36;Subbottom;x
+239;187;94;36;Guadalcanal;x
+240;176;133;36;Crystal;x
+241;165;172;36;Volga;x
+242;154;211;36;Toad;x
+243;143;250;36;Thevenard;x
+244;132;33;37;Poison Dart;x
+245;121;72;37;Tatakoto;x
+246;110;111;37;Brook;x
+247;99;150;37;Double Angler;x
+248;88;189;37;Catshark;x
+249;77;228;37;Macauley;x
+250;66;11;38;Barbados;x
+251;55;50;38;Prince Of Wales;x
+252;44;89;38;Caribbean;x
+253;33;128;38;Jamaica;x
+254;22;167;38;Cowfish;x
+255;11;206;38;Darter;x
+256;0;245;38;Viperfish;x
+257;245;27;39;Onslow;x
+258;234;66;39;Greenback;x
+259;223;105;39;Bonneville;x
+260;212;144;39;Tapajos;x
+261;201;183;39;Lanternfish;x
+262;190;222;39;Atbara;x
+263;179;5;40;Marquesas;x
+264;168;44;40;Plug;x
+265;157;83;40;Spring Salamander;x
+266;146;122;40;Chinook;x
+267;135;161;40;Cocos;x
+268;124;200;40;Tubenose Goby;x
+269;113;239;40;Shovelnose;x
+270;102;22;41;Junk;x
+271;91;61;41;Red Bluff;x
+272;80;100;41;Barracouta;x
+273;69;139;41;Lingcod;x
+274;58;178;41;Leopard Seal;x
+275;47;217;41;Coble;x
+276;36;0;42;Sea Lion;x
+277;25;39;42;Pacific Giant Salamander;x
+278;14;78;42;Rhone;x
+279;3;117;42;Wedgef Fish;x
+280;248;155;42;Cherry;x
+281;237;194;42;Badu;x
+282;226;233;42;Tide;x
+283;215;16;43;Ensatina;x
+284;204;55;43;Gullfoss;x
+285;193;94;43;Abyssopelagic;x
+286;182;133;43;Pacific;x
+287;171;172;43;Gulf;x
+288;160;211;43;Abyssal;x
+289;149;250;43;Frogfish;x
+290;138;33;44;Nile White;x
+291;127;72;44;Loch;x
+292;116;111;44;Seiche;x
+293;105;150;44;Worm Eel;x
+294;94;189;44;Tahiti;x
+295;83;228;44;Oilfish;x
+296;72;11;45;Dolphin;x
+297;61;50;45;Point Cloates;x
+298;50;89;45;Beaver;x
+299;39;128;45;Channel;x
+300;28;167;45;Bear Lake Sculpin;x
+301;17;206;45;Iwo Jima;x
+302;6;245;45;Fishing Cat;x
+303;251;27;46;Rapa;x
+304;240;66;46;Eelpout;x
+305;229;105;46;Mono;x
+306;218;144;46;Waterway;x
+307;207;183;46;Leatherjacket;x
+308;196;222;46;Nile Blue;x
+309;185;5;47;Aitutaki;x
+310;174;44;47;Rosefish;x
+311;163;83;47;Adriatic;x
+312;152;122;47;Kure;x
+313;141;161;47;Sixgill;x
+314;130;200;47;Stormy;x
+315;119;239;47;Milk Frog;x
+316;108;22;48;Tuamotu;x
+317;97;61;48;Kraken;x
+318;86;100;48;Peled;x
+319;75;139;48;Cruiser;x
+320;64;178;48;Lowendal;x
+321;53;217;48;Euphotic;x
+322;42;0;49;Futuna;x
+323;31;39;49;Neko Rig;x
+324;20;78;49;Tangaroa;x
+325;9;117;49;Seadevil;x
+326;254;155;49;Sidescan;x
+327;243;194;49;Elbe;x
+328;232;233;49;Atiu;x
+329;221;16;50;Atka;x
+330;210;55;50;Dwarf Siren;x
+331;199;94;50;Ocean;x
+332;188;133;50;Wallis;x
+333;177;172;50;Yukon;x
+334;166;211;50;Bowmouth;x
+335;155;250;50;Great White;x
+336;144;33;51;Ice Cap;x
+337;133;72;51;Capybara;x
+338;122;111;51;Recherche;x
+339;111;150;51;Barkentine;x
+340;100;189;51;Mangrove Snake;x
+341;89;228;51;Jarvis;x
+342;78;11;52;Saline;x
+343;67;50;52;Ontario;x
+344;56;89;52;Bulker;x
+345;45;128;52;Congo;x
+346;34;167;52;Walleye;x
+347;23;206;52;Penrhyn;x
+348;12;245;52;Spring Tide;x
+349;1;28;53;Dick Hartog;x
+350;246;66;53;Trunkfish;x
+351;235;105;53;Azimuth;x
+352;224;144;53;Cascade;x
+353;213;183;53;Cobalt;x
+354;202;222;53;Skiff;x
+355;191;5;54;New Ireland;x
+356;180;44;54;Trieste;x
+357;169;83;54;Weddell Seal;x
+358;158;122;54;Chukchi;x
+359;147;161;54;Container Ship;x
+360;136;200;54;El Nino;x
+361;125;239;54;Mola;x
+362;114;22;55;Dragonfish;x
+363;103;61;55;Lord Howe;x
+364;92;100;55;Ultramarine;x
+365;81;139;55;Fraser;x
+366;70;178;55;Snoek;x
+367;59;217;55;Polynya;x
+368;48;0;56;Scotia;x
+369;37;39;56;Observatory;x
+370;26;78;56;Depth;x
+371;15;117;56;Tikopia;x
+372;4;156;56;Antarctic;x
+373;249;194;56;Two Lined;x
+374;238;233;56;Fathom;x
+375;227;16;57;Slimy Salamander;x
+376;216;55;57;Nereus;x
+377;205;94;57;Huahine;x
+378;194;133;57;Glacier;x
+379;183;172;57;Indigo;x
+380;172;211;57;California Halibut;x
+381;161;250;57;Balkhash Perch;x
+382;150;33;58;Exmouth Gulf;x
+383;139;72;58;Conger;x
+384;128;111;58;Perch;x
+385;117;150;58;Buru;x
+386;106;189;58;Loch Ness;x
+387;95;228;58;Tutuila;x
+388;84;11;59;Ballyhoo;x
+389;73;50;59;Stargazer;x
+390;62;89;59;Missouri;x
+391;51;128;59;Pikeperch;x
+392;40;167;59;Oeno;x
+393;29;206;59;Bremer Bay;x
+394;18;245;59;Sail;x
+395;7;28;60;Deluge;x
+396;252;66;60;Volta;x
+397;241;105;60;Fakaofo;x
+398;230;144;60;King George Sound;x
+399;219;183;60;Jika Rig;x
+400;208;222;60;Salmo;x
+401;197;5;61;Captain;x
+402;186;44;61;Grotto Salamander;x
+403;175;83;61;Vistula;x
+404;164;122;61;Golden;x
+405;153;161;61;Crayfish Snake;x
+406;142;200;61;Keel;x
+407;131;239;61;Hermes;x
+408;120;22;62;Red Belly;x
+409;109;61;62;Abrolhos;x
+410;98;100;62;Bombina;x
+411;87;139;62;Brash;x
+412;76;178;62;Manihiki;x
+413;65;217;62;Negros;x
+414;54;0;63;Tentacled Snake;x
+415;43;39;63;Batfish;x
+416;32;78;63;Tobago;x
+417;21;117;63;Char;x
+418;10;156;63;White;x
+419;255;194;63;Destroyer;x
+420;244;233;63;Riffle Sculpin;x
+421;233;16;64;Apache;x
+422;222;55;64;Lau;x
+423;211;94;64;Scorpionfish;x
+424;200;133;64;Charybdis;x
+425;189;172;64;Rangiroa;x
+426;178;211;64;Numbfish;x
+427;167;250;64;Benthic;x
+428;156;33;65;Samar;x
+429;145;72;65;Hogchoker;x
+430;134;111;65;Drift;x
+431;123;150;65;Coxswain;x
+432;112;189;65;Kodiak;x
+433;101;228;65;Axolotl;x
+434;90;11;66;Arctic;x
+435;79;50;66;Malpelo;x
+436;68;89;66;Carnac;x
+437;57;128;66;Spaghetti Eel;x
+438;46;167;66;Tiber;x
+439;35;206;66;Kingman;x
+440;24;245;66;Slimy Sculpin;x
+441;13;28;67;Fen;x
+442;2;67;67;Zephyr;x
+443;247;105;67;Wellesley;x
+444;236;144;67;River;x
+445;225;183;67;Gambier;x
+446;214;222;67;Green Frog;x
+447;203;5;68;Omul;x
+448;192;44;68;Yawl;x
+449;181;83;68;Bat Ray;x
+450;170;122;68;Sebastes;x
+451;159;161;68;Dinder;x
+452;148;200;68;Leftvent;x
+453;137;239;68;Snapping Turtle;x
+454;126;22;69;Okhotsk;x
+455;115;61;69;Mami Wata;x
+456;104;100;69;Mariner;x
+457;93;139;69;Log;x
+458;82;178;69;Bellingshausen;x
+459;71;217;69;Ob;x
+460;60;0;70;Tusk;x
+461;49;39;70;Natterjack;x
+462;38;78;70;Harbor;x
+463;27;117;70;Lemon;x
+464;16;156;70;Sea Toad;x
+465;5;195;70;Spate;x
+466;250;233;70;Abyss;x
+467;239;16;71;Hydrophis;x
+468;228;55;71;Dugong;x
+469;217;94;71;Spoonhead Sculpin;x
+470;206;133;71;Leviathan;x
+471;195;172;71;Sailor;x
+472;184;211;71;Cunene;x
+473;173;250;71;Profiler;x
+474;162;33;72;Turquoise;x
+475;151;72;72;Kiribati;x
+476;140;111;72;Mantella;x
+477;129;150;72;Bering;x
+478;118;189;72;Nile;x
+479;107;228;72;Dusky Salamander;x
+480;96;11;73;Humpback Angler;x
+481;85;50;73;Huron;x
+482;74;89;73;Ran;x
+483;63;128;73;Inconnu;x
+484;52;167;73;Loch Lomond;x
+485;41;206;73;Mast;x
+486;30;245;73;Barrow;x
+487;19;28;74;Loire;x
+488;8;67;74;Jetty;x
+489;253;105;74;Muskie;x
+490;242;144;74;Meridian;x
+491;231;183;74;Slider;x
+492;220;222;74;Sharptail Mola;x
+493;209;5;75;Monkey Mia;x
+494;198;44;75;Rockfish;x
+495;187;83;75;Atlantic Halibut;x
+496;176;122;75;Hoodwinker Sunfish;x
+497;165;161;75;Flying Fish;x
+498;154;200;75;Selkie;x
+499;143;239;75;Bernier;x
+500;132;22;76;Longitude;x
+501;121;61;76;Pacific Halibut;x
+502;110;100;76;Rhine;x
+503;99;139;76;Greenland Halibut;x
+504;88;178;76;Quartermaster;x
+505;77;217;76;Mackerel;x
+506;66;0;77;Anaa;x
+507;55;39;77;Benue;x
+508;44;78;77;Basking;x
+509;33;117;77;Jurua;x
+510;22;156;77;Handfish;x
+511;11;195;77;Pratas;x
+512;0;234;77;Sounder;x
+513;245;16;78;Eyre;x
+514;234;55;78;Flores;x
+515;223;94;78;Torpedo Ray;x
+516;212;133;78;Clear;x
+517;201;172;78;Doctorfish;x
+518;190;211;78;Gyre;x
+519;179;250;78;Cod;x
+520;168;33;79;Seram;x
+521;157;72;79;Ray;x
+522;146;111;79;Golden Redfish;x
+523;135;150;79;Triton;x
+524;124;189;79;Grayling;x
+525;113;228;79;Torrent Salamander;x
+526;102;11;80;Pelsaert;x
+527;91;50;80;Barge;x
+528;80;89;80;Dab;x
+529;69;128;80;Pearleye;x
+530;58;167;80;Monsoon;x
+531;47;206;80;Salt;x
+532;36;245;80;Course;x
+533;25;28;81;Goby;x
+534;14;67;81;Slender Mola;x
+535;3;106;81;Andaman;x
+536;248;144;81;Cape Arid;x
+537;237;183;81;Shoal;x
+538;226;222;81;Nihoa;x
+539;215;5;82;Tasman;x
+540;204;44;82;Marine Toad;x
+541;193;83;82;Sounding;x
+542;182;122;82;Flying Frog;x
+543;171;161;82;Porcupinefish;x
+544;160;200;82;Aphotic;x
+545;149;239;82;St Peter;x
+546;138;22;83;Norwegian;x
+547;127;61;83;Epipelagic;x
+548;116;100;83;Indus;x
+549;105;139;83;Pseudotriton;x
+550;94;178;83;Aruba;x
+551;83;217;83;Lugger;x
+552;72;0;84;Water Vole;x
+553;61;39;84;Galapagos;x
+554;50;78;84;Trimaran;x
+555;39;117;84;Guitarfish;x
+556;28;156;84;Tube Eye;x
+557;17;195;84;Waterdog;x
+558;6;234;84;Caravel;x
+559;251;16;85;Water Python;x
+560;240;55;85;Yonaguni;x
+561;229;94;85;Gale;x
+562;218;133;85;Lure;x
+563;207;172;85;Sable;x
+564;196;211;85;Mud Salamander;x
+565;185;250;85;Ishigaki;x
+566;174;33;86;Spring Peeper;x
+567;163;72;86;Smooth Newt;x
+568;152;111;86;Pangani;x
+569;141;150;86;Windermere;x
+570;130;189;86;Hippopotamus;x
+571;119;228;86;Teraina;x
+572;108;11;87;Angel;x
+573;97;50;87;Marsh;x
+574;86;89;87;Desmognathus;x
+575;75;128;87;Blueback;x
+576;64;167;87;Drop Shot;x
+577;53;206;87;Turtle;x
+578;42;245;87;Penguin;x
+579;31;28;88;Grass Pickerel;x
+580;20;67;88;Limpopo;x
+581;9;106;88;Glass Frog;x
+582;254;144;88;Swimbait;x
+583;243;183;88;Coral;x
+584;232;222;88;Salton;x
+585;221;5;89;Rosemary;x
+586;210;44;89;Benthos;x
+587;199;83;89;Cane Toad;x
+588;188;122;89;Bora Bora;x
+589;177;161;89;Shad;x
+590;166;200;89;Geraldton;x
+591;155;239;89;Groote;x
+592;144;22;90;Sado;x
+593;133;61;90;Yellow Anaconda;x
+594;122;100;90;Lenok;x
+595;111;139;90;Unalaska;x
+596;100;178;90;Rishiri;x
+597;89;217;90;Vancouver;x
+598;78;0;91;Amazon;x
+599;67;39;91;Calve;x
+600;56;78;91;Nuku Hiva;x
+601;45;117;91;Sulu;x
+602;34;156;91;Deepwater Redfish;x
+603;23;195;91;Japan;x
+604;12;234;91;Australs;x
+605;1;17;92;Tuvalu;x
+606;246;55;92;Ribbon;x
+607;235;94;92;Taravai;x
+608;224;133;92;Necturus;x
+609;213;172;92;Cetus;x
+610;202;211;92;Pearson;x
+611;191;250;92;Dead;x
+612;180;33;93;Fatu Hiva;x
+613;169;72;93;Chain Pickerel;x
+614;158;111;93;Alboran;x
+615;147;150;93;Snake;x
+616;136;189;93;Poruma;x
+617;125;228;93;Nautile;x
+618;114;11;94;Yellowstone;x
+619;103;50;94;Bathyscaphe;x
+620;92;89;94;Idaho Giant;x
+621;81;128;94;Iceberg;x
+622;70;167;94;Zebrafish;x
+623;59;206;94;Hawksbill;x
+624;48;245;94;Hydrophone;x
+625;37;28;95;Prickly Sculpin;x
+626;26;67;95;Reefer;x
+627;15;106;95;Swallower;x
+628;4;145;95;Dory;x
+629;249;183;95;Electric Ray;x
+630;238;222;95;Sawfish;x
+631;227;5;96;Shasta;x
+632;216;44;96;Poseidon;x
+633;205;83;96;Balls Pyramid;x
+634;194;122;96;Arafura;x
+635;183;161;96;Manta;x
+636;172;200;96;Frigate;x
+637;161;239;96;Kangaroo Island;x
+638;150;22;97;Clipperton;x
+639;139;61;97;Steep Point;x
+640;128;100;97;Growler;x
+641;117;139;97;Conveyor;x
+642;106;178;97;Curtis;x
+643;95;217;97;Paraguay;x
+644;84;0;98;Spadefoot;x
+645;73;39;98;Raoul;x
+646;62;78;98;Tonguefish;x
+647;51;117;98;Buoy;x
+648;40;156;98;Halocline;x
+649;29;195;98;Soft Plastic;x
+650;18;234;98;Ural;x
+651;7;17;99;Eclipse;x
+652;252;55;99;Tennessee;x
+653;241;94;99;Vendace;x
+654;230;133;99;Trinidad;x
+655;219;172;99;Bahamas;x
+656;208;211;99;Chatham;x
+657;197;250;99;Pilchard;x
+658;186;33;100;Otter;x
+659;175;72;100;Biak;x
+660;164;111;100;Binnacle;x
+661;153;150;100;Aral;x
+662;142;189;100;Littoral;x
+663;131;228;100;Yakushima;x
+664;120;11;101;Cascade Torrent;x
+665;109;50;101;Hao;x
+666;98;89;101;Maro;x
+667;87;128;101;Weever;x
+668;76;167;101;Goosefish;x
+669;65;206;101;Crabeater;x
+670;54;245;101;Storm;x
+671;43;28;102;Wolf Fish;x
+672;32;67;102;Boa;x
+673;21;106;102;Ningaloo;x
+674;10;145;102;Monkfish;x
+675;255;183;102;Mer;x
+676;244;222;102;Port;x
+677;233;5;103;Spout;x
+678;222;44;103;Float;x
+679;211;83;103;Arctic Char;x
+680;200;122;103;Magdalena;x
+681;189;161;103;Kiritimati;x
+682;178;200;103;Sao Francisco;x
+683;167;239;103;Pycnocline;x
+684;156;22;104;Swell;x
+685;145;61;104;Dogfish;x
+686;134;100;104;Palmyra;x
+687;123;139;104;Tranquil;x
+688;112;178;104;Sakhalin;x
+689;101;217;104;Westslope;x
+690;90;0;105;Kelp;x
+691;79;39;105;Honshu;x
+692;68;78;105;Esperance;x
+693;57;117;105;Clearnose;x
+694;46;156;105;Velvetfish;x
+695;35;195;105;Flatback;x
+696;24;234;105;Norfolk;x
+697;13;17;106;Iguazu;x
+698;2;56;106;Euphrates;x
+699;247;94;106;Whale Shark;x
+700;236;133;106;Shabelle;x
+701;225;172;106;Pink;x
+702;214;211;106;Henderson;x
+703;203;250;106;Lane;x
+704;192;33;107;Okinotorishima;x
+705;181;72;107;St Lawrence;x
+706;170;111;107;Eel;x
+707;159;150;107;Surge;x
+708;148;189;107;Redfin Pickerel;x
+709;137;228;107;Enderby;x
+710;126;11;108;Amphitrite;x
+711;115;50;108;Mangaia;x
+712;104;89;108;Revillagigedo;x
+713;93;128;108;Ribaldo;x
+714;82;167;108;Caspian;x
+715;71;206;108;One Toed Amphiuma;x
+716;60;245;108;Seal;x
+717;49;28;109;Bermuda;x
+718;38;67;109;Crocodile Newt;x
+719;27;106;109;Bighead Goby;x
+720;16;145;109;Crankbait;x
+721;5;184;109;Stream;x
+722;250;222;109;Shikoku;x
+723;239;5;110;Spinnerbait;x
+724;228;44;110;Cottonmouth;x
+725;217;83;110;Tigris;x
+726;206;122;110;Fairway;x
+727;195;161;110;Rapa Nui;x
+728;184;200;110;Fjord;x
+729;173;239;110;Francois Peron;x
+730;162;22;111;La Nina;x
+731;151;61;111;Schooner;x
+732;140;100;111;Rockling;x
+733;129;139;111;Davis;x
+734;118;178;111;Atlantic;x
+735;107;217;111;Liner;x
+736;96;0;112;Varanus;x
+737;85;39;112;Hooded Seal;x
+738;74;78;112;Celebes;x
+739;63;117;112;AUV;x
+740;52;156;112;Bounty;x
+741;41;195;112;Pelamis;x
+742;30;234;112;Tikehau;x
+743;19;17;113;Marbled Newt;x
+744;8;56;113;Equator;x
+745;253;94;113;Pribilof;x
+746;242;133;113;Kelpie;x
+747;231;172;113;Tyrrhenian;x
+748;220;211;113;Rat;x
+749;209;250;113;Alligator Snapping;x
+750;198;33;114;Rudder;x
+751;187;72;114;Nereid;x
+752;176;111;114;Makira;x
+753;165;150;114;Painted;x
+754;154;189;114;Blue;x
+755;143;228;114;Tang;x
+756;132;11;115;Harp Seal;x
+757;121;50;115;Buffalo Sculpin;x
+758;110;89;115;Tongatapu;x
+759;99;128;115;Juan Fernandez;x
+760;88;167;115;Stingray;x
+761;77;206;115;Waterfall;x
+762;66;245;115;Latitude;x
+763;55;28;116;Manatee;x
+764;44;67;116;Wandering Salamander;x
+765;33;106;116;Siberian Taimen;x
+766;22;145;116;Foam;x
+767;11;184;116;Hydra;x
+768;0;223;116;Walrus;x
+769;245;5;117;Japanese Giant Salamander;x
+770;234;44;117;Sloop;x
+771;223;83;117;Midwife;x
+772;212;122;117;Olokun;x
+773;201;161;117;Wallabi;x
+774;190;200;117;Whiting;x
+775;179;239;117;Garda;x
+776;168;22;118;Yellow;x
+777;157;61;118;Green Anaconda;x
+778;146;100;118;Hook;x
+779;135;139;118;Oceanic;x
+780;124;178;118;Olive Ridley;x
+781;113;217;118;Acadian Redfish;x
+782;102;0;119;Red;x
+783;91;39;119;Niagara;x
+784;80;78;119;Megamouth;x
+785;69;117;119;Don;x
+786;58;156;119;Hadal;x
+787;47;195;119;Yellow Perch;x
+788;36;234;119;Stoplight;x
+789;25;17;120;Jighead;x
+790;14;56;120;Rakali;x
+791;3;95;120;Pukapuka;x
+792;248;133;120;Galley;x
+793;237;172;120;Lifou;x
+794;226;211;120;Heading;x
+795;215;250;120;Potomac;x
+796;204;33;121;Sunfish;x
+797;193;72;121;Kokanee;x
+798;182;111;121;Pitt;x
+799;171;150;121;Beaufort;x
+800;160;189;121;Mojo;x
+801;149;228;121;Rio Grande;x
+802;138;11;122;Vavau;x
+803;127;50;122;Thornyhead;x
+804;116;89;122;Indian;x
+805;105;128;122;Alpine Newt;x
+806;94;167;122;Galatea;x
+807;83;206;122;Shorthorn Sculpin;x
+808;72;245;122;Plaice;x
+809;61;28;123;Rufiji;x
+810;50;67;123;Felucca;x
+811;39;106;123;ROV;x
+812;28;145;123;Moray;x
+813;17;184;123;Mudpuppy;x
+814;6;223;123;Albany;x
+815;251;5;124;Columbia;x
+816;240;44;124;Net;x
+817;229;83;124;Brig;x
+818;218;122;124;Marotiri;x
+819;207;161;124;Victoria;x
+820;196;200;124;Lapis;x
+821;185;239;124;Masig;x
+822;174;22;125;Garden Eel;x
+823;163;61;125;Ua Pou;x
+824;152;100;125;Shark;x
+825;141;139;125;Python;x
+826;130;178;125;Thornback;x
+827;119;217;125;Uboat;x
+828;108;0;126;Sargasso;x
+829;97;39;126;Creek;x
+830;86;78;126;Fanfin;x
+831;75;117;126;Foxtrot;x
+832;64;156;126;Fangatau;x
+833;53;195;126;Bow;x
+834;42;234;126;Tethys;x
+835;31;17;127;Flinders;x
+836;20;56;127;Investigator;x
+837;9;95;127;Orca;x
+838;254;133;127;Bait;x
+839;243;172;127;Commander;x
+840;232;211;127;Sevengill;x
+841;221;250;127;Masu;x
+842;210;33;128;Saugeye;x
+843;199;72;128;Manihi;x
+844;188;111;128;Mere;x
+845;177;150;128;Rurutu;x
+846;166;189;128;Submarine;x
+847;155;228;128;Darling;x
+848;144;11;129;Sea Snake;x
+849;133;50;129;Marina;x
+850;122;89;129;Rarotonga;x
+851;111;128;129;Garter;x
+852;100;167;129;Drifter;x
+853;89;206;129;Neritic;x
+854;78;245;129;Ouvea;x
+855;67;28;130;Grenada;x
+856;56;67;130;Briny;x
+857;45;106;130;Cuba;x
+858;34;145;130;Kermadec;x
+859;23;184;130;Nukutavake;x
+860;12;223;130;Orange;x
+861;1;6;131;Bayou;x
+862;246;44;131;Tureia;x
+863;235;83;131;Reao;x
+864;224;122;131;Helm;x
+865;213;161;131;Teal;x
+866;202;200;131;Oasis;x
+867;191;239;131;Spray;x
+868;180;22;132;Negro;x
+869;169;61;132;Pelagic;x
+870;158;100;132;Wacky Rig;x
+871;147;139;132;Kuril;x
+872;136;178;132;Lihou;x
+873;125;217;132;Garden;x
+874;114;0;133;Leopard Frog;x
+875;103;39;133;Wolftrap;x
+876;92;78;133;Mirror;x
+877;81;117;133;Glider;x
+878;70;156;133;Boxfish;x
+879;59;195;133;Hellbender;x
+880;48;234;133;Silverside;x
+881;37;17;134;Auckland;x
+882;26;56;134;Buccaneer;x
+883;15;95;134;Kanaloa;x
+884;4;134;134;Nanumea;x
+885;249;172;134;Brigantine;x
+886;238;211;134;Tanegashima;x
+887;227;250;134;Loosejaw;x
+888;216;33;135;Puerto Rico;x
+889;205;72;135;Photic;x
+890;194;111;135;Barreleye;x
+891;183;150;135;Unimak;x
+892;172;189;135;Abaiang;x
+893;161;228;135;Nukufetau;x
+894;150;11;136;Irrawaddy;x
+895;139;50;136;Azure;x
+896;128;89;136;Anchor;x
+897;117;128;136;Mako;x
+898;106;167;136;Needlefish;x
+899;95;206;136;Cebu;x
+900;84;245;136;Trout;x
+901;73;28;137;Amphidromic;x
+902;62;67;137;Floe;x
+903;51;106;137;Puffer;x
+904;40;145;137;Herring;x
+905;29;184;137;Saltmarsh;x
+906;18;223;137;Cooter;x
+907;7;6;138;Nuyts;x
+908;252;44;138;Halfbeak;x
+909;241;83;138;Navy;x
+910;230;122;138;Compass;x
+911;219;161;138;Mir;x
+912;208;200;138;Unicornfish;x
+913;197;239;138;Sawshark;x
+914;186;22;139;Carnarvon;x
+915;175;61;139;Loggerhead;x
+916;164;100;139;Carrier;x
+917;153;139;139;Cave Salamander;x
+918;142;178;139;Saury;x
+919;131;217;139;Escolar;x
+920;120;0;140;Campbell;x
+921;109;39;140;Sunapee;x
+922;98;78;140;Telescope Fish;x
+923;87;117;140;Long;x
+924;76;156;140;Sauger;x
+925;65;195;140;Green Turtle;x
+926;54;234;140;Olm;x
+927;43;17;141;Menhaden;x
+928;32;56;141;Seal Salamander;x
+929;21;95;141;Terrapin;x
+930;10;134;141;Calm;x
+931;255;172;141;Water Moccasin;x
+932;244;211;141;Dhow;x
+933;233;250;141;Senegal;x
+934;222;33;142;Ross Seal;x
+935;211;72;142;Attu;x
+936;200;111;142;Corsair;x
+937;189;150;142;Mornington;x
+938;178;189;142;Reef;x
+939;167;228;142;Aegir;x
+940;156;11;143;Leyte;x
+941;145;50;143;Fire Salamander;x
+942;134;89;143;Gondola;x
+943;123;128;143;Texas Blind;x
+944;112;167;143;Radar;x
+945;101;206;143;Redfish;x
+946;90;245;143;Erie;x
+947;79;28;144;Firefish;x
+948;68;67;144;Gharial;x
+949;57;106;144;Ruffe;x
+950;46;145;144;Hadopelagic;x
+951;35;184;144;Maupiti;x
+952;24;223;144;Raft;x
+953;13;6;145;Gliding Frog;x
+954;2;45;145;Black Seadevil;x
+955;247;83;145;Haapai;x
+956;236;122;145;Horizon;x
+957;225;161;145;Marion;x
+958;214;200;145;Round Goby;x
+959;203;239;145;Turbot;x
+960;192;22;146;Newt;x
+961;181;61;146;Superior;x
+962;170;100;146;Football Fish;x
+963;159;139;146;Catamaran;x
+964;148;178;146;Tanker;x
+965;137;217;146;Ferry;x
+966;126;0;147;Anaconda;x
+967;115;39;147;Diamondback;x
+968;104;78;147;Barndoor;x
+969;93;117;147;Raivavae;x
+970;82;156;147;Dolly Varden;x
+971;71;195;147;Weddell;x
+972;60;234;147;Dampier;x
+973;49;17;148;Sheefish;x
+974;38;56;148;Sakhalin Taimen;x
+975;27;95;148;Cyclone;x
+976;16;134;148;Alpine Salamander;x
+977;5;173;148;Mangareva;x
+978;250;211;148;Cryptobranchus;x
+979;239;250;148;Snake Eel;x
+980;228;33;149;Tartane;x
+981;217;72;149;Scylla;x
+982;206;111;149;Black;x
+983;195;150;149;Maracaibo;x
+984;184;189;149;Mora;x
+985;173;228;149;Miyako;x
+986;162;11;150;Amundsen;x
+987;151;50;150;Hake;x
+988;140;89;150;Maelstrom;x
+989;129;128;150;Sandeel;x
+990;118;167;150;St Francis;x
+991;107;206;150;Brackish;x
+992;96;245;150;Mermaid;x
+993;85;28;151;Nunivak;x
+994;74;67;151;Torrent;x
+995;63;106;151;Tarawa;x
+996;52;145;151;Winter;x
+997;41;184;151;Seaman;x
+998;30;223;151;Howland;x
+999;19;6;152;Hudson;x
+1000;8;45;152;Amago;x
+1001;253;83;152;Ionian;x
+1002;242;122;152;Corvette;x
+1003;231;161;152;Wake;x
+1004;220;200;152;Fire Belly;x
+1005;209;239;152;Danube;x
+1006;198;22;153;Foggy;x
+1007;187;61;153;Drakkar;x
+1008;176;100;153;Chinese Giant Salamander;x
+1009;165;139;153;Palmate Newt;x
+1010;154;178;153;Njord;x
+1011;143;217;153;Muiron;x
+1012;132;0;154;Brook Salamander;x
+1013;121;39;154;Blue Shark;x
+1014;110;78;154;Baltic;x
+1015;99;117;154;Sextant;x
+1016;88;156;154;Hammerhead;x
+1017;77;195;154;Huchen;x
+1018;66;234;154;Longship;x
+1019;55;17;155;Okinawa;x
+1020;44;56;155;California Golden;x
+1021;33;95;155;Pickerel Frog;x
+1022;22;134;155;Caspian Seal;x
+1023;11;173;155;Kangaroo;x
+1024;0;212;155;Marutea;x
+1025;245;250;155;Malawi;x
+1026;234;33;156;Bog;x
+1027;223;72;156;Twilight Cove;x
+1028;212;111;156;California Sea Lion;x
+1029;201;150;156;Greater Siren;x
+1030;190;189;156;Island;x
+1031;179;228;156;Erub;x
+1032;168;11;157;Giant Otter;x
+1033;157;50;157;Steller Sea Lion;x
+1034;146;89;157;Tarn;x
+1035;135;128;157;Reservoir;x
+1036;124;167;157;Haddock;x
+1037;113;206;157;Lake Sculpin;x
+1038;102;245;157;Battleship;x
+1039;91;28;158;Barents;x
+1040;80;67;158;Sole;x
+1041;69;106;158;Nautilus;x
+1042;58;145;158;Maggiore;x
+1043;47;184;158;Murray;x
+1044;36;223;158;Rattail;x
+1045;25;6;159;Matamata;x
+1046;14;45;159;Ohio;x
+1047;3;84;159;Espiritu Santo;x
+1048;248;122;159;Ocean Perch;x
+1049;237;161;159;Serene;x
+1050;226;200;159;Freighter;x
+1051;215;239;159;Box Turtle;x
+1052;204;22;160;Amami;x
+1053;193;61;160;Waypoint;x
+1054;182;100;160;Prickleback;x
+1055;171;139;160;Hydro;x
+1056;160;178;160;Siren;x
+1057;149;217;160;Nav;x
+1058;138;0;161;Squall;x
+1059;127;39;161;Galilee;x
+1060;116;78;161;Ogasawara;x
+1061;105;117;161;Jiaolong;x
+1062;94;156;161;Hatchetfish;x
+1063;83;195;161;Chatterbait;x
+1064;72;234;161;Curacao;x
+1065;61;17;162;Bosun;x
+1066;50;56;162;Delaware;x
+1067;39;95;162;Cook;x
+1068;28;134;162;North West Cape;x
+1069;17;173;162;Ross;x
+1070;6;212;162;Marinus;x
+1071;251;250;162;Bireme;x
+1072;240;33;163;Garfish;x
+1073;229;72;163;Bull;x
+1074;218;111;163;Pygmy Hippo;x
+1075;207;150;163;Montebello;x
+1076;196;189;163;Michigan;x
+1077;185;228;163;Tiger Muskie;x
+1078;174;11;164;Mediterranean;x
+1079;163;50;164;Houndshark;x
+1080;152;89;164;Crocodile;x
+1081;141;128;164;Coypu;x
+1082;130;167;164;Ducie;x
+1083;119;206;164;Alligator;x
+1084;108;245;164;Tabuaeran;x
+1085;97;28;165;Mindanao;x
+1086;86;67;165;Ebb;x
+1087;75;106;165;Lagoon;x
+1088;64;145;165;Lugano;x
+1089;53;184;165;Ligurian;x
+1090;42;223;165;Red Eyed Treefrog;x
+1091;31;6;166;Dorre;x
+1092;20;45;166;Helmsman;x
+1093;9;84;166;Paracel;x
+1094;254;122;166;Kalbarri;x
+1095;243;161;166;Fur Seal;x
+1096;232;200;166;Tonga;x
+1097;221;239;166;Niger;x
+1098;210;22;167;Sound;x
+1099;199;61;167;Fakarava;x
+1100;188;100;167;Topwater;x
+1101;177;139;167;Fresh;x
+1102;166;178;167;Bull Trout;x
+1103;155;217;167;Filefish;x
+1104;144;0;168;Garlic Toad;x
+1105;133;39;168;Pitcairn;x
+1106;122;78;168;Sardine;x
+1107;111;117;168;Svalbard;x
+1108;100;156;168;Cyan;x
+1109;89;195;168;Whaler;x
+1110;78;234;168;Three Kings;x
+1111;67;17;169;Caicos;x
+1112;56;56;169;Waxy Monkey Treefrog;x
+1113;45;95;169;Kayak;x
+1114;34;134;169;Titicaca;x
+1115;23;173;169;Witch;x
+1116;12;212;169;Greenland;x
+1117;1;251;169;Efate;x
+1118;246;33;170;Vortex;x
+1119;235;72;170;Orinoco;x
+1120;224;111;170;Tug;x
+1121;213;150;170;Morane;x
+1122;202;189;170;Grenadier;x
+1123;191;228;170;Margarita;x
+1124;180;11;171;Tanganyika;x
+1125;169;50;171;Flounder;x
+1126;158;89;171;Ripple;x
+1127;147;128;171;Gardner;x
+1128;136;167;171;Colorado;x
+1129;125;206;171;Great Crested Newt;x
+1130;114;245;171;Horn;x
+1131;103;28;172;Yenisei;x
+1132;92;67;172;Tiger;x
+1133;81;106;172;Kraits;x
+1134;70;145;172;Oceanus;x
+1135;59;184;172;Buzzbait;x
+1136;48;223;172;Beacon;x
+1137;37;6;173;Salvelinus;x
+1138;26;45;173;Quinquereme;x
+1139;15;84;173;Semidiurnal;x
+1140;4;123;173;Bristlemouth;x
+1141;249;161;173;Chum;x
+1142;238;200;173;Alewife;x
+1143;227;239;173;Quay;x
+1144;216;22;174;Canoe;x
+1145;205;61;174;Hokkaido;x
+1146;194;100;174;Longline;x
+1147;183;139;174;Coastrange Sculpin;x
+1148;172;178;174;Clipper;x
+1149;161;217;174;Arboreal Salamander;x
+1150;150;0;175;Lena;x
+1151;139;39;175;Banaba;x
+1152;128;78;175;Estuary;x
+1153;117;117;175;Waspfish;x
+1154;106;156;175;Fly;x
+1155;95;195;175;Capelin;x
+1156;84;234;175;Gnaraloo;x
+1157;73;17;176;Shag;x
+1158;62;56;176;Burbot;x
+1159;51;95;176;Requiem;x
+1160;40;134;176;Saltwater Croc;x
+1161;29;173;176;Map Turtle;x
+1162;18;212;176;Breaker;x
+1163;7;251;176;Gunnel;x
+1164;252;33;177;Mist;x
+1165;241;72;177;Grey Seal;x
+1166;230;111;177;Multibeam;x
+1167;219;150;177;Zigzag;x
+1168;208;189;177;Lake Trout;x
+1169;197;228;177;Geneva;x
+1170;186;11;178;Newfoundland;x
+1171;175;50;178;Polar Bear;x
+1172;164;89;178;Trireme;x
+1173;153;128;178;Zambezi;x
+1174;142;167;178;Prowfish;x
+1175;131;206;178;Devil Ray;x
+1176;120;245;178;Pirogue;x
+1177;109;28;179;Thursday;x
+1178;98;67;179;Iriomote;x
+1179;87;106;179;Dirk Hartog;x
+1180;76;145;179;Okeechobee;x
+1181;65;184;179;Disphotic;x
+1182;54;223;179;Ellesmere;x
+1183;43;6;180;Delta;x
+1184;32;45;180;Mullet;x
+1185;21;84;180;Bore;x
+1186;10;123;180;Logperch;x
+1187;255;161;180;Ling;x
+1188;244;200;180;Clouded Salamander;x
+1189;233;239;180;Anchovy;x
+1190;222;22;181;Molucca;x
+1191;211;61;181;Amanu;x
+1192;200;100;181;Kara;x
+1193;189;139;181;Como;x
+1194;178;178;181;Goblin;x
+1195;167;217;181;Dnieper;x
+1196;156;0;182;Cutthroat;x
+1197;145;39;182;Bougainville;x
+1198;134;78;182;Leatherback;x
+1199;123;117;182;Gyrinophilus;x
+1200;112;156;182;Nutria;x
+1201;101;195;182;Houtman Abrolhos;x
+1202;90;234;182;Tocantins;x
+1203;79;17;183;Eurycea;x
+1204;68;56;183;Dreamer;x
+1205;57;95;183;Punt;x
+1206;46;134;183;Chart;x
+1207;35;173;183;Marcus;x
+1208;24;212;183;Biwa;x
+1209;13;251;183;Rainbow;x
+1210;2;34;184;Mesopelagic;x
+1211;247;72;184;Zander;x
+1212;236;111;184;Knot;x
+1213;225;150;184;Gun;x
+1214;214;189;184;Ozark Hellbender;x
+1215;203;228;184;Rebun;x
+1216;192;11;185;Churchill;x

@@ -1,0 +1,18 @@
+#179 - Saturn
+
+culture = castillian
+religion = sunni
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 3
+trade_goods = naval_supplies
+capital = "Saturn"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGY
+	controller = QGY
+	add_core = QGY
+}

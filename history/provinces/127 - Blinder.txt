@@ -1,0 +1,18 @@
+#127 - Blinder
+
+culture = english
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 4
+trade_goods = naval_supplies
+capital = "Blinder"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEY
+	controller = QEY
+	add_core = QEY
+}

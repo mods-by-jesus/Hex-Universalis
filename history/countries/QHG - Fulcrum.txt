@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = andalucian
+capital = 187
+
+0.1.1 = {
+	monarch = {
+		name = "Fulcrum I"
+		dynasty = "of Fulcrum"
+		adm = 6
+		dip = 3
+		mil = 3
+	}
+}

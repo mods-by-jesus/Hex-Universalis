@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = saxon
+capital = 175
+
+0.1.1 = {
+	monarch = {
+		name = "Eridanus I"
+		dynasty = "of Eridanus"
+		adm = 3
+		dip = 1
+		mil = 3
+	}
+}

@@ -1,0 +1,18 @@
+#154 - New York
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 5
+trade_goods = grain
+capital = "New York"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFZ
+	controller = QFZ
+	add_core = QFZ
+}

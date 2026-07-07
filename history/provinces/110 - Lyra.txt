@@ -1,0 +1,18 @@
+#110 - Lyra
+
+culture = prussian
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 2
+trade_goods = cloth
+capital = "Lyra"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEH
+	controller = QEH
+	add_core = QEH
+}

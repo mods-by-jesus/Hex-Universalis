@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = castillian
+capital = 53
+
+0.1.1 = {
+	monarch = {
+		name = "Proton I"
+		dynasty = "of Proton"
+		adm = 2
+		dip = 1
+		mil = 2
+	}
+}

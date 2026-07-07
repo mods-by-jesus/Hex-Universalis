@@ -1,0 +1,18 @@
+#85 - Earth
+
+culture = andalucian
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 3
+trade_goods = wine
+capital = "Earth"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDI
+	controller = QDI
+	add_core = QDI
+}

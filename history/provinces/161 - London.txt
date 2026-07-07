@@ -1,0 +1,18 @@
+#161 - London
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 5
+trade_goods = cloth
+capital = "London"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGG
+	controller = QGG
+	add_core = QGG
+}

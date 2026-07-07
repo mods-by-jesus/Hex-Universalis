@@ -1,0 +1,5 @@
+# Minimal lake mesh: the water FX object needs at least one entry.
+lake = {
+	triangle_strip = { 10 10 30 10 10 30 30 30 }
+	height = 0
+}

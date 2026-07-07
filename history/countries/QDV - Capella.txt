@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = saxon
+capital = 98
+
+0.1.1 = {
+	monarch = {
+		name = "Capella I"
+		dynasty = "of Capella"
+		adm = 4
+		dip = 1
+		mil = 4
+	}
+}

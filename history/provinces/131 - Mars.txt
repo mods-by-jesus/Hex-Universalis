@@ -1,0 +1,18 @@
+#131 - Mars
+
+culture = english
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 4
+base_manpower = 3
+trade_goods = cloth
+capital = "Mars"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFC
+	controller = QFC
+	add_core = QFC
+}

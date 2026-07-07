@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:/Users/semyo/OneDrive/Desktop/EU4-mod/diagnostics/eu4_20260703_193732\" *)"
+    ]
+  }
+}

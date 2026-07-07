@@ -1,0 +1,18 @@
+#18 - Dog
+
+culture = castillian
+religion = sunni
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 2
+trade_goods = grain
+capital = "Dog"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAT
+	controller = QAT
+	add_core = QAT
+}

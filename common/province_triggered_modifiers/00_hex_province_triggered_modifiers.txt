@@ -1,0 +1,1171 @@
+# Vanilla compatibility stubs for script compilation on the hex map.
+
+test_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+catholic_rome = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+non_catholic_rome = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+religious_center = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+perpetual_diet = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+coptic_alexandria = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+theravada_kotte = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+vajrayana_lhasa = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+mahayana_louyang = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+buddhist_bodh_gaya = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+hindu_varanasi = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+inti_lima = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+nahuatl_cholula = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+mayan_chichen_itza = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+sikh_amritsar = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+christian_mecca = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+jerusalem_held = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+alandalus_returns = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+changbai_mountain = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+mongol_kurultai = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+adm_vatican_library = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+dip_vatican_library = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+mil_vatican_library = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+pap_sistine_chapel = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+pap_sistinechapel_botticelli = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+pap_sistinechapel_ghirlandaio = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+pap_sistinechapel_perugino = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+pap_sistinechapel_michelangelo = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+pap_sistinechapel_decorated = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+krantor_crane = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+cerro_rico_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+great_mosque_djenne_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+promised_land_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+kongo_cardinal_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ajuuran_place_of_istunka = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+city_of_401_deities = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+temple_of_confucius_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+temple_of_uppsala_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+sound_toll_protection_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+imperial_prussian_capital = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+holy_horde_capital = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+livonian_diet_capital = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+livonian_headquarter = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+teutonic_headquarter = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+seat_of_the_rigan_archbishopric = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+cathedral_of_riga = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+market_of_riga = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+fortification_of_riga = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+stora_kopparberget_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+heddal_stave_church_modifier_leviathan_catholic = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+heddal_stave_church_modifier_non_leviathan_catholic = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+heddal_stave_church_modifier_leviathan_reformation = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+heddal_stave_church_modifier_non_leviathan_reformation = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+mng_hanlin_academy_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+mng_islamic_mosque_of_beijing_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+fra_roi_palace_triggered_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+gol_the_tatar_yoke = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+eng_globe_theatre = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+BYZ_heart_of_the_empire = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+BYZ_illustrious_court = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+BYZ_seat_of_a_patriarch = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+BYZ_bosphorus_toll = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+BYZ_megalopolis_updater = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+BYZ_galata = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ARB_local_madrasa = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ARB_mosque_of_kairouan = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+per_persian_embassy = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+per_chinese_embassy = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+feo_heart_of_steppes = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+orm_hormuz_sound_tool = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ITA_all_roads_lead_to_rome = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ITA_crusader_kings = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ITA_flowering_of_renaissance = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ITA_superior_trade_center = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+GER_early_coal_mining = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+GER_treaty_port = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+GER_staying_in_lubeck = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ned_dutch_admirality = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ned_cape_city = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ned_dutch_traders = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+INC_hostage_idols = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+MAY_obsidian_source = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+MAY_restoration = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+SUN_symposium_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+hab_vienna_ballrooms = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ned_sound_toll_ties = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+TIM_tomb_of_ansari = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+TIM_ulugh_beg_observatory_modifier = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+MUG_ibadat_khana = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}
+
+ITA_flowering_of_renaissance_no_dlc = {
+	potential = {
+		always = yes
+	}
+	trigger = {
+		always = no
+	}
+	on_activation = {
+	}
+	on_deactivation = {
+	}
+}

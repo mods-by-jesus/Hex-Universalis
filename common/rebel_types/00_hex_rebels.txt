@@ -1,0 +1,321 @@
+# Sanitised engine-required rebel types: no event/disaster/flag lookups.
+
+anti_tax_rebels = {
+	color = { 40 140 210 }
+
+	area = nation
+	government = any
+	defection = none
+	independence = none
+	defect_delay = 120
+	gfx_type = culture_province
+	unit_transfer = no
+	will_relocate = yes
+
+	resilient = no
+	reinforcing = no
+	general = no
+	smart = no
+
+	artillery = 0.0
+	infantry = 0.8
+	cavalry = 0.2
+	morale = 0.8
+
+	handle_action_negotiate = yes
+	handle_action_stability = yes
+	handle_action_build_core = yes
+	handle_action_send_missionary = yes
+
+	spawn_chance = {
+		factor = 2
+	}
+
+	movement_evaluation = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			units_in_province = 1
+		}
+		modifier = {
+			factor = 1.5
+			unrest = 2
+		}
+	}
+
+	siege_won_trigger = {
+		always = yes
+	}
+	siege_won_effect = {
+		add_local_autonomy = 10
+	}
+
+	can_negotiate_trigger = {
+		always = yes
+	}
+	can_enforce_trigger = {
+		always = yes
+	}
+
+	demands_description = "anti_tax_rebels_demand"
+
+	demands_enforced_effect = {
+		add_prestige = -20
+	}
+}
+
+nationalist_rebels = {
+	color = { 60 180 60 }
+
+	area = nation
+	government = any
+	defection = none
+	independence = none
+	defect_delay = 120
+	gfx_type = culture_province
+	unit_transfer = no
+	will_relocate = yes
+
+	resilient = yes
+	reinforcing = yes
+	general = yes
+	smart = yes
+
+	artillery = 0.0
+	infantry = 0.8
+	cavalry = 0.2
+	morale = 1.0
+
+	handle_action_negotiate = yes
+	handle_action_stability = yes
+	handle_action_build_core = yes
+	handle_action_send_missionary = yes
+
+	spawn_chance = {
+		factor = 1
+	}
+
+	movement_evaluation = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			units_in_province = 1
+		}
+		modifier = {
+			factor = 1.5
+			unrest = 2
+		}
+	}
+
+	siege_won_trigger = {
+		always = yes
+	}
+	siege_won_effect = {
+		add_local_autonomy = 10
+	}
+
+	can_negotiate_trigger = {
+		always = yes
+	}
+	can_enforce_trigger = {
+		always = yes
+	}
+
+	demands_description = "nationalist_rebels_demand"
+
+	demands_enforced_effect = {
+		add_prestige = -20
+	}
+}
+
+pretender_rebels = {
+	color = { 180 60 60 }
+
+	area = nation
+	government = monarchy
+	defection = none
+	independence = none
+	defect_delay = 120
+	gfx_type = culture_province
+	unit_transfer = no
+	will_relocate = yes
+
+	resilient = yes
+	reinforcing = yes
+	general = yes
+	smart = yes
+
+	artillery = 0.0
+	infantry = 0.8
+	cavalry = 0.2
+	morale = 1.1
+
+	handle_action_negotiate = yes
+	handle_action_stability = yes
+	handle_action_build_core = yes
+	handle_action_send_missionary = yes
+
+	spawn_chance = {
+		factor = 1
+	}
+
+	movement_evaluation = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			units_in_province = 1
+		}
+		modifier = {
+			factor = 1.5
+			unrest = 2
+		}
+	}
+
+	siege_won_trigger = {
+		always = yes
+	}
+	siege_won_effect = {
+		add_local_autonomy = 10
+	}
+
+	can_negotiate_trigger = {
+		always = yes
+	}
+	can_enforce_trigger = {
+		always = yes
+	}
+
+	demands_description = "pretender_rebels_demand"
+
+	demands_enforced_effect = {
+		add_prestige = -20
+	}
+}
+
+noble_rebels = {
+	color = { 150 120 40 }
+
+	area = nation
+	government = monarchy
+	defection = none
+	independence = none
+	defect_delay = 120
+	gfx_type = culture_province
+	unit_transfer = no
+	will_relocate = yes
+
+	resilient = no
+	reinforcing = yes
+	general = yes
+	smart = yes
+
+	artillery = 0.0
+	infantry = 0.8
+	cavalry = 0.2
+	morale = 1.0
+
+	handle_action_negotiate = yes
+	handle_action_stability = yes
+	handle_action_build_core = yes
+	handle_action_send_missionary = yes
+
+	spawn_chance = {
+		factor = 1
+	}
+
+	movement_evaluation = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			units_in_province = 1
+		}
+		modifier = {
+			factor = 1.5
+			unrest = 2
+		}
+	}
+
+	siege_won_trigger = {
+		always = yes
+	}
+	siege_won_effect = {
+		add_local_autonomy = 10
+	}
+
+	can_negotiate_trigger = {
+		always = yes
+	}
+	can_enforce_trigger = {
+		always = yes
+	}
+
+	demands_description = "noble_rebels_demand"
+
+	demands_enforced_effect = {
+		add_prestige = -20
+	}
+}
+
+particularist_rebels = {
+	color = { 120 60 160 }
+
+	area = nation
+	government = any
+	defection = none
+	independence = none
+	defect_delay = 120
+	gfx_type = culture_province
+	unit_transfer = no
+	will_relocate = yes
+
+	resilient = no
+	reinforcing = yes
+	general = yes
+	smart = yes
+
+	artillery = 0.0
+	infantry = 0.8
+	cavalry = 0.2
+	morale = 0.9
+
+	handle_action_negotiate = yes
+	handle_action_stability = yes
+	handle_action_build_core = yes
+	handle_action_send_missionary = yes
+
+	spawn_chance = {
+		factor = 1
+	}
+
+	movement_evaluation = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			units_in_province = 1
+		}
+		modifier = {
+			factor = 1.5
+			unrest = 2
+		}
+	}
+
+	siege_won_trigger = {
+		always = yes
+	}
+	siege_won_effect = {
+		add_local_autonomy = 10
+	}
+
+	can_negotiate_trigger = {
+		always = yes
+	}
+	can_enforce_trigger = {
+		always = yes
+	}
+
+	demands_description = "particularist_rebels_demand"
+
+	demands_enforced_effect = {
+		add_prestige = -20
+	}
+}

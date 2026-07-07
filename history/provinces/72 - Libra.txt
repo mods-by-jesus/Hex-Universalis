@@ -1,0 +1,18 @@
+#72 - Libra
+
+culture = castillian
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 2
+trade_goods = fur
+capital = "Libra"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCV
+	controller = QCV
+	add_core = QCV
+}

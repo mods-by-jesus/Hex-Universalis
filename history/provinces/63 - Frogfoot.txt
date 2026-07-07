@@ -1,0 +1,18 @@
+#63 - Frogfoot
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 4
+trade_goods = grain
+capital = "Frogfoot"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCM
+	controller = QCM
+	add_core = QCM
+}

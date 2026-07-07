@@ -1,0 +1,17 @@
+111 = "Furlanija"	# Friuli
+112 = "Benetke"		# Venezia
+114 = "Ravena"		# Ravenna
+118 = "Rim"			# Roma
+120 = "Abruci"		# Abruzzi
+128 = "Celovec"		# Klagenfurt
+129 = "Kranjska"	# Krain
+130 = "Istra"		# Istria
+131 = "Zagreb"		# Zagreb
+132 = "Stajerska"	# Steiermark
+133 = "Linec"		# Linz
+134 = "Dunaj"		# Wien
+142 = "Krf"			# Corfu
+146 = "Atene"		# Athens
+148 = "Solun"		# Salonik
+149 = "Adrianopel"	# Edirne/Adrianople
+153 = "Pesta"		# Pest

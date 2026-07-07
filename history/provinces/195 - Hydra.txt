@@ -1,0 +1,18 @@
+#195 - Hydra
+
+culture = swedish
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+trade_goods = grain
+capital = "Hydra"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QHO
+	controller = QHO
+	add_core = QHO
+}

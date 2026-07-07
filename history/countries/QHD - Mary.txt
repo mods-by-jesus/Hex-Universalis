@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = castillian
+capital = 184
+
+0.1.1 = {
+	monarch = {
+		name = "Mary I"
+		dynasty = "of Mary"
+		adm = 5
+		dip = 6
+		mil = 6
+	}
+}

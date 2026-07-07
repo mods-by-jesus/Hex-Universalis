@@ -1,0 +1,18 @@
+#133 - King
+
+culture = swedish
+religion = sunni
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 4
+trade_goods = fish
+capital = "King"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFE
+	controller = QFE
+	add_core = QFE
+}

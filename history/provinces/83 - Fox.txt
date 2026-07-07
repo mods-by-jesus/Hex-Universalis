@@ -1,0 +1,18 @@
+#83 - Fox
+
+culture = cosmopolitan_french
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 2
+trade_goods = livestock
+capital = "Fox"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDG
+	controller = QDG
+	add_core = QDG
+}

@@ -1,0 +1,18 @@
+#49 - Rigel
+
+culture = cosmopolitan_french
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 4
+trade_goods = iron
+capital = "Rigel"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBY
+	controller = QBY
+	add_core = QBY
+}

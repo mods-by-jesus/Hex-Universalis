@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = saxon
+capital = 194
+
+0.1.1 = {
+	monarch = {
+		name = "Sagittarius I"
+		dynasty = "of Sagittarius"
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+}

@@ -1,0 +1,135 @@
+1 = "Svíthjódh" #Agnafit #œ
+2 = "Austrgautland" #Linköking = Lyngkaupstadhur
+3 = "Moere" #Kalmar = Kalmarnir
+4 = "Bergslagen" #Vasteras = Vaestraaros
+5 = "Vaermaland" #Tingvalla
+6 = "Lundurland" #Lund = Lundur
+7 = "Skaraland"
+8 = "Jaernbaeraland"
+9 = "Helsingjaland" #Gävle = Gaevleaegarna
+10 = "Jamptaland" #Frösön = Fraeseyjar
+11 = "Vestrbotn" #Umea = Úmaár
+12 = "Sjáland" #Kobenhavn = Kaupmannahöfn
+13 = "Slésvik" #Hedeby = Heidhabyr
+14 = "Fjón" #Odense = Ódhinsvé
+15 = "Vestrjotland" #Ribe = Rípar
+16 = "Baahuslen"
+17 = "Vestrfold" #Oslo = Kauphágur
+18 = "Laepmork"
+19 = "Austrbotn" #Korsholm = Korsholmr
+20 = "Trondalog" #Trondheim = Nidharós 
+21 = "Hálogaland"
+22 = "Eystridalr" #Hamar = Hamarr
+23 = "Hordhaland" #Bergen = Björgyn 
+24 = "Ryggjafylki" #Stavanger = Stafangr
+25 = "Gutland" #Visby = Vísbýr
+26 = "Halland" #Halmstad = Halmstaede
+27 = "Árbaeland" #Abo = Árbae
+28 = "Nýrland" #Borga = Borgár
+29 = "Tafaeistaland" #Vanaja
+30 = "Vébjorgrland" #Vyborg = Vébjorgr
+31 = "Savolask" #Olofsborg = Ólafrsborgr
+32 = "Keskholmrland" #Kexholm = Keskholmr
+33 = "Nyenland" #Nöteborg = Noeteborgr
+34 = "Ingrmanland" #Koporye = Koporje
+35 = "Eysysla" #Arensburg = Oernborgr
+36 = "Eistland" #Reval = Lindanaes
+37 = "Lífland"
+38 = "Rigaborgr" #Riga = Rigaborgr
+39 = "Kurland" #Grobina = Grobin
+39 = "Memelland" #Memel = Memelborgr
+41 = "Samland" #Kaup
+42 = "Ermland" #Allenstein = Alnasteinn
+43 = "Kasiuben" #Gdansk = Dansvik
+44 = "Hamborgr" #Hamburg = Hamborgr
+45 = "Libika" #Lübeck = Libika
+46 = "Raudhstokkurland" #Rostock = Raudhstokkur
+47 = "Straela" #Stralsund = Straela
+48 = "Jómsborgr"
+53 = "Lyneborgr" #Lüneburg = Lyneborgr
+54 = "Stodhuborgr" #Stade = Stodhuborgr
+55 = "Aldinborgr" #Oldenburg = Aldinborgr
+57 = "Brunsvyk" #Brunswick = Brunsvyk
+70 = "Stódhgardhur" #Sttutgart = Stódhgardhur
+73 = "Isindal" #Innsbruck = Isinbriggiu
+75 = "Stransborgr" #Strassburg = Stransborgr
+78 = "Meginzuborgr" #Mainz = Meginzuborgr
+79 = "Virzinborgr" #Wurzburg = Virzinborgr
+85 = "Kolnisborgr" #Köln = Kolnisborgr
+90 = "Brygge" #Bruges = Brygge
+92 = "Bryssel" #Brussels = Bryssel
+96 = "Sudhrsjáland" #Middelburg = Medhalborgr
+97 = "Erilstífla" #Amsterdam = Erilstífla
+98 = "Trekt" #Utrecht = Trekt
+99 = "Geldern" #Gelre = Geldern
+100 = "Frísland" #Leeuwarden = Lintarwrde
+101 = "Genúa" #Genoa = Genúa
+104 = "Melansborgr" #Milan = Melansborgr
+108 = "Bernar" #Verona = Bernar
+110 = "Trentarland" #Trent = Trentar
+112 = "Feneyjar" #Venice = Feneyjar
+113 = "Fera" #Ferrara = Fera
+115 = "Pisis" #Pisa = Pisis
+116 = "Florens" #Firenze = Florens
+117 = "Langasyn" #Siena = Langasyn
+118 = "Rómaborgr" #Roma = Rómaborgr
+134 = "Vinarborgr"
+142 = "Maríuhofn"
+151 = "Miklagardhr"
+163 = "Krít"
+167 = "Rúdhuborgr" #Rouen = Rúdhuborgr
+168 = "Kadhum" #Caen = Kadhum
+172 = "Namsborgr"
+180 = "Austrpeituland" #Poitiers = Peituborgr
+183 = "Párísborgr"
+186 = "Reimsborgr"
+206 = "Jakubsland"
+207 = "Gegio"
+212 = "Gerun"
+213 = "Barzulun"
+219 = "Tulet"
+227 = "Lizibón"
+233 = "Kornbretaland"
+234 = "Hamtúmscir" #Southampton = Sudhurhamtúm
+235 = "Kentland" #Canterbury = Kantarabyrgt
+236 = "Medhalsaeks" #London = Lundunaborgr
+237 = "Öxnafurdhascir" #Oxford = Öxnafurdha
+238 = "Austrsaeks" #Chelmsford = Kelmfurdha
+239 = "Glodhsystraborgrscir" #Gloucester = Glodhsystraborgr
+240 = "Scrobbesbyrgtscir" #Shrewsbury = Scrobbesbyrgt
+241 = "Glaemorgaen" #Swansea = Sweynsey
+242 = "Vinedh" #Caernarvon = Kaerenarborgr
+243 = "Lindsborgrscir" #Lincoln = Lindsborgr
+244 = "Lonborgrscir" #Lancaster = Lonborgr
+245 = "Jórvíkscir" #York = Jórvík
+246 = "Nordhymbraland" #Newcastle = Nýrkastali
+247 = "Kumbraland" #Carlisle = Luelborgr
+248 = "Lodhen" #Edinburgh = Edinborgr
+249 = "Kluddal" #Wigtown = Hwithus
+250 = "Perdhland" #Perth = Perdh
+251 = "Apardjónland" #Aberdeen = Apardjón
+252 = "Nisfljótland" #Inverness = Nisfljót
+253 = "Vestrsudhreyjar" #Stornoway = Stjórnavágr
+275 = "Palteskja"
+280 = "Kaenugardhr"
+286 = "Asof" #Azov = Asofborgr
+293 = "Miliniska"
+310 = "Hólmgardhr"
+315 = "Finnmork" #City could be Geirsver
+320 = "Roda"
+321 = "Kípr"
+333 = "Staerrey"
+341 = "Tunsborgr"
+354 = "Tripulis"
+358 = "Alexandersborgr"
+369 = "Orkneyjar" #Kirkwall = Kirkjuvágr 
+370 = "Vestisland" #Reykjavik = Reykjarvik 
+371 = "Austisland" #Akureyri
+372 = "Tirovenstadhr" #Dungannon = Geanannsborgr 
+373 = "Dyflinstadhr" #Dublin = Dyflin 
+374 = "Leinstadhr" #Wexford = Weisufjordh 
+375 = "Tuadhmunstadhr" #Limerick = Hlymrekr 
+376 = "Sudhrkonnaktastadhr" #Galway = Galvágr
+379 = "Jórsalir" 
+981 = "Leifsbudhir"
+1177 = "Höfdhaland" #Cape Town = Höfdhaborg

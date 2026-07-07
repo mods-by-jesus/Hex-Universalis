@@ -1,0 +1,18 @@
+#96 - Sam
+
+culture = andalucian
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 3
+trade_goods = salt
+capital = "Sam"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDT
+	controller = QDT
+	add_core = QDT
+}

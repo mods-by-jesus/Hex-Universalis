@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = saxon
+capital = 87
+
+0.1.1 = {
+	monarch = {
+		name = "Mu I"
+		dynasty = "of Mu"
+		adm = 1
+		dip = 2
+		mil = 1
+	}
+}

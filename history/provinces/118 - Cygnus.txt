@@ -1,0 +1,18 @@
+#118 - Cygnus
+
+culture = prussian
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 4
+base_manpower = 2
+trade_goods = salt
+capital = "Cygnus"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEP
+	controller = QEP
+	add_core = QEP
+}

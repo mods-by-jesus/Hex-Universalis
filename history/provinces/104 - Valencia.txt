@@ -1,0 +1,18 @@
+#104 - Valencia
+
+culture = saxon
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 5
+trade_goods = grain
+capital = "Valencia"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEB
+	controller = QEB
+	add_core = QEB
+}

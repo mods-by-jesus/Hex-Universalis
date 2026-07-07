@@ -1,0 +1,10 @@
+hex_superregion = {
+	hex_region_1
+	hex_region_2
+	hex_region_3
+	hex_region_4
+}
+
+hex_sea_superregion = {
+	hex_sea_region
+}

@@ -1,0 +1,18 @@
+#141 - India
+
+culture = saxon
+religion = sunni
+hre = no
+base_tax = 3
+base_production = 4
+base_manpower = 5
+trade_goods = salt
+capital = "India"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFM
+	controller = QFM
+	add_core = QFM
+}

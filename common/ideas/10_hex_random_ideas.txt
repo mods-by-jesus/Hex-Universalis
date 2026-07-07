@@ -1,0 +1,6859 @@
+QAA_ideas = {
+	start = {
+		inflation_reduction = 0.20
+		prestige = 2.0
+	}
+	bonus = {
+		possible_dip_policy = 1
+	}
+	trigger = {
+		tag = QAA
+	}
+	free = yes
+	QAA_idea_1 = {
+		siege_ability = 0.20
+	}
+	QAA_idea_2 = {
+		galley_cost = -0.20
+	}
+	QAA_idea_3 = {
+		privateer_efficiency = 0.300
+	}
+	QAA_idea_4 = {
+		global_manpower_modifier = 0.300
+	}
+	QAA_idea_5 = {
+		stability_cost_modifier = -0.20
+	}
+	QAA_idea_6 = {
+		spy_offence = 0.4
+	}
+	QAA_idea_7 = {
+		core_creation = -0.20
+	}
+}
+
+QAB_ideas = {
+	start = {
+		range = 0.4
+		naval_forcelimit_modifier = 0.300
+	}
+	bonus = {
+		yearly_karma_decay = 0.20
+	}
+	trigger = {
+		tag = QAB
+	}
+	free = yes
+	QAB_idea_1 = {
+		core_creation = -0.20
+	}
+	QAB_idea_2 = {
+		trade_efficiency = 0.20
+	}
+	QAB_idea_3 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QAB_idea_4 = {
+		cavalry_cost = -0.20
+	}
+	QAB_idea_5 = {
+		global_spy_defence = 0.4
+	}
+	QAB_idea_6 = {
+		culture_conversion_cost = -0.20
+	}
+	QAB_idea_7 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+}
+
+QAC_ideas = {
+	start = {
+		global_trade_power = 0.20
+		infantry_cost = -0.20
+	}
+	bonus = {
+		prestige_from_naval = 1.00
+	}
+	trigger = {
+		tag = QAC
+	}
+	free = yes
+	QAC_idea_1 = {
+		cavalry_cost = -0.15
+	}
+	QAC_idea_2 = {
+		army_tradition = 1.0
+	}
+	QAC_idea_3 = {
+		artillery_power = 0.20
+	}
+	QAC_idea_4 = {
+		light_ship_cost = -0.20
+	}
+	QAC_idea_5 = {
+		legitimacy = 1.0
+	}
+	QAC_idea_6 = {
+		galley_cost = -0.20
+	}
+	QAC_idea_7 = {
+		inflation_action_cost = -0.15
+	}
+}
+
+QAD_ideas = {
+	start = {
+		fort_maintenance_modifier = -0.20
+		diplomatic_reputation = 2
+	}
+	bonus = {
+		mercenary_manpower = 0.500
+	}
+	trigger = {
+		tag = QAD
+	}
+	free = yes
+	QAD_idea_1 = {
+		global_manpower_modifier = 0.300
+	}
+	QAD_idea_2 = {
+		global_spy_defence = 0.4
+	}
+	QAD_idea_3 = {
+		free_mil_policy = 1
+	}
+	QAD_idea_4 = {
+		global_colonial_growth = 20
+	}
+	QAD_idea_5 = {
+		embargo_efficiency = 0.1
+	}
+	QAD_idea_6 = {
+		vassal_income = 0.20
+	}
+	QAD_idea_7 = {
+		manpower_recovery_speed = 0.20
+	}
+}
+
+QAE_ideas = {
+	start = {
+		cavalry_power = 0.20
+		imperial_authority = 0.2
+	}
+	bonus = {
+		core_creation = -0.20
+	}
+	trigger = {
+		tag = QAE
+	}
+	free = yes
+	QAE_idea_1 = {
+		discipline = 0.075
+	}
+	QAE_idea_2 = {
+		hostile_attrition = 2.0
+	}
+	QAE_idea_3 = {
+		leader_land_manuever = 2
+	}
+	QAE_idea_4 = {
+		heir_chance = 0.75
+	}
+	QAE_idea_5 = {
+		horde_unity = 1.0
+	}
+	QAE_idea_6 = {
+		religious_unity = 0.150
+	}
+	QAE_idea_7 = {
+		embargo_efficiency = 0.3
+	}
+}
+
+QAF_ideas = {
+	start = {
+		ae_impact = -0.10
+		republican_tradition = 0.30
+	}
+	bonus = {
+		technology_cost = -0.10
+	}
+	trigger = {
+		tag = QAF
+	}
+	free = yes
+	QAF_idea_1 = {
+		manpower_in_own_culture_provinces = 0.125
+	}
+	QAF_idea_2 = {
+		horde_unity = 1.0
+	}
+	QAF_idea_3 = {
+		galley_power = 0.10
+	}
+	QAF_idea_4 = {
+		land_maintenance_modifier = -0.20
+	}
+	QAF_idea_5 = {
+		tolerance_heathen = 2
+	}
+	QAF_idea_6 = {
+		trade_steering = 0.05
+	}
+	QAF_idea_7 = {
+		leader_naval_manuever = 1
+	}
+}
+
+QAG_ideas = {
+	start = {
+		infantry_cost = -0.05
+		production_efficiency = 0.20
+	}
+	bonus = {
+		sailors_recovery_speed = 0.20
+	}
+	trigger = {
+		tag = QAG
+	}
+	free = yes
+	QAG_idea_1 = {
+		republican_tradition = 0.15
+	}
+	QAG_idea_2 = {
+		light_ship_cost = -0.20
+	}
+	QAG_idea_3 = {
+		vassal_income = 0.20
+	}
+	QAG_idea_4 = {
+		ship_durability = 0.20
+	}
+	QAG_idea_5 = {
+		colonists = 1
+	}
+	QAG_idea_6 = {
+		inflation_action_cost = -0.20
+	}
+	QAG_idea_7 = {
+		army_tradition_decay = -0.010
+	}
+}
+
+QAH_ideas = {
+	start = {
+		tolerance_heathen = 2
+		religious_unity = 0.300
+	}
+	bonus = {
+		global_spy_defence = 0.4
+	}
+	trigger = {
+		tag = QAH
+	}
+	free = yes
+	QAH_idea_1 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QAH_idea_2 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QAH_idea_3 = {
+		production_efficiency = 0.20
+	}
+	QAH_idea_4 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QAH_idea_5 = {
+		range = 0.4
+	}
+	QAH_idea_6 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QAH_idea_7 = {
+		global_unrest = -2.0
+	}
+}
+
+QAI_ideas = {
+	start = {
+		light_ship_cost = -0.20
+		num_accepted_cultures = 3
+	}
+	bonus = {
+		transport_cost = -0.15
+	}
+	trigger = {
+		tag = QAI
+	}
+	free = yes
+	QAI_idea_1 = {
+		diplomatic_upkeep = 2
+	}
+	QAI_idea_2 = {
+		possible_dip_policy = 1
+	}
+	QAI_idea_3 = {
+		heavy_ship_power = 0.15
+	}
+	QAI_idea_4 = {
+		siege_ability = 0.15
+	}
+	QAI_idea_5 = {
+		navy_tradition_decay = -0.010
+	}
+	QAI_idea_6 = {
+		vassal_income = 0.20
+	}
+	QAI_idea_7 = {
+		stability_cost_modifier = -0.20
+	}
+}
+
+QAJ_ideas = {
+	start = {
+		tolerance_heathen = 2
+		global_ship_recruit_speed = -0.20
+	}
+	bonus = {
+		disengagement_chance = 0.20
+	}
+	trigger = {
+		tag = QAJ
+	}
+	free = yes
+	QAJ_idea_1 = {
+		global_trade_power = 0.20
+	}
+	QAJ_idea_2 = {
+		ship_durability = 0.20
+	}
+	QAJ_idea_3 = {
+		heavy_ship_power = 0.20
+	}
+	QAJ_idea_4 = {
+		spy_offence = 0.4
+	}
+	QAJ_idea_5 = {
+		discipline = 0.100
+	}
+	QAJ_idea_6 = {
+		army_tradition_decay = -0.010
+	}
+	QAJ_idea_7 = {
+		artillery_power = 0.20
+	}
+}
+
+QAK_ideas = {
+	start = {
+		tolerance_own = 2
+		war_exhaustion_cost = -0.15
+	}
+	bonus = {
+		navy_tradition_decay = -0.010
+	}
+	trigger = {
+		tag = QAK
+	}
+	free = yes
+	QAK_idea_1 = {
+		hostile_attrition = 2.0
+	}
+	QAK_idea_2 = {
+		light_ship_cost = -0.20
+	}
+	QAK_idea_3 = {
+		prestige_from_naval = 1.00
+	}
+	QAK_idea_4 = {
+		infantry_cost = -0.20
+	}
+	QAK_idea_5 = {
+		tolerance_heathen = 2
+	}
+	QAK_idea_6 = {
+		blockade_efficiency = 0.3
+	}
+	QAK_idea_7 = {
+		global_regiment_recruit_speed = -0.20
+	}
+}
+
+QAL_ideas = {
+	start = {
+		ship_durability = 0.20
+		interest = -1.0
+	}
+	bonus = {
+		global_trade_power = 0.20
+	}
+	trigger = {
+		tag = QAL
+	}
+	free = yes
+	QAL_idea_1 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QAL_idea_2 = {
+		galley_power = 0.15
+	}
+	QAL_idea_3 = {
+		artillery_power = 0.20
+	}
+	QAL_idea_4 = {
+		army_tradition_decay = -0.010
+	}
+	QAL_idea_5 = {
+		embargo_efficiency = 0.2
+	}
+	QAL_idea_6 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QAL_idea_7 = {
+		leader_naval_shock = 2
+	}
+}
+
+QAM_ideas = {
+	start = {
+		inflation_reduction = 0.15
+		merc_maintenance_modifier = -0.3
+	}
+	bonus = {
+		global_ship_recruit_speed = -0.20
+	}
+	trigger = {
+		tag = QAM
+	}
+	free = yes
+	QAM_idea_1 = {
+		merchants = 1
+	}
+	QAM_idea_2 = {
+		leader_naval_shock = 2
+	}
+	QAM_idea_3 = {
+		manpower_in_accepted_culture_provinces = 0.250
+	}
+	QAM_idea_4 = {
+		idea_cost = -0.10
+	}
+	QAM_idea_5 = {
+		global_tariffs = 0.15
+	}
+	QAM_idea_6 = {
+		land_morale = 0.20
+	}
+	QAM_idea_7 = {
+		defensiveness = 0.15
+	}
+}
+
+QAN_ideas = {
+	start = {
+		reinforce_speed = 0.300
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	bonus = {
+		leader_naval_shock = 2
+	}
+	trigger = {
+		tag = QAN
+	}
+	free = yes
+	QAN_idea_1 = {
+		yearly_karma_decay = 0.20
+	}
+	QAN_idea_2 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QAN_idea_3 = {
+		culture_conversion_cost = -0.15
+	}
+	QAN_idea_4 = {
+		discipline = 0.100
+	}
+	QAN_idea_5 = {
+		cavalry_cost = -0.15
+	}
+	QAN_idea_6 = {
+		defensiveness = 0.15
+	}
+	QAN_idea_7 = {
+		horde_unity = 1.0
+	}
+}
+
+QAO_ideas = {
+	start = {
+		manpower_recovery_speed = 0.20
+		devotion = 0.5
+	}
+	bonus = {
+		global_spy_defence = 0.2
+	}
+	trigger = {
+		tag = QAO
+	}
+	free = yes
+	QAO_idea_1 = {
+		build_cost = -0.20
+	}
+	QAO_idea_2 = {
+		development_cost = -0.2
+	}
+	QAO_idea_3 = {
+		possible_adm_policy = 1
+	}
+	QAO_idea_4 = {
+		privateer_efficiency = 0.300
+	}
+	QAO_idea_5 = {
+		merchants = 1
+	}
+	QAO_idea_6 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QAO_idea_7 = {
+		war_exhaustion_cost = -0.15
+	}
+}
+
+QAP_ideas = {
+	start = {
+		blockade_efficiency = 0.4
+		global_ship_recruit_speed = -0.20
+	}
+	bonus = {
+		tolerance_own = 2
+	}
+	trigger = {
+		tag = QAP
+	}
+	free = yes
+	QAP_idea_1 = {
+		light_ship_cost = -0.15
+	}
+	QAP_idea_2 = {
+		embargo_efficiency = 0.2
+	}
+	QAP_idea_3 = {
+		infantry_cost = -0.10
+	}
+	QAP_idea_4 = {
+		navy_tradition_decay = -0.010
+	}
+	QAP_idea_5 = {
+		diplomats = 1
+	}
+	QAP_idea_6 = {
+		enemy_core_creation = 0.30
+	}
+	QAP_idea_7 = {
+		technology_cost = -0.10
+	}
+}
+
+QAQ_ideas = {
+	start = {
+		manpower_in_accepted_culture_provinces = 0.250
+		technology_cost = -0.10
+	}
+	bonus = {
+		diplomatic_upkeep = 2
+	}
+	trigger = {
+		tag = QAQ
+	}
+	free = yes
+	QAQ_idea_1 = {
+		religious_unity = 0.300
+	}
+	QAQ_idea_2 = {
+		free_adm_policy = 1
+	}
+	QAQ_idea_3 = {
+		defensiveness = 0.10
+	}
+	QAQ_idea_4 = {
+		trade_efficiency = 0.15
+	}
+	QAQ_idea_5 = {
+		ae_impact = -0.20
+	}
+	QAQ_idea_6 = {
+		production_efficiency = 0.20
+	}
+	QAQ_idea_7 = {
+		galley_cost = -0.15
+	}
+}
+
+QAT_ideas = {
+	start = {
+		technology_cost = -0.05
+		mercenary_manpower = 0.125
+	}
+	bonus = {
+		leader_naval_manuever = 2
+	}
+	trigger = {
+		tag = QAT
+	}
+	free = yes
+	QAT_idea_1 = {
+		merchants = 1
+	}
+	QAT_idea_2 = {
+		global_unrest = -1.5
+	}
+	QAT_idea_3 = {
+		free_dip_policy = 1
+	}
+	QAT_idea_4 = {
+		prestige_from_naval = 0.25
+	}
+	QAT_idea_5 = {
+		naval_morale = 0.15
+	}
+	QAT_idea_6 = {
+		light_ship_cost = -0.20
+	}
+	QAT_idea_7 = {
+		production_efficiency = 0.10
+	}
+}
+
+QAU_ideas = {
+	start = {
+		war_exhaustion_cost = -0.10
+		galley_power = 0.05
+	}
+	bonus = {
+		leader_land_manuever = 2
+	}
+	trigger = {
+		tag = QAU
+	}
+	free = yes
+	QAU_idea_1 = {
+		global_tariffs = 0.10
+	}
+	QAU_idea_2 = {
+		leader_land_shock = 1
+	}
+	QAU_idea_3 = {
+		light_ship_cost = -0.05
+	}
+	QAU_idea_4 = {
+		technology_cost = -0.05
+	}
+	QAU_idea_5 = {
+		leader_land_fire = 1
+	}
+	QAU_idea_6 = {
+		sailors_recovery_speed = 0.05
+	}
+	QAU_idea_7 = {
+		global_autonomy = -0.10
+	}
+}
+
+QAV_ideas = {
+	start = {
+		diplomatic_upkeep = 1
+		transport_power = 0.3
+	}
+	bonus = {
+		naval_maintenance_modifier = -0.20
+	}
+	trigger = {
+		tag = QAV
+	}
+	free = yes
+	QAV_idea_1 = {
+		leader_siege = 1
+	}
+	QAV_idea_2 = {
+		galley_power = 0.15
+	}
+	QAV_idea_3 = {
+		leader_naval_shock = 1
+	}
+	QAV_idea_4 = {
+		republican_tradition = 0.30
+	}
+	QAV_idea_5 = {
+		manpower_in_own_culture_provinces = 0.125
+	}
+	QAV_idea_6 = {
+		land_maintenance_modifier = -0.15
+	}
+	QAV_idea_7 = {
+		stability_cost_modifier = -0.20
+	}
+}
+
+QAW_ideas = {
+	start = {
+		range = 0.4
+		blockade_efficiency = 0.4
+	}
+	bonus = {
+		global_regiment_recruit_speed = -0.20
+	}
+	trigger = {
+		tag = QAW
+	}
+	free = yes
+	QAW_idea_1 = {
+		global_trade_power = 0.20
+	}
+	QAW_idea_2 = {
+		core_creation = -0.20
+	}
+	QAW_idea_3 = {
+		build_cost = -0.20
+	}
+	QAW_idea_4 = {
+		transport_power = 0.4
+	}
+	QAW_idea_5 = {
+		yearly_karma_decay = 0.20
+	}
+	QAW_idea_6 = {
+		inflation_reduction = 0.20
+	}
+	QAW_idea_7 = {
+		army_tradition_decay = -0.010
+	}
+}
+
+QAX_ideas = {
+	start = {
+		blockade_efficiency = 0.4
+		army_tradition_decay = -0.010
+	}
+	bonus = {
+		num_accepted_cultures = 4
+	}
+	trigger = {
+		tag = QAX
+	}
+	free = yes
+	QAX_idea_1 = {
+		prestige_from_naval = 1.00
+	}
+	QAX_idea_2 = {
+		tolerance_heretic = 2
+	}
+	QAX_idea_3 = {
+		trade_efficiency = 0.20
+	}
+	QAX_idea_4 = {
+		infantry_cost = -0.20
+	}
+	QAX_idea_5 = {
+		leader_land_fire = 1
+	}
+	QAX_idea_6 = {
+		heavy_ship_cost = -0.20
+	}
+	QAX_idea_7 = {
+		prestige_decay = -0.020
+	}
+}
+
+QAY_ideas = {
+	start = {
+		missionaries = 2
+		global_autonomy = -0.05
+	}
+	bonus = {
+		production_efficiency = 0.15
+	}
+	trigger = {
+		tag = QAY
+	}
+	free = yes
+	QAY_idea_1 = {
+		culture_conversion_cost = -0.20
+	}
+	QAY_idea_2 = {
+		cavalry_power = 0.10
+	}
+	QAY_idea_3 = {
+		transport_cost = -0.10
+	}
+	QAY_idea_4 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QAY_idea_5 = {
+		army_tradition_decay = -0.005
+	}
+	QAY_idea_6 = {
+		prestige = 2.0
+	}
+	QAY_idea_7 = {
+		leader_naval_shock = 2
+	}
+}
+
+QAZ_ideas = {
+	start = {
+		merc_maintenance_modifier = -0.3
+		idea_cost = -0.10
+	}
+	bonus = {
+		navy_tradition_decay = -0.010
+	}
+	trigger = {
+		tag = QAZ
+	}
+	free = yes
+	QAZ_idea_1 = {
+		merchants = 1
+	}
+	QAZ_idea_2 = {
+		culture_conversion_cost = -0.15
+	}
+	QAZ_idea_3 = {
+		tolerance_heretic = 2
+	}
+	QAZ_idea_4 = {
+		army_tradition = 0.5
+	}
+	QAZ_idea_5 = {
+		free_dip_policy = 1
+	}
+	QAZ_idea_6 = {
+		galley_power = 0.15
+	}
+	QAZ_idea_7 = {
+		reinforce_speed = 0.300
+	}
+}
+
+QBA_ideas = {
+	start = {
+		female_advisor_chance = 1.0
+		culture_conversion_cost = -0.20
+	}
+	bonus = {
+		merchants = 1
+	}
+	trigger = {
+		tag = QBA
+	}
+	free = yes
+	QBA_idea_1 = {
+		enemy_core_creation = 0.45
+	}
+	QBA_idea_2 = {
+		leader_land_fire = 1
+	}
+	QBA_idea_3 = {
+		global_ship_recruit_speed = -0.15
+	}
+	QBA_idea_4 = {
+		infantry_power = 0.15
+	}
+	QBA_idea_5 = {
+		heir_chance = 0.50
+	}
+	QBA_idea_6 = {
+		diplomatic_upkeep = 1
+	}
+	QBA_idea_7 = {
+		imperial_authority = 0.2
+	}
+}
+
+QBB_ideas = {
+	start = {
+		galley_cost = -0.20
+		global_prov_trade_power_modifier = 0.20
+	}
+	bonus = {
+		global_ship_recruit_speed = -0.15
+	}
+	trigger = {
+		tag = QBB
+	}
+	free = yes
+	QBB_idea_1 = {
+		prestige_decay = -0.020
+	}
+	QBB_idea_2 = {
+		heavy_ship_cost = -0.20
+	}
+	QBB_idea_3 = {
+		transport_cost = -0.20
+	}
+	QBB_idea_4 = {
+		spy_offence = 0.4
+	}
+	QBB_idea_5 = {
+		reinforce_speed = 0.300
+	}
+	QBB_idea_6 = {
+		interest = -1.0
+	}
+	QBB_idea_7 = {
+		prestige_from_naval = 1.00
+	}
+}
+
+QBC_ideas = {
+	start = {
+		ship_durability = 0.20
+		female_advisor_chance = 1.0
+	}
+	bonus = {
+		enemy_core_creation = 0.60
+	}
+	trigger = {
+		tag = QBC
+	}
+	free = yes
+	QBC_idea_1 = {
+		war_exhaustion = -0.10
+	}
+	QBC_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	QBC_idea_3 = {
+		development_cost = -0.2
+	}
+	QBC_idea_4 = {
+		navy_tradition_decay = -0.010
+	}
+	QBC_idea_5 = {
+		hostile_attrition = 2.0
+	}
+	QBC_idea_6 = {
+		reinforce_speed = 0.300
+	}
+	QBC_idea_7 = {
+		manpower_recovery_speed = 0.20
+	}
+}
+
+QBD_ideas = {
+	start = {
+		diplomatic_annexation_cost = -0.20
+		development_cost = -0.2
+	}
+	bonus = {
+		heavy_ship_power = 0.15
+	}
+	trigger = {
+		tag = QBD
+	}
+	free = yes
+	QBD_idea_1 = {
+		ship_durability = 0.15
+	}
+	QBD_idea_2 = {
+		culture_conversion_cost = -0.20
+	}
+	QBD_idea_3 = {
+		blockade_efficiency = 0.4
+	}
+	QBD_idea_4 = {
+		leader_land_shock = 1
+	}
+	QBD_idea_5 = {
+		privateer_efficiency = 0.300
+	}
+	QBD_idea_6 = {
+		inflation_reduction = 0.20
+	}
+	QBD_idea_7 = {
+		horde_unity = 1.0
+	}
+}
+
+QBE_ideas = {
+	start = {
+		mercenary_manpower = 0.375
+		war_exhaustion_cost = -0.20
+	}
+	bonus = {
+		defensiveness = 0.10
+	}
+	trigger = {
+		tag = QBE
+	}
+	free = yes
+	QBE_idea_1 = {
+		tolerance_heathen = 1
+	}
+	QBE_idea_2 = {
+		inflation_reduction = 0.10
+	}
+	QBE_idea_3 = {
+		interest = -1.0
+	}
+	QBE_idea_4 = {
+		female_advisor_chance = 1.0
+	}
+	QBE_idea_5 = {
+		leader_naval_fire = 2
+	}
+	QBE_idea_6 = {
+		colonists = 1
+	}
+	QBE_idea_7 = {
+		infantry_power = 0.10
+	}
+}
+
+QBF_ideas = {
+	start = {
+		manpower_in_own_culture_provinces = 0.500
+		naval_morale = 0.20
+	}
+	bonus = {
+		global_ship_recruit_speed = -0.20
+	}
+	trigger = {
+		tag = QBF
+	}
+	free = yes
+	QBF_idea_1 = {
+		artillery_power = 0.20
+	}
+	QBF_idea_2 = {
+		manpower_recovery_speed = 0.20
+	}
+	QBF_idea_3 = {
+		leader_land_manuever = 2
+	}
+	QBF_idea_4 = {
+		light_ship_power = 0.20
+	}
+	QBF_idea_5 = {
+		global_missionary_strength = 0.020
+	}
+	QBF_idea_6 = {
+		heavy_ship_cost = -0.20
+	}
+	QBF_idea_7 = {
+		naval_maintenance_modifier = -0.20
+	}
+}
+
+QBG_ideas = {
+	start = {
+		possible_mil_policy = 1
+		prestige_from_land = 1.00
+	}
+	bonus = {
+		global_tax_modifier = 0.15
+	}
+	trigger = {
+		tag = QBG
+	}
+	free = yes
+	QBG_idea_1 = {
+		range = 0.2
+	}
+	QBG_idea_2 = {
+		infantry_power = 0.15
+	}
+	QBG_idea_3 = {
+		army_tradition_decay = -0.010
+	}
+	QBG_idea_4 = {
+		production_efficiency = 0.20
+	}
+	QBG_idea_5 = {
+		culture_conversion_cost = -0.20
+	}
+	QBG_idea_6 = {
+		prestige = 2.0
+	}
+	QBG_idea_7 = {
+		war_exhaustion_cost = -0.20
+	}
+}
+
+QBH_ideas = {
+	start = {
+		heir_chance = 1.00
+		light_ship_power = 0.10
+	}
+	bonus = {
+		colonists = 1
+	}
+	trigger = {
+		tag = QBH
+	}
+	free = yes
+	QBH_idea_1 = {
+		num_accepted_cultures = 4
+	}
+	QBH_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	QBH_idea_3 = {
+		galley_cost = -0.15
+	}
+	QBH_idea_4 = {
+		possible_adm_policy = 1
+	}
+	QBH_idea_5 = {
+		trade_steering = 0.15
+	}
+	QBH_idea_6 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QBH_idea_7 = {
+		ae_impact = -0.20
+	}
+}
+
+QBI_ideas = {
+	start = {
+		blockade_efficiency = 0.3
+		global_spy_defence = 0.2
+	}
+	bonus = {
+		possible_mil_policy = 1
+	}
+	trigger = {
+		tag = QBI
+	}
+	free = yes
+	QBI_idea_1 = {
+		leader_land_shock = 1
+	}
+	QBI_idea_2 = {
+		female_advisor_chance = 1.0
+	}
+	QBI_idea_3 = {
+		cavalry_cost = -0.20
+	}
+	QBI_idea_4 = {
+		imperial_authority = 0.2
+	}
+	QBI_idea_5 = {
+		global_manpower_modifier = 0.300
+	}
+	QBI_idea_6 = {
+		core_creation = -0.20
+	}
+	QBI_idea_7 = {
+		idea_cost = -0.10
+	}
+}
+
+QBJ_ideas = {
+	start = {
+		leader_land_manuever = 1
+		land_maintenance_modifier = -0.20
+	}
+	bonus = {
+		galley_power = 0.15
+	}
+	trigger = {
+		tag = QBJ
+	}
+	free = yes
+	QBJ_idea_1 = {
+		embargo_efficiency = 0.4
+	}
+	QBJ_idea_2 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QBJ_idea_3 = {
+		naval_morale = 0.20
+	}
+	QBJ_idea_4 = {
+		years_of_nationalism = -10
+	}
+	QBJ_idea_5 = {
+		global_prov_trade_power_modifier = 0.20
+	}
+	QBJ_idea_6 = {
+		siege_ability = 0.20
+	}
+	QBJ_idea_7 = {
+		diplomatic_reputation = 2
+	}
+}
+
+QBK_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.225
+		global_spy_defence = 0.3
+	}
+	bonus = {
+		culture_conversion_cost = -0.15
+	}
+	trigger = {
+		tag = QBK
+	}
+	free = yes
+	QBK_idea_1 = {
+		reinforce_speed = 0.300
+	}
+	QBK_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	QBK_idea_3 = {
+		leader_naval_manuever = 2
+	}
+	QBK_idea_4 = {
+		infantry_power = 0.05
+	}
+	QBK_idea_5 = {
+		defensiveness = 0.10
+	}
+	QBK_idea_6 = {
+		inflation_action_cost = -0.15
+	}
+	QBK_idea_7 = {
+		imperial_authority = 0.2
+	}
+}
+
+QBL_ideas = {
+	start = {
+		diplomatic_reputation = 2
+		mercenary_manpower = 0.500
+	}
+	bonus = {
+		artillery_cost = -0.20
+	}
+	trigger = {
+		tag = QBL
+	}
+	free = yes
+	QBL_idea_1 = {
+		possible_mil_policy = 1
+	}
+	QBL_idea_2 = {
+		prestige_decay = -0.020
+	}
+	QBL_idea_3 = {
+		tolerance_heretic = 2
+	}
+	QBL_idea_4 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QBL_idea_5 = {
+		manpower_recovery_speed = 0.20
+	}
+	QBL_idea_6 = {
+		defensiveness = 0.20
+	}
+	QBL_idea_7 = {
+		navy_tradition = 0.5
+	}
+}
+
+QBM_ideas = {
+	start = {
+		inflation_reduction = 0.10
+		blockade_efficiency = 0.3
+	}
+	bonus = {
+		free_dip_policy = 1
+	}
+	trigger = {
+		tag = QBM
+	}
+	free = yes
+	QBM_idea_1 = {
+		diplomatic_upkeep = 2
+	}
+	QBM_idea_2 = {
+		galley_cost = -0.15
+	}
+	QBM_idea_3 = {
+		legitimacy = 1.0
+	}
+	QBM_idea_4 = {
+		development_cost = -0.2
+	}
+	QBM_idea_5 = {
+		global_sailors_modifier = 0.3
+	}
+	QBM_idea_6 = {
+		merc_maintenance_modifier = -0.2
+	}
+	QBM_idea_7 = {
+		religious_unity = 0.300
+	}
+}
+
+QBN_ideas = {
+	start = {
+		leader_land_manuever = 1
+		possible_adm_policy = 1
+	}
+	bonus = {
+		fort_maintenance_modifier = -0.15
+	}
+	trigger = {
+		tag = QBN
+	}
+	free = yes
+	QBN_idea_1 = {
+		leader_land_shock = 1
+	}
+	QBN_idea_2 = {
+		merc_maintenance_modifier = -0.3
+	}
+	QBN_idea_3 = {
+		years_of_nationalism = -5
+	}
+	QBN_idea_4 = {
+		stability_cost_modifier = -0.15
+	}
+	QBN_idea_5 = {
+		republican_tradition = 0.15
+	}
+	QBN_idea_6 = {
+		advisor_cost = -0.20
+	}
+	QBN_idea_7 = {
+		land_forcelimit_modifier = 0.225
+	}
+}
+
+QBO_ideas = {
+	start = {
+		imperial_authority = 0.2
+		mercenary_manpower = 0.250
+	}
+	bonus = {
+		production_efficiency = 0.20
+	}
+	trigger = {
+		tag = QBO
+	}
+	free = yes
+	QBO_idea_1 = {
+		manpower_in_accepted_culture_provinces = 0.375
+	}
+	QBO_idea_2 = {
+		prestige_from_naval = 0.75
+	}
+	QBO_idea_3 = {
+		heavy_ship_power = 0.05
+	}
+	QBO_idea_4 = {
+		leader_naval_shock = 1
+	}
+	QBO_idea_5 = {
+		legitimacy = 1.0
+	}
+	QBO_idea_6 = {
+		leader_naval_fire = 2
+	}
+	QBO_idea_7 = {
+		vassal_forcelimit_bonus = 2.0
+	}
+}
+
+QBP_ideas = {
+	start = {
+		navy_tradition = 1.0
+		hostile_attrition = 2.0
+	}
+	bonus = {
+		vassal_income = 0.15
+	}
+	trigger = {
+		tag = QBP
+	}
+	free = yes
+	QBP_idea_1 = {
+		artillery_power = 0.20
+	}
+	QBP_idea_2 = {
+		religious_unity = 0.300
+	}
+	QBP_idea_3 = {
+		legitimacy = 1.0
+	}
+	QBP_idea_4 = {
+		missionaries = 2
+	}
+	QBP_idea_5 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	QBP_idea_6 = {
+		enemy_core_creation = 0.60
+	}
+	QBP_idea_7 = {
+		trade_efficiency = 0.20
+	}
+}
+
+QBQ_ideas = {
+	start = {
+		colonists = 1
+		leader_naval_fire = 1
+	}
+	bonus = {
+		leader_naval_manuever = 1
+	}
+	trigger = {
+		tag = QBQ
+	}
+	free = yes
+	QBQ_idea_1 = {
+		tolerance_own = 2
+	}
+	QBQ_idea_2 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QBQ_idea_3 = {
+		reinforce_speed = 0.300
+	}
+	QBQ_idea_4 = {
+		leader_naval_shock = 2
+	}
+	QBQ_idea_5 = {
+		blockade_efficiency = 0.2
+	}
+	QBQ_idea_6 = {
+		build_cost = -0.10
+	}
+	QBQ_idea_7 = {
+		imperial_authority = 0.1
+	}
+}
+
+QBR_ideas = {
+	start = {
+		heavy_ship_cost = -0.05
+		disengagement_chance = 0.20
+	}
+	bonus = {
+		possible_dip_policy = 1
+	}
+	trigger = {
+		tag = QBR
+	}
+	free = yes
+	QBR_idea_1 = {
+		global_missionary_strength = 0.020
+	}
+	QBR_idea_2 = {
+		free_dip_policy = 1
+	}
+	QBR_idea_3 = {
+		advisor_pool = 2
+	}
+	QBR_idea_4 = {
+		heavy_ship_power = 0.20
+	}
+	QBR_idea_5 = {
+		war_exhaustion = -0.10
+	}
+	QBR_idea_6 = {
+		global_sailors_modifier = 0.4
+	}
+	QBR_idea_7 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+}
+
+QBS_ideas = {
+	start = {
+		disengagement_chance = 0.20
+		siege_ability = 0.20
+	}
+	bonus = {
+		possible_mil_policy = 1
+	}
+	trigger = {
+		tag = QBS
+	}
+	free = yes
+	QBS_idea_1 = {
+		mercenary_manpower = 0.500
+	}
+	QBS_idea_2 = {
+		diplomats = 1
+	}
+	QBS_idea_3 = {
+		devotion = 1.0
+	}
+	QBS_idea_4 = {
+		infantry_cost = -0.15
+	}
+	QBS_idea_5 = {
+		global_missionary_strength = 0.020
+	}
+	QBS_idea_6 = {
+		light_ship_power = 0.15
+	}
+	QBS_idea_7 = {
+		trade_steering = 0.20
+	}
+}
+
+QBT_ideas = {
+	start = {
+		tolerance_own = 2
+		land_morale = 0.20
+	}
+	bonus = {
+		cavalry_power = 0.20
+	}
+	trigger = {
+		tag = QBT
+	}
+	free = yes
+	QBT_idea_1 = {
+		idea_cost = -0.05
+	}
+	QBT_idea_2 = {
+		stability_cost_modifier = -0.20
+	}
+	QBT_idea_3 = {
+		culture_conversion_cost = -0.20
+	}
+	QBT_idea_4 = {
+		navy_tradition = 1.0
+	}
+	QBT_idea_5 = {
+		army_tradition_decay = -0.010
+	}
+	QBT_idea_6 = {
+		land_forcelimit_modifier = 0.300
+	}
+	QBT_idea_7 = {
+		leader_siege = 1
+	}
+}
+
+QBU_ideas = {
+	start = {
+		global_manpower_modifier = 0.225
+		naval_maintenance_modifier = -0.15
+	}
+	bonus = {
+		army_tradition = 1.0
+	}
+	trigger = {
+		tag = QBU
+	}
+	free = yes
+	QBU_idea_1 = {
+		enemy_core_creation = 0.60
+	}
+	QBU_idea_2 = {
+		global_sailors_modifier = 0.4
+	}
+	QBU_idea_3 = {
+		development_cost = -0.2
+	}
+	QBU_idea_4 = {
+		merchants = 1
+	}
+	QBU_idea_5 = {
+		tolerance_heretic = 2
+	}
+	QBU_idea_6 = {
+		prestige_from_land = 0.75
+	}
+	QBU_idea_7 = {
+		army_tradition_decay = -0.010
+	}
+}
+
+QBV_ideas = {
+	start = {
+		naval_forcelimit_modifier = 0.300
+		free_mil_policy = 1
+	}
+	bonus = {
+		land_forcelimit_modifier = 0.300
+	}
+	trigger = {
+		tag = QBV
+	}
+	free = yes
+	QBV_idea_1 = {
+		years_of_nationalism = -5
+	}
+	QBV_idea_2 = {
+		discipline = 0.100
+	}
+	QBV_idea_3 = {
+		range = 0.4
+	}
+	QBV_idea_4 = {
+		trade_steering = 0.20
+	}
+	QBV_idea_5 = {
+		global_colonial_growth = 20
+	}
+	QBV_idea_6 = {
+		ship_durability = 0.20
+	}
+	QBV_idea_7 = {
+		war_exhaustion = -0.10
+	}
+}
+
+QBW_ideas = {
+	start = {
+		leader_land_shock = 1
+		diplomatic_upkeep = 2
+	}
+	bonus = {
+		global_prov_trade_power_modifier = 0.20
+	}
+	trigger = {
+		tag = QBW
+	}
+	free = yes
+	QBW_idea_1 = {
+		hostile_attrition = 2.0
+	}
+	QBW_idea_2 = {
+		defensiveness = 0.10
+	}
+	QBW_idea_3 = {
+		cavalry_cost = -0.05
+	}
+	QBW_idea_4 = {
+		free_mil_policy = 1
+	}
+	QBW_idea_5 = {
+		cavalry_power = 0.05
+	}
+	QBW_idea_6 = {
+		free_dip_policy = 1
+	}
+	QBW_idea_7 = {
+		war_exhaustion_cost = -0.10
+	}
+}
+
+QBX_ideas = {
+	start = {
+		trade_efficiency = 0.20
+		global_missionary_strength = 0.020
+	}
+	bonus = {
+		reinforce_speed = 0.300
+	}
+	trigger = {
+		tag = QBX
+	}
+	free = yes
+	QBX_idea_1 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QBX_idea_2 = {
+		tolerance_heretic = 2
+	}
+	QBX_idea_3 = {
+		spy_offence = 0.4
+	}
+	QBX_idea_4 = {
+		sailors_recovery_speed = 0.20
+	}
+	QBX_idea_5 = {
+		heir_chance = 1.00
+	}
+	QBX_idea_6 = {
+		global_colonial_growth = 20
+	}
+	QBX_idea_7 = {
+		enemy_core_creation = 0.60
+	}
+}
+
+QBY_ideas = {
+	start = {
+		mercenary_manpower = 0.250
+		manpower_in_culture_group_provinces = 0.375
+	}
+	bonus = {
+		imperial_authority = 0.2
+	}
+	trigger = {
+		tag = QBY
+	}
+	free = yes
+	QBY_idea_1 = {
+		reinforce_speed = 0.150
+	}
+	QBY_idea_2 = {
+		free_dip_policy = 1
+	}
+	QBY_idea_3 = {
+		prestige_decay = -0.010
+	}
+	QBY_idea_4 = {
+		leader_naval_fire = 1
+	}
+	QBY_idea_5 = {
+		global_autonomy = -0.10
+	}
+	QBY_idea_6 = {
+		advisor_cost = -0.10
+	}
+	QBY_idea_7 = {
+		possible_adm_policy = 1
+	}
+}
+
+QBZ_ideas = {
+	start = {
+		heir_chance = 0.75
+		global_sailors_modifier = 0.4
+	}
+	bonus = {
+		build_cost = -0.20
+	}
+	trigger = {
+		tag = QBZ
+	}
+	free = yes
+	QBZ_idea_1 = {
+		enemy_core_creation = 0.60
+	}
+	QBZ_idea_2 = {
+		leader_land_manuever = 2
+	}
+	QBZ_idea_3 = {
+		global_ship_recruit_speed = -0.10
+	}
+	QBZ_idea_4 = {
+		transport_cost = -0.10
+	}
+	QBZ_idea_5 = {
+		possible_dip_policy = 1
+	}
+	QBZ_idea_6 = {
+		mercenary_manpower = 0.250
+	}
+	QBZ_idea_7 = {
+		advisor_cost = -0.20
+	}
+}
+
+QCA_ideas = {
+	start = {
+		reinforce_speed = 0.300
+		diplomatic_upkeep = 2
+	}
+	bonus = {
+		global_tax_modifier = 0.20
+	}
+	trigger = {
+		tag = QCA
+	}
+	free = yes
+	QCA_idea_1 = {
+		blockade_efficiency = 0.4
+	}
+	QCA_idea_2 = {
+		prestige_decay = -0.020
+	}
+	QCA_idea_3 = {
+		yearly_karma_decay = 0.20
+	}
+	QCA_idea_4 = {
+		global_manpower_modifier = 0.300
+	}
+	QCA_idea_5 = {
+		production_efficiency = 0.20
+	}
+	QCA_idea_6 = {
+		global_tariffs = 0.20
+	}
+	QCA_idea_7 = {
+		infantry_cost = -0.20
+	}
+}
+
+QCB_ideas = {
+	start = {
+		idea_cost = -0.10
+		enemy_core_creation = 0.60
+	}
+	bonus = {
+		navy_tradition_decay = -0.010
+	}
+	trigger = {
+		tag = QCB
+	}
+	free = yes
+	QCB_idea_1 = {
+		production_efficiency = 0.20
+	}
+	QCB_idea_2 = {
+		manpower_in_own_culture_provinces = 0.375
+	}
+	QCB_idea_3 = {
+		leader_land_fire = 1
+	}
+	QCB_idea_4 = {
+		blockade_efficiency = 0.4
+	}
+	QCB_idea_5 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QCB_idea_6 = {
+		inflation_action_cost = -0.20
+	}
+	QCB_idea_7 = {
+		global_colonial_growth = 15
+	}
+}
+
+QCC_ideas = {
+	start = {
+		manpower_in_culture_group_provinces = 0.125
+		culture_conversion_cost = -0.10
+	}
+	bonus = {
+		interest = -1.0
+	}
+	trigger = {
+		tag = QCC
+	}
+	free = yes
+	QCC_idea_1 = {
+		republican_tradition = 0.30
+	}
+	QCC_idea_2 = {
+		privateer_efficiency = 0.300
+	}
+	QCC_idea_3 = {
+		land_forcelimit_modifier = 0.225
+	}
+	QCC_idea_4 = {
+		tolerance_heretic = 2
+	}
+	QCC_idea_5 = {
+		manpower_in_accepted_culture_provinces = 0.250
+	}
+	QCC_idea_6 = {
+		army_tradition = 1.0
+	}
+	QCC_idea_7 = {
+		yearly_karma_decay = 0.05
+	}
+}
+
+QCD_ideas = {
+	start = {
+		leader_land_manuever = 1
+		years_of_nationalism = -10
+	}
+	bonus = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	trigger = {
+		tag = QCD
+	}
+	free = yes
+	QCD_idea_1 = {
+		global_regiment_recruit_speed = -0.15
+	}
+	QCD_idea_2 = {
+		galley_cost = -0.05
+	}
+	QCD_idea_3 = {
+		naval_morale = 0.20
+	}
+	QCD_idea_4 = {
+		leader_naval_manuever = 2
+	}
+	QCD_idea_5 = {
+		global_tax_modifier = 0.05
+	}
+	QCD_idea_6 = {
+		imperial_authority = 0.2
+	}
+	QCD_idea_7 = {
+		land_morale = 0.10
+	}
+}
+
+QCE_ideas = {
+	start = {
+		possible_adm_policy = 1
+		discipline = 0.075
+	}
+	bonus = {
+		inflation_reduction = 0.15
+	}
+	trigger = {
+		tag = QCE
+	}
+	free = yes
+	QCE_idea_1 = {
+		years_of_nationalism = -10
+	}
+	QCE_idea_2 = {
+		hostile_attrition = 2.0
+	}
+	QCE_idea_3 = {
+		advisor_cost = -0.20
+	}
+	QCE_idea_4 = {
+		legitimacy = 1.0
+	}
+	QCE_idea_5 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QCE_idea_6 = {
+		imperial_authority = 0.2
+	}
+	QCE_idea_7 = {
+		land_maintenance_modifier = -0.20
+	}
+}
+
+QCF_ideas = {
+	start = {
+		diplomatic_upkeep = 2
+		global_tax_modifier = 0.20
+	}
+	bonus = {
+		global_unrest = -2.0
+	}
+	trigger = {
+		tag = QCF
+	}
+	free = yes
+	QCF_idea_1 = {
+		culture_conversion_cost = -0.20
+	}
+	QCF_idea_2 = {
+		range = 0.4
+	}
+	QCF_idea_3 = {
+		missionaries = 1
+	}
+	QCF_idea_4 = {
+		global_missionary_strength = 0.010
+	}
+	QCF_idea_5 = {
+		naval_morale = 0.15
+	}
+	QCF_idea_6 = {
+		yearly_karma_decay = 0.15
+	}
+	QCF_idea_7 = {
+		religious_unity = 0.300
+	}
+}
+
+QCG_ideas = {
+	start = {
+		naval_maintenance_modifier = -0.15
+		possible_dip_policy = 1
+	}
+	bonus = {
+		possible_adm_policy = 1
+	}
+	trigger = {
+		tag = QCG
+	}
+	free = yes
+	QCG_idea_1 = {
+		defensiveness = 0.20
+	}
+	QCG_idea_2 = {
+		range = 0.3
+	}
+	QCG_idea_3 = {
+		sailors_recovery_speed = 0.10
+	}
+	QCG_idea_4 = {
+		light_ship_cost = -0.10
+	}
+	QCG_idea_5 = {
+		transport_cost = -0.15
+	}
+	QCG_idea_6 = {
+		global_autonomy = -0.10
+	}
+	QCG_idea_7 = {
+		devotion = 1.0
+	}
+}
+
+QCH_ideas = {
+	start = {
+		land_morale = 0.20
+		prestige_decay = -0.010
+	}
+	bonus = {
+		global_missionary_strength = 0.020
+	}
+	trigger = {
+		tag = QCH
+	}
+	free = yes
+	QCH_idea_1 = {
+		tolerance_heathen = 2
+	}
+	QCH_idea_2 = {
+		culture_conversion_cost = -0.15
+	}
+	QCH_idea_3 = {
+		infantry_power = 0.10
+	}
+	QCH_idea_4 = {
+		war_exhaustion = -0.10
+	}
+	QCH_idea_5 = {
+		legitimacy = 1.0
+	}
+	QCH_idea_6 = {
+		leader_naval_fire = 2
+	}
+	QCH_idea_7 = {
+		global_regiment_recruit_speed = -0.15
+	}
+}
+
+QCI_ideas = {
+	start = {
+		infantry_power = 0.15
+		leader_land_shock = 1
+	}
+	bonus = {
+		leader_siege = 1
+	}
+	trigger = {
+		tag = QCI
+	}
+	free = yes
+	QCI_idea_1 = {
+		merc_maintenance_modifier = -0.2
+	}
+	QCI_idea_2 = {
+		leader_land_manuever = 2
+	}
+	QCI_idea_3 = {
+		female_advisor_chance = 1.0
+	}
+	QCI_idea_4 = {
+		inflation_action_cost = -0.05
+	}
+	QCI_idea_5 = {
+		siege_ability = 0.10
+	}
+	QCI_idea_6 = {
+		light_ship_cost = -0.20
+	}
+	QCI_idea_7 = {
+		naval_morale = 0.10
+	}
+}
+
+QCJ_ideas = {
+	start = {
+		hostile_attrition = 2.0
+		merc_maintenance_modifier = -0.4
+	}
+	bonus = {
+		global_trade_power = 0.20
+	}
+	trigger = {
+		tag = QCJ
+	}
+	free = yes
+	QCJ_idea_1 = {
+		technology_cost = -0.10
+	}
+	QCJ_idea_2 = {
+		religious_unity = 0.300
+	}
+	QCJ_idea_3 = {
+		reinforce_speed = 0.300
+	}
+	QCJ_idea_4 = {
+		navy_tradition_decay = -0.010
+	}
+	QCJ_idea_5 = {
+		prestige_decay = -0.020
+	}
+	QCJ_idea_6 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QCJ_idea_7 = {
+		discipline = 0.100
+	}
+}
+
+QCK_ideas = {
+	start = {
+		manpower_in_own_culture_provinces = 0.500
+		production_efficiency = 0.20
+	}
+	bonus = {
+		vassal_income = 0.15
+	}
+	trigger = {
+		tag = QCK
+	}
+	free = yes
+	QCK_idea_1 = {
+		heavy_ship_cost = -0.20
+	}
+	QCK_idea_2 = {
+		cavalry_cost = -0.20
+	}
+	QCK_idea_3 = {
+		interest = -1.0
+	}
+	QCK_idea_4 = {
+		prestige_from_naval = 1.00
+	}
+	QCK_idea_5 = {
+		light_ship_power = 0.20
+	}
+	QCK_idea_6 = {
+		global_regiment_recruit_speed = -0.20
+	}
+	QCK_idea_7 = {
+		global_missionary_strength = 0.020
+	}
+}
+
+QCL_ideas = {
+	start = {
+		free_dip_policy = 1
+		global_tax_modifier = 0.10
+	}
+	bonus = {
+		republican_tradition = 0.15
+	}
+	trigger = {
+		tag = QCL
+	}
+	free = yes
+	QCL_idea_1 = {
+		manpower_in_culture_group_provinces = 0.375
+	}
+	QCL_idea_2 = {
+		global_sailors_modifier = 0.1
+	}
+	QCL_idea_3 = {
+		free_adm_policy = 1
+	}
+	QCL_idea_4 = {
+		female_advisor_chance = 1.0
+	}
+	QCL_idea_5 = {
+		global_tariffs = 0.10
+	}
+	QCL_idea_6 = {
+		possible_dip_policy = 1
+	}
+	QCL_idea_7 = {
+		free_mil_policy = 1
+	}
+}
+
+QCM_ideas = {
+	start = {
+		leader_land_fire = 1
+		possible_adm_policy = 1
+	}
+	bonus = {
+		diplomatic_upkeep = 1
+	}
+	trigger = {
+		tag = QCM
+	}
+	free = yes
+	QCM_idea_1 = {
+		global_unrest = -1.0
+	}
+	QCM_idea_2 = {
+		legitimacy = 1.0
+	}
+	QCM_idea_3 = {
+		free_mil_policy = 1
+	}
+	QCM_idea_4 = {
+		navy_tradition = 0.5
+	}
+	QCM_idea_5 = {
+		colonists = 1
+	}
+	QCM_idea_6 = {
+		reinforce_speed = 0.225
+	}
+	QCM_idea_7 = {
+		merc_maintenance_modifier = -0.2
+	}
+}
+
+QCN_ideas = {
+	start = {
+		land_maintenance_modifier = -0.20
+		prestige_from_naval = 0.75
+	}
+	bonus = {
+		leader_naval_manuever = 1
+	}
+	trigger = {
+		tag = QCN
+	}
+	free = yes
+	QCN_idea_1 = {
+		naval_maintenance_modifier = -0.15
+	}
+	QCN_idea_2 = {
+		global_sailors_modifier = 0.4
+	}
+	QCN_idea_3 = {
+		infantry_power = 0.10
+	}
+	QCN_idea_4 = {
+		navy_tradition = 1.0
+	}
+	QCN_idea_5 = {
+		leader_siege = 1
+	}
+	QCN_idea_6 = {
+		advisor_pool = 2
+	}
+	QCN_idea_7 = {
+		free_adm_policy = 1
+	}
+}
+
+QCO_ideas = {
+	start = {
+		global_spy_defence = 0.3
+		global_prov_trade_power_modifier = 0.10
+	}
+	bonus = {
+		interest = -1.0
+	}
+	trigger = {
+		tag = QCO
+	}
+	free = yes
+	QCO_idea_1 = {
+		artillery_power = 0.20
+	}
+	QCO_idea_2 = {
+		leader_land_fire = 1
+	}
+	QCO_idea_3 = {
+		leader_land_manuever = 2
+	}
+	QCO_idea_4 = {
+		global_sailors_modifier = 0.3
+	}
+	QCO_idea_5 = {
+		heavy_ship_cost = -0.20
+	}
+	QCO_idea_6 = {
+		merc_maintenance_modifier = -0.2
+	}
+	QCO_idea_7 = {
+		galley_cost = -0.15
+	}
+}
+
+QCP_ideas = {
+	start = {
+		advisor_pool = 1
+		free_adm_policy = 1
+	}
+	bonus = {
+		diplomats = 1
+	}
+	trigger = {
+		tag = QCP
+	}
+	free = yes
+	QCP_idea_1 = {
+		prestige_from_land = 1.00
+	}
+	QCP_idea_2 = {
+		fort_maintenance_modifier = -0.15
+	}
+	QCP_idea_3 = {
+		development_cost = -0.1
+	}
+	QCP_idea_4 = {
+		free_mil_policy = 1
+	}
+	QCP_idea_5 = {
+		global_tax_modifier = 0.20
+	}
+	QCP_idea_6 = {
+		navy_tradition_decay = -0.005
+	}
+	QCP_idea_7 = {
+		inflation_reduction = 0.15
+	}
+}
+
+QCQ_ideas = {
+	start = {
+		inflation_reduction = 0.20
+		army_tradition = 1.0
+	}
+	bonus = {
+		spy_offence = 0.4
+	}
+	trigger = {
+		tag = QCQ
+	}
+	free = yes
+	QCQ_idea_1 = {
+		leader_land_shock = 1
+	}
+	QCQ_idea_2 = {
+		prestige = 1.0
+	}
+	QCQ_idea_3 = {
+		disengagement_chance = 0.20
+	}
+	QCQ_idea_4 = {
+		tolerance_own = 2
+	}
+	QCQ_idea_5 = {
+		global_trade_power = 0.20
+	}
+	QCQ_idea_6 = {
+		trade_steering = 0.20
+	}
+	QCQ_idea_7 = {
+		enemy_core_creation = 0.60
+	}
+}
+
+QCR_ideas = {
+	start = {
+		war_exhaustion = -0.10
+		free_mil_policy = 1
+	}
+	bonus = {
+		artillery_cost = -0.10
+	}
+	trigger = {
+		tag = QCR
+	}
+	free = yes
+	QCR_idea_1 = {
+		colonists = 1
+	}
+	QCR_idea_2 = {
+		prestige_from_land = 0.75
+	}
+	QCR_idea_3 = {
+		transport_cost = -0.10
+	}
+	QCR_idea_4 = {
+		stability_cost_modifier = -0.10
+	}
+	QCR_idea_5 = {
+		global_trade_power = 0.20
+	}
+	QCR_idea_6 = {
+		merc_maintenance_modifier = -0.4
+	}
+	QCR_idea_7 = {
+		global_tariffs = 0.20
+	}
+}
+
+QCS_ideas = {
+	start = {
+		global_manpower_modifier = 0.300
+		tolerance_heretic = 1
+	}
+	bonus = {
+		possible_mil_policy = 1
+	}
+	trigger = {
+		tag = QCS
+	}
+	free = yes
+	QCS_idea_1 = {
+		war_exhaustion_cost = -0.15
+	}
+	QCS_idea_2 = {
+		enemy_core_creation = 0.15
+	}
+	QCS_idea_3 = {
+		culture_conversion_cost = -0.15
+	}
+	QCS_idea_4 = {
+		free_dip_policy = 1
+	}
+	QCS_idea_5 = {
+		fort_maintenance_modifier = -0.10
+	}
+	QCS_idea_6 = {
+		leader_land_shock = 1
+	}
+	QCS_idea_7 = {
+		free_mil_policy = 1
+	}
+}
+
+QCT_ideas = {
+	start = {
+		core_creation = -0.20
+		navy_tradition = 1.0
+	}
+	bonus = {
+		heir_chance = 1.00
+	}
+	trigger = {
+		tag = QCT
+	}
+	free = yes
+	QCT_idea_1 = {
+		heavy_ship_cost = -0.20
+	}
+	QCT_idea_2 = {
+		sailors_recovery_speed = 0.20
+	}
+	QCT_idea_3 = {
+		artillery_power = 0.20
+	}
+	QCT_idea_4 = {
+		spy_offence = 0.4
+	}
+	QCT_idea_5 = {
+		heavy_ship_power = 0.20
+	}
+	QCT_idea_6 = {
+		global_unrest = -2.0
+	}
+	QCT_idea_7 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+}
+
+QCU_ideas = {
+	start = {
+		free_mil_policy = 1
+		leader_land_shock = 1
+	}
+	bonus = {
+		years_of_nationalism = -5
+	}
+	trigger = {
+		tag = QCU
+	}
+	free = yes
+	QCU_idea_1 = {
+		inflation_action_cost = -0.10
+	}
+	QCU_idea_2 = {
+		global_missionary_strength = 0.005
+	}
+	QCU_idea_3 = {
+		disengagement_chance = 0.05
+	}
+	QCU_idea_4 = {
+		possible_dip_policy = 1
+	}
+	QCU_idea_5 = {
+		transport_power = 0.1
+	}
+	QCU_idea_6 = {
+		vassal_forcelimit_bonus = 1.0
+	}
+	QCU_idea_7 = {
+		missionaries = 2
+	}
+}
+
+QCV_ideas = {
+	start = {
+		manpower_in_own_culture_provinces = 0.500
+		heavy_ship_cost = -0.20
+	}
+	bonus = {
+		global_ship_recruit_speed = -0.20
+	}
+	trigger = {
+		tag = QCV
+	}
+	free = yes
+	QCV_idea_1 = {
+		ship_durability = 0.20
+	}
+	QCV_idea_2 = {
+		years_of_nationalism = -10
+	}
+	QCV_idea_3 = {
+		build_cost = -0.20
+	}
+	QCV_idea_4 = {
+		prestige = 2.0
+	}
+	QCV_idea_5 = {
+		colonists = 1
+	}
+	QCV_idea_6 = {
+		hostile_attrition = 2.0
+	}
+	QCV_idea_7 = {
+		naval_morale = 0.20
+	}
+}
+
+QCW_ideas = {
+	start = {
+		yearly_karma_decay = 0.10
+		free_dip_policy = 1
+	}
+	bonus = {
+		leader_naval_manuever = 2
+	}
+	trigger = {
+		tag = QCW
+	}
+	free = yes
+	QCW_idea_1 = {
+		privateer_efficiency = 0.075
+	}
+	QCW_idea_2 = {
+		manpower_in_accepted_culture_provinces = 0.250
+	}
+	QCW_idea_3 = {
+		leader_land_manuever = 2
+	}
+	QCW_idea_4 = {
+		global_trade_power = 0.10
+	}
+	QCW_idea_5 = {
+		stability_cost_modifier = -0.10
+	}
+	QCW_idea_6 = {
+		years_of_nationalism = -5
+	}
+	QCW_idea_7 = {
+		heir_chance = 0.50
+	}
+}
+
+QCX_ideas = {
+	start = {
+		leader_land_manuever = 2
+		global_tax_modifier = 0.20
+	}
+	bonus = {
+		global_colonial_growth = 20
+	}
+	trigger = {
+		tag = QCX
+	}
+	free = yes
+	QCX_idea_1 = {
+		cavalry_cost = -0.10
+	}
+	QCX_idea_2 = {
+		legitimacy = 1.0
+	}
+	QCX_idea_3 = {
+		galley_power = 0.15
+	}
+	QCX_idea_4 = {
+		transport_cost = -0.20
+	}
+	QCX_idea_5 = {
+		mercenary_manpower = 0.500
+	}
+	QCX_idea_6 = {
+		vassal_income = 0.10
+	}
+	QCX_idea_7 = {
+		prestige_from_naval = 0.75
+	}
+}
+
+QCY_ideas = {
+	start = {
+		global_missionary_strength = 0.020
+		navy_tradition_decay = -0.010
+	}
+	bonus = {
+		blockade_efficiency = 0.2
+	}
+	trigger = {
+		tag = QCY
+	}
+	free = yes
+	QCY_idea_1 = {
+		tolerance_heretic = 2
+	}
+	QCY_idea_2 = {
+		leader_land_shock = 1
+	}
+	QCY_idea_3 = {
+		possible_adm_policy = 1
+	}
+	QCY_idea_4 = {
+		defensiveness = 0.05
+	}
+	QCY_idea_5 = {
+		missionaries = 1
+	}
+	QCY_idea_6 = {
+		global_autonomy = -0.10
+	}
+	QCY_idea_7 = {
+		range = 0.2
+	}
+}
+
+QCZ_ideas = {
+	start = {
+		naval_maintenance_modifier = -0.20
+		years_of_nationalism = -10
+	}
+	bonus = {
+		trade_efficiency = 0.20
+	}
+	trigger = {
+		tag = QCZ
+	}
+	free = yes
+	QCZ_idea_1 = {
+		artillery_power = 0.20
+	}
+	QCZ_idea_2 = {
+		tolerance_heretic = 2
+	}
+	QCZ_idea_3 = {
+		defensiveness = 0.20
+	}
+	QCZ_idea_4 = {
+		global_manpower_modifier = 0.300
+	}
+	QCZ_idea_5 = {
+		global_sailors_modifier = 0.4
+	}
+	QCZ_idea_6 = {
+		cavalry_cost = -0.20
+	}
+	QCZ_idea_7 = {
+		advisor_pool = 2
+	}
+}
+
+QDA_ideas = {
+	start = {
+		artillery_cost = -0.20
+		land_morale = 0.20
+	}
+	bonus = {
+		spy_offence = 0.4
+	}
+	trigger = {
+		tag = QDA
+	}
+	free = yes
+	QDA_idea_1 = {
+		discipline = 0.100
+	}
+	QDA_idea_2 = {
+		inflation_reduction = 0.20
+	}
+	QDA_idea_3 = {
+		build_cost = -0.20
+	}
+	QDA_idea_4 = {
+		possible_adm_policy = 1
+	}
+	QDA_idea_5 = {
+		manpower_recovery_speed = 0.20
+	}
+	QDA_idea_6 = {
+		heavy_ship_power = 0.20
+	}
+	QDA_idea_7 = {
+		global_colonial_growth = 20
+	}
+}
+
+QDB_ideas = {
+	start = {
+		army_tradition = 1.0
+		defensiveness = 0.15
+	}
+	bonus = {
+		cavalry_power = 0.15
+	}
+	trigger = {
+		tag = QDB
+	}
+	free = yes
+	QDB_idea_1 = {
+		privateer_efficiency = 0.300
+	}
+	QDB_idea_2 = {
+		trade_efficiency = 0.20
+	}
+	QDB_idea_3 = {
+		leader_naval_shock = 2
+	}
+	QDB_idea_4 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QDB_idea_5 = {
+		global_ship_recruit_speed = -0.15
+	}
+	QDB_idea_6 = {
+		prestige_from_naval = 0.75
+	}
+	QDB_idea_7 = {
+		production_efficiency = 0.20
+	}
+}
+
+QDC_ideas = {
+	start = {
+		heir_chance = 1.00
+		global_regiment_recruit_speed = -0.20
+	}
+	bonus = {
+		leader_land_manuever = 2
+	}
+	trigger = {
+		tag = QDC
+	}
+	free = yes
+	QDC_idea_1 = {
+		global_manpower_modifier = 0.300
+	}
+	QDC_idea_2 = {
+		imperial_authority = 0.1
+	}
+	QDC_idea_3 = {
+		possible_mil_policy = 1
+	}
+	QDC_idea_4 = {
+		vassal_forcelimit_bonus = 2.0
+	}
+	QDC_idea_5 = {
+		enemy_core_creation = 0.30
+	}
+	QDC_idea_6 = {
+		transport_power = 0.4
+	}
+	QDC_idea_7 = {
+		manpower_recovery_speed = 0.20
+	}
+}
+
+QDD_ideas = {
+	start = {
+		heavy_ship_cost = -0.20
+		global_unrest = -2.0
+	}
+	bonus = {
+		global_tax_modifier = 0.20
+	}
+	trigger = {
+		tag = QDD
+	}
+	free = yes
+	QDD_idea_1 = {
+		tolerance_own = 2
+	}
+	QDD_idea_2 = {
+		cavalry_power = 0.10
+	}
+	QDD_idea_3 = {
+		global_trade_power = 0.20
+	}
+	QDD_idea_4 = {
+		discipline = 0.050
+	}
+	QDD_idea_5 = {
+		trade_steering = 0.20
+	}
+	QDD_idea_6 = {
+		technology_cost = -0.10
+	}
+	QDD_idea_7 = {
+		galley_cost = -0.20
+	}
+}
+
+QDE_ideas = {
+	start = {
+		global_unrest = -1.5
+		tolerance_own = 2
+	}
+	bonus = {
+		blockade_efficiency = 0.3
+	}
+	trigger = {
+		tag = QDE
+	}
+	free = yes
+	QDE_idea_1 = {
+		years_of_nationalism = -10
+	}
+	QDE_idea_2 = {
+		tolerance_heathen = 2
+	}
+	QDE_idea_3 = {
+		transport_cost = -0.15
+	}
+	QDE_idea_4 = {
+		sailors_recovery_speed = 0.20
+	}
+	QDE_idea_5 = {
+		leader_naval_shock = 1
+	}
+	QDE_idea_6 = {
+		leader_land_fire = 1
+	}
+	QDE_idea_7 = {
+		reinforce_speed = 0.300
+	}
+}
+
+QDF_ideas = {
+	start = {
+		infantry_power = 0.15
+		artillery_cost = -0.20
+	}
+	bonus = {
+		prestige_from_land = 0.50
+	}
+	trigger = {
+		tag = QDF
+	}
+	free = yes
+	QDF_idea_1 = {
+		manpower_recovery_speed = 0.20
+	}
+	QDF_idea_2 = {
+		inflation_action_cost = -0.20
+	}
+	QDF_idea_3 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	QDF_idea_4 = {
+		galley_cost = -0.20
+	}
+	QDF_idea_5 = {
+		technology_cost = -0.10
+	}
+	QDF_idea_6 = {
+		yearly_karma_decay = 0.20
+	}
+	QDF_idea_7 = {
+		spy_offence = 0.4
+	}
+}
+
+QDG_ideas = {
+	start = {
+		leader_naval_manuever = 2
+		cavalry_cost = -0.15
+	}
+	bonus = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	trigger = {
+		tag = QDG
+	}
+	free = yes
+	QDG_idea_1 = {
+		global_spy_defence = 0.2
+	}
+	QDG_idea_2 = {
+		horde_unity = 1.0
+	}
+	QDG_idea_3 = {
+		range = 0.4
+	}
+	QDG_idea_4 = {
+		yearly_karma_decay = 0.20
+	}
+	QDG_idea_5 = {
+		core_creation = -0.20
+	}
+	QDG_idea_6 = {
+		devotion = 1.0
+	}
+	QDG_idea_7 = {
+		global_prov_trade_power_modifier = 0.15
+	}
+}
+
+QDH_ideas = {
+	start = {
+		enemy_core_creation = 0.60
+		global_missionary_strength = 0.020
+	}
+	bonus = {
+		transport_power = 0.4
+	}
+	trigger = {
+		tag = QDH
+	}
+	free = yes
+	QDH_idea_1 = {
+		global_colonial_growth = 20
+	}
+	QDH_idea_2 = {
+		mercenary_manpower = 0.500
+	}
+	QDH_idea_3 = {
+		tolerance_heretic = 2
+	}
+	QDH_idea_4 = {
+		global_manpower_modifier = 0.300
+	}
+	QDH_idea_5 = {
+		spy_offence = 0.4
+	}
+	QDH_idea_6 = {
+		sailors_recovery_speed = 0.20
+	}
+	QDH_idea_7 = {
+		imperial_authority = 0.2
+	}
+}
+
+QDI_ideas = {
+	start = {
+		cavalry_cost = -0.10
+		cavalry_power = 0.15
+	}
+	bonus = {
+		missionaries = 2
+	}
+	trigger = {
+		tag = QDI
+	}
+	free = yes
+	QDI_idea_1 = {
+		vassal_income = 0.15
+	}
+	QDI_idea_2 = {
+		land_morale = 0.15
+	}
+	QDI_idea_3 = {
+		blockade_efficiency = 0.3
+	}
+	QDI_idea_4 = {
+		leader_siege = 1
+	}
+	QDI_idea_5 = {
+		artillery_cost = -0.10
+	}
+	QDI_idea_6 = {
+		ae_impact = -0.10
+	}
+	QDI_idea_7 = {
+		diplomatic_upkeep = 2
+	}
+}
+
+QDJ_ideas = {
+	start = {
+		imperial_authority = 0.2
+		heavy_ship_power = 0.20
+	}
+	bonus = {
+		technology_cost = -0.10
+	}
+	trigger = {
+		tag = QDJ
+	}
+	free = yes
+	QDJ_idea_1 = {
+		manpower_in_accepted_culture_provinces = 0.250
+	}
+	QDJ_idea_2 = {
+		idea_cost = -0.05
+	}
+	QDJ_idea_3 = {
+		free_dip_policy = 1
+	}
+	QDJ_idea_4 = {
+		free_adm_policy = 1
+	}
+	QDJ_idea_5 = {
+		core_creation = -0.20
+	}
+	QDJ_idea_6 = {
+		global_tariffs = 0.20
+	}
+	QDJ_idea_7 = {
+		num_accepted_cultures = 4
+	}
+}
+
+QDK_ideas = {
+	start = {
+		inflation_reduction = 0.20
+		ship_durability = 0.20
+	}
+	bonus = {
+		republican_tradition = 0.15
+	}
+	trigger = {
+		tag = QDK
+	}
+	free = yes
+	QDK_idea_1 = {
+		land_forcelimit_modifier = 0.225
+	}
+	QDK_idea_2 = {
+		possible_mil_policy = 1
+	}
+	QDK_idea_3 = {
+		war_exhaustion = -0.10
+	}
+	QDK_idea_4 = {
+		free_mil_policy = 1
+	}
+	QDK_idea_5 = {
+		transport_power = 0.3
+	}
+	QDK_idea_6 = {
+		manpower_in_own_culture_provinces = 0.250
+	}
+	QDK_idea_7 = {
+		religious_unity = 0.300
+	}
+}
+
+QDL_ideas = {
+	start = {
+		prestige_decay = -0.020
+		leader_naval_manuever = 1
+	}
+	bonus = {
+		galley_power = 0.20
+	}
+	trigger = {
+		tag = QDL
+	}
+	free = yes
+	QDL_idea_1 = {
+		blockade_efficiency = 0.4
+	}
+	QDL_idea_2 = {
+		light_ship_power = 0.20
+	}
+	QDL_idea_3 = {
+		discipline = 0.100
+	}
+	QDL_idea_4 = {
+		num_accepted_cultures = 4
+	}
+	QDL_idea_5 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QDL_idea_6 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QDL_idea_7 = {
+		legitimacy = 1.0
+	}
+}
+
+QDM_ideas = {
+	start = {
+		tolerance_own = 2
+		galley_cost = -0.10
+	}
+	bonus = {
+		global_prov_trade_power_modifier = 0.15
+	}
+	trigger = {
+		tag = QDM
+	}
+	free = yes
+	QDM_idea_1 = {
+		legitimacy = 1.0
+	}
+	QDM_idea_2 = {
+		leader_naval_shock = 2
+	}
+	QDM_idea_3 = {
+		global_trade_power = 0.10
+	}
+	QDM_idea_4 = {
+		idea_cost = -0.05
+	}
+	QDM_idea_5 = {
+		transport_cost = -0.20
+	}
+	QDM_idea_6 = {
+		inflation_action_cost = -0.15
+	}
+	QDM_idea_7 = {
+		embargo_efficiency = 0.4
+	}
+}
+
+QDN_ideas = {
+	start = {
+		spy_offence = 0.4
+		production_efficiency = 0.20
+	}
+	bonus = {
+		heavy_ship_power = 0.20
+	}
+	trigger = {
+		tag = QDN
+	}
+	free = yes
+	QDN_idea_1 = {
+		prestige_from_naval = 1.00
+	}
+	QDN_idea_2 = {
+		cavalry_cost = -0.20
+	}
+	QDN_idea_3 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QDN_idea_4 = {
+		global_manpower_modifier = 0.300
+	}
+	QDN_idea_5 = {
+		navy_tradition_decay = -0.010
+	}
+	QDN_idea_6 = {
+		transport_power = 0.4
+	}
+	QDN_idea_7 = {
+		global_sailors_modifier = 0.4
+	}
+}
+
+QDO_ideas = {
+	start = {
+		artillery_cost = -0.20
+		global_tariffs = 0.20
+	}
+	bonus = {
+		free_adm_policy = 1
+	}
+	trigger = {
+		tag = QDO
+	}
+	free = yes
+	QDO_idea_1 = {
+		heavy_ship_cost = -0.20
+	}
+	QDO_idea_2 = {
+		reinforce_speed = 0.300
+	}
+	QDO_idea_3 = {
+		infantry_power = 0.20
+	}
+	QDO_idea_4 = {
+		siege_ability = 0.20
+	}
+	QDO_idea_5 = {
+		naval_morale = 0.20
+	}
+	QDO_idea_6 = {
+		light_ship_power = 0.20
+	}
+	QDO_idea_7 = {
+		blockade_efficiency = 0.4
+	}
+}
+
+QDP_ideas = {
+	start = {
+		privateer_efficiency = 0.225
+		vassal_income = 0.20
+	}
+	bonus = {
+		horde_unity = 0.5
+	}
+	trigger = {
+		tag = QDP
+	}
+	free = yes
+	QDP_idea_1 = {
+		missionaries = 2
+	}
+	QDP_idea_2 = {
+		republican_tradition = 0.30
+	}
+	QDP_idea_3 = {
+		diplomatic_annexation_cost = -0.15
+	}
+	QDP_idea_4 = {
+		discipline = 0.050
+	}
+	QDP_idea_5 = {
+		army_tradition = 0.5
+	}
+	QDP_idea_6 = {
+		global_prov_trade_power_modifier = 0.10
+	}
+	QDP_idea_7 = {
+		prestige_from_naval = 0.50
+	}
+}
+
+QDQ_ideas = {
+	start = {
+		manpower_in_own_culture_provinces = 0.375
+		prestige_from_naval = 1.00
+	}
+	bonus = {
+		diplomatic_reputation = 2
+	}
+	trigger = {
+		tag = QDQ
+	}
+	free = yes
+	QDQ_idea_1 = {
+		female_advisor_chance = 1.0
+	}
+	QDQ_idea_2 = {
+		tolerance_heathen = 1
+	}
+	QDQ_idea_3 = {
+		missionaries = 2
+	}
+	QDQ_idea_4 = {
+		mercenary_manpower = 0.375
+	}
+	QDQ_idea_5 = {
+		horde_unity = 1.0
+	}
+	QDQ_idea_6 = {
+		devotion = 1.0
+	}
+	QDQ_idea_7 = {
+		heavy_ship_power = 0.20
+	}
+}
+
+QDR_ideas = {
+	start = {
+		manpower_in_accepted_culture_provinces = 0.500
+		ship_durability = 0.20
+	}
+	bonus = {
+		trade_steering = 0.20
+	}
+	trigger = {
+		tag = QDR
+	}
+	free = yes
+	QDR_idea_1 = {
+		global_ship_recruit_speed = -0.20
+	}
+	QDR_idea_2 = {
+		cavalry_cost = -0.20
+	}
+	QDR_idea_3 = {
+		transport_cost = -0.20
+	}
+	QDR_idea_4 = {
+		female_advisor_chance = 1.0
+	}
+	QDR_idea_5 = {
+		privateer_efficiency = 0.300
+	}
+	QDR_idea_6 = {
+		infantry_cost = -0.20
+	}
+	QDR_idea_7 = {
+		production_efficiency = 0.20
+	}
+}
+
+QDS_ideas = {
+	start = {
+		diplomatic_upkeep = 2
+		years_of_nationalism = -10
+	}
+	bonus = {
+		range = 0.2
+	}
+	trigger = {
+		tag = QDS
+	}
+	free = yes
+	QDS_idea_1 = {
+		global_colonial_growth = 15
+	}
+	QDS_idea_2 = {
+		infantry_power = 0.20
+	}
+	QDS_idea_3 = {
+		prestige_from_naval = 0.75
+	}
+	QDS_idea_4 = {
+		merc_maintenance_modifier = -0.2
+	}
+	QDS_idea_5 = {
+		vassal_forcelimit_bonus = 1.5
+	}
+	QDS_idea_6 = {
+		global_unrest = -2.0
+	}
+	QDS_idea_7 = {
+		enemy_core_creation = 0.60
+	}
+}
+
+QDT_ideas = {
+	start = {
+		galley_power = 0.15
+		war_exhaustion = -0.10
+	}
+	bonus = {
+		naval_forcelimit_modifier = 0.300
+	}
+	trigger = {
+		tag = QDT
+	}
+	free = yes
+	QDT_idea_1 = {
+		imperial_authority = 0.2
+	}
+	QDT_idea_2 = {
+		global_tax_modifier = 0.20
+	}
+	QDT_idea_3 = {
+		ae_impact = -0.20
+	}
+	QDT_idea_4 = {
+		global_spy_defence = 0.4
+	}
+	QDT_idea_5 = {
+		global_sailors_modifier = 0.4
+	}
+	QDT_idea_6 = {
+		global_tariffs = 0.20
+	}
+	QDT_idea_7 = {
+		army_tradition = 1.0
+	}
+}
+
+QDU_ideas = {
+	start = {
+		global_trade_power = 0.15
+		light_ship_cost = -0.15
+	}
+	bonus = {
+		possible_mil_policy = 1
+	}
+	trigger = {
+		tag = QDU
+	}
+	free = yes
+	QDU_idea_1 = {
+		interest = -1.0
+	}
+	QDU_idea_2 = {
+		enemy_core_creation = 0.15
+	}
+	QDU_idea_3 = {
+		discipline = 0.050
+	}
+	QDU_idea_4 = {
+		diplomats = 1
+	}
+	QDU_idea_5 = {
+		inflation_action_cost = -0.20
+	}
+	QDU_idea_6 = {
+		tolerance_heretic = 2
+	}
+	QDU_idea_7 = {
+		prestige_from_naval = 0.50
+	}
+}
+
+QDV_ideas = {
+	start = {
+		colonists = 1
+		merchants = 1
+	}
+	bonus = {
+		infantry_cost = -0.05
+	}
+	trigger = {
+		tag = QDV
+	}
+	free = yes
+	QDV_idea_1 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QDV_idea_2 = {
+		inflation_action_cost = -0.10
+	}
+	QDV_idea_3 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QDV_idea_4 = {
+		siege_ability = 0.15
+	}
+	QDV_idea_5 = {
+		religious_unity = 0.300
+	}
+	QDV_idea_6 = {
+		blockade_efficiency = 0.2
+	}
+	QDV_idea_7 = {
+		leader_naval_manuever = 2
+	}
+}
+
+QDW_ideas = {
+	start = {
+		years_of_nationalism = -10
+		global_trade_power = 0.20
+	}
+	bonus = {
+		sailors_recovery_speed = 0.20
+	}
+	trigger = {
+		tag = QDW
+	}
+	free = yes
+	QDW_idea_1 = {
+		inflation_reduction = 0.10
+	}
+	QDW_idea_2 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QDW_idea_3 = {
+		artillery_power = 0.20
+	}
+	QDW_idea_4 = {
+		defensiveness = 0.20
+	}
+	QDW_idea_5 = {
+		transport_cost = -0.20
+	}
+	QDW_idea_6 = {
+		interest = -1.0
+	}
+	QDW_idea_7 = {
+		army_tradition = 1.0
+	}
+}
+
+QDX_ideas = {
+	start = {
+		manpower_in_accepted_culture_provinces = 0.500
+		navy_tradition = 1.0
+	}
+	bonus = {
+		interest = -1.0
+	}
+	trigger = {
+		tag = QDX
+	}
+	free = yes
+	QDX_idea_1 = {
+		global_manpower_modifier = 0.300
+	}
+	QDX_idea_2 = {
+		army_tradition = 1.0
+	}
+	QDX_idea_3 = {
+		heavy_ship_cost = -0.20
+	}
+	QDX_idea_4 = {
+		hostile_attrition = 2.0
+	}
+	QDX_idea_5 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	QDX_idea_6 = {
+		global_regiment_recruit_speed = -0.20
+	}
+	QDX_idea_7 = {
+		possible_adm_policy = 1
+	}
+}
+
+QDY_ideas = {
+	start = {
+		religious_unity = 0.300
+		ae_impact = -0.20
+	}
+	bonus = {
+		global_tariffs = 0.20
+	}
+	trigger = {
+		tag = QDY
+	}
+	free = yes
+	QDY_idea_1 = {
+		stability_cost_modifier = -0.20
+	}
+	QDY_idea_2 = {
+		trade_efficiency = 0.20
+	}
+	QDY_idea_3 = {
+		army_tradition = 1.0
+	}
+	QDY_idea_4 = {
+		war_exhaustion_cost = -0.20
+	}
+	QDY_idea_5 = {
+		disengagement_chance = 0.20
+	}
+	QDY_idea_6 = {
+		army_tradition_decay = -0.010
+	}
+	QDY_idea_7 = {
+		build_cost = -0.20
+	}
+}
+
+QDZ_ideas = {
+	start = {
+		advisor_pool = 2
+		leader_naval_manuever = 2
+	}
+	bonus = {
+		global_prov_trade_power_modifier = 0.10
+	}
+	trigger = {
+		tag = QDZ
+	}
+	free = yes
+	QDZ_idea_1 = {
+		global_tariffs = 0.15
+	}
+	QDZ_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	QDZ_idea_3 = {
+		manpower_in_own_culture_provinces = 0.250
+	}
+	QDZ_idea_4 = {
+		heavy_ship_power = 0.20
+	}
+	QDZ_idea_5 = {
+		transport_cost = -0.10
+	}
+	QDZ_idea_6 = {
+		land_maintenance_modifier = -0.15
+	}
+	QDZ_idea_7 = {
+		religious_unity = 0.300
+	}
+}
+
+QEA_ideas = {
+	start = {
+		female_advisor_chance = 1.0
+		advisor_cost = -0.20
+	}
+	bonus = {
+		global_missionary_strength = 0.020
+	}
+	trigger = {
+		tag = QEA
+	}
+	free = yes
+	QEA_idea_1 = {
+		years_of_nationalism = -10
+	}
+	QEA_idea_2 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QEA_idea_3 = {
+		defensiveness = 0.20
+	}
+	QEA_idea_4 = {
+		tolerance_heretic = 2
+	}
+	QEA_idea_5 = {
+		global_sailors_modifier = 0.4
+	}
+	QEA_idea_6 = {
+		reinforce_speed = 0.300
+	}
+	QEA_idea_7 = {
+		heir_chance = 1.00
+	}
+}
+
+QEB_ideas = {
+	start = {
+		vassal_income = 0.20
+		trade_steering = 0.20
+	}
+	bonus = {
+		global_trade_power = 0.20
+	}
+	trigger = {
+		tag = QEB
+	}
+	free = yes
+	QEB_idea_1 = {
+		vassal_forcelimit_bonus = 2.0
+	}
+	QEB_idea_2 = {
+		global_tariffs = 0.20
+	}
+	QEB_idea_3 = {
+		build_cost = -0.20
+	}
+	QEB_idea_4 = {
+		navy_tradition_decay = -0.010
+	}
+	QEB_idea_5 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QEB_idea_6 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QEB_idea_7 = {
+		yearly_karma_decay = 0.20
+	}
+}
+
+QEC_ideas = {
+	start = {
+		light_ship_power = 0.20
+		merc_maintenance_modifier = -0.2
+	}
+	bonus = {
+		global_manpower_modifier = 0.300
+	}
+	trigger = {
+		tag = QEC
+	}
+	free = yes
+	QEC_idea_1 = {
+		stability_cost_modifier = -0.20
+	}
+	QEC_idea_2 = {
+		prestige_from_land = 0.50
+	}
+	QEC_idea_3 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QEC_idea_4 = {
+		free_dip_policy = 1
+	}
+	QEC_idea_5 = {
+		idea_cost = -0.05
+	}
+	QEC_idea_6 = {
+		colonists = 1
+	}
+	QEC_idea_7 = {
+		possible_mil_policy = 1
+	}
+}
+
+QED_ideas = {
+	start = {
+		diplomatic_upkeep = 2
+		ae_impact = -0.05
+	}
+	bonus = {
+		land_morale = 0.20
+	}
+	trigger = {
+		tag = QED
+	}
+	free = yes
+	QED_idea_1 = {
+		advisor_pool = 1
+	}
+	QED_idea_2 = {
+		vassal_forcelimit_bonus = 1.0
+	}
+	QED_idea_3 = {
+		leader_land_manuever = 2
+	}
+	QED_idea_4 = {
+		global_colonial_growth = 10
+	}
+	QED_idea_5 = {
+		tolerance_heathen = 2
+	}
+	QED_idea_6 = {
+		trade_efficiency = 0.20
+	}
+	QED_idea_7 = {
+		diplomatic_reputation = 2
+	}
+}
+
+QEE_ideas = {
+	start = {
+		discipline = 0.100
+		female_advisor_chance = 1.0
+	}
+	bonus = {
+		infantry_cost = -0.20
+	}
+	trigger = {
+		tag = QEE
+	}
+	free = yes
+	QEE_idea_1 = {
+		global_trade_power = 0.20
+	}
+	QEE_idea_2 = {
+		war_exhaustion_cost = -0.20
+	}
+	QEE_idea_3 = {
+		possible_mil_policy = 1
+	}
+	QEE_idea_4 = {
+		devotion = 1.0
+	}
+	QEE_idea_5 = {
+		advisor_cost = -0.20
+	}
+	QEE_idea_6 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	QEE_idea_7 = {
+		prestige_from_naval = 1.00
+	}
+}
+
+QEF_ideas = {
+	start = {
+		vassal_forcelimit_bonus = 2.0
+		trade_steering = 0.20
+	}
+	bonus = {
+		blockade_efficiency = 0.3
+	}
+	trigger = {
+		tag = QEF
+	}
+	free = yes
+	QEF_idea_1 = {
+		siege_ability = 0.20
+	}
+	QEF_idea_2 = {
+		missionaries = 2
+	}
+	QEF_idea_3 = {
+		galley_power = 0.20
+	}
+	QEF_idea_4 = {
+		global_sailors_modifier = 0.4
+	}
+	QEF_idea_5 = {
+		trade_efficiency = 0.20
+	}
+	QEF_idea_6 = {
+		enemy_core_creation = 0.45
+	}
+	QEF_idea_7 = {
+		global_ship_recruit_speed = -0.20
+	}
+}
+
+QEG_ideas = {
+	start = {
+		female_advisor_chance = 1.0
+		artillery_power = 0.20
+	}
+	bonus = {
+		technology_cost = -0.10
+	}
+	trigger = {
+		tag = QEG
+	}
+	free = yes
+	QEG_idea_1 = {
+		vassal_forcelimit_bonus = 0.5
+	}
+	QEG_idea_2 = {
+		global_trade_power = 0.20
+	}
+	QEG_idea_3 = {
+		interest = -1.0
+	}
+	QEG_idea_4 = {
+		prestige_from_land = 0.75
+	}
+	QEG_idea_5 = {
+		possible_dip_policy = 1
+	}
+	QEG_idea_6 = {
+		production_efficiency = 0.20
+	}
+	QEG_idea_7 = {
+		vassal_income = 0.15
+	}
+}
+
+QEH_ideas = {
+	start = {
+		manpower_in_accepted_culture_provinces = 0.500
+		leader_naval_shock = 2
+	}
+	bonus = {
+		global_colonial_growth = 20
+	}
+	trigger = {
+		tag = QEH
+	}
+	free = yes
+	QEH_idea_1 = {
+		diplomatic_upkeep = 1
+	}
+	QEH_idea_2 = {
+		imperial_authority = 0.2
+	}
+	QEH_idea_3 = {
+		heavy_ship_power = 0.20
+	}
+	QEH_idea_4 = {
+		ae_impact = -0.20
+	}
+	QEH_idea_5 = {
+		land_maintenance_modifier = -0.20
+	}
+	QEH_idea_6 = {
+		idea_cost = -0.10
+	}
+	QEH_idea_7 = {
+		land_morale = 0.20
+	}
+}
+
+QEI_ideas = {
+	start = {
+		religious_unity = 0.300
+		trade_steering = 0.20
+	}
+	bonus = {
+		light_ship_cost = -0.20
+	}
+	trigger = {
+		tag = QEI
+	}
+	free = yes
+	QEI_idea_1 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QEI_idea_2 = {
+		war_exhaustion_cost = -0.20
+	}
+	QEI_idea_3 = {
+		advisor_cost = -0.20
+	}
+	QEI_idea_4 = {
+		embargo_efficiency = 0.4
+	}
+	QEI_idea_5 = {
+		vassal_income = 0.20
+	}
+	QEI_idea_6 = {
+		naval_morale = 0.20
+	}
+	QEI_idea_7 = {
+		hostile_attrition = 2.0
+	}
+}
+
+QEJ_ideas = {
+	start = {
+		army_tradition_decay = -0.010
+		possible_dip_policy = 1
+	}
+	bonus = {
+		advisor_cost = -0.20
+	}
+	trigger = {
+		tag = QEJ
+	}
+	free = yes
+	QEJ_idea_1 = {
+		build_cost = -0.20
+	}
+	QEJ_idea_2 = {
+		land_morale = 0.20
+	}
+	QEJ_idea_3 = {
+		prestige_from_land = 1.00
+	}
+	QEJ_idea_4 = {
+		global_sailors_modifier = 0.4
+	}
+	QEJ_idea_5 = {
+		sailors_recovery_speed = 0.20
+	}
+	QEJ_idea_6 = {
+		prestige = 2.0
+	}
+	QEJ_idea_7 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+}
+
+QEK_ideas = {
+	start = {
+		enemy_core_creation = 0.60
+		artillery_power = 0.20
+	}
+	bonus = {
+		naval_morale = 0.20
+	}
+	trigger = {
+		tag = QEK
+	}
+	free = yes
+	QEK_idea_1 = {
+		land_forcelimit_modifier = 0.300
+	}
+	QEK_idea_2 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	QEK_idea_3 = {
+		global_spy_defence = 0.4
+	}
+	QEK_idea_4 = {
+		transport_power = 0.4
+	}
+	QEK_idea_5 = {
+		merchants = 1
+	}
+	QEK_idea_6 = {
+		colonists = 1
+	}
+	QEK_idea_7 = {
+		global_prov_trade_power_modifier = 0.20
+	}
+}
+
+QEL_ideas = {
+	start = {
+		missionaries = 1
+		trade_steering = 0.15
+	}
+	bonus = {
+		naval_morale = 0.20
+	}
+	trigger = {
+		tag = QEL
+	}
+	free = yes
+	QEL_idea_1 = {
+		idea_cost = -0.10
+	}
+	QEL_idea_2 = {
+		advisor_pool = 1
+	}
+	QEL_idea_3 = {
+		global_sailors_modifier = 0.4
+	}
+	QEL_idea_4 = {
+		build_cost = -0.20
+	}
+	QEL_idea_5 = {
+		artillery_cost = -0.20
+	}
+	QEL_idea_6 = {
+		leader_naval_fire = 2
+	}
+	QEL_idea_7 = {
+		horde_unity = 1.0
+	}
+}
+
+QEM_ideas = {
+	start = {
+		defensiveness = 0.20
+		privateer_efficiency = 0.300
+	}
+	bonus = {
+		heir_chance = 0.75
+	}
+	trigger = {
+		tag = QEM
+	}
+	free = yes
+	QEM_idea_1 = {
+		army_tradition = 1.0
+	}
+	QEM_idea_2 = {
+		transport_power = 0.4
+	}
+	QEM_idea_3 = {
+		republican_tradition = 0.30
+	}
+	QEM_idea_4 = {
+		imperial_authority = 0.1
+	}
+	QEM_idea_5 = {
+		num_accepted_cultures = 4
+	}
+	QEM_idea_6 = {
+		global_missionary_strength = 0.020
+	}
+	QEM_idea_7 = {
+		manpower_recovery_speed = 0.20
+	}
+}
+
+QEN_ideas = {
+	start = {
+		global_regiment_recruit_speed = -0.20
+		range = 0.4
+	}
+	bonus = {
+		privateer_efficiency = 0.300
+	}
+	trigger = {
+		tag = QEN
+	}
+	free = yes
+	QEN_idea_1 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QEN_idea_2 = {
+		siege_ability = 0.20
+	}
+	QEN_idea_3 = {
+		war_exhaustion_cost = -0.20
+	}
+	QEN_idea_4 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QEN_idea_5 = {
+		light_ship_cost = -0.20
+	}
+	QEN_idea_6 = {
+		global_missionary_strength = 0.020
+	}
+	QEN_idea_7 = {
+		possible_mil_policy = 1
+	}
+}
+
+QEO_ideas = {
+	start = {
+		global_tariffs = 0.20
+		disengagement_chance = 0.20
+	}
+	bonus = {
+		enemy_core_creation = 0.45
+	}
+	trigger = {
+		tag = QEO
+	}
+	free = yes
+	QEO_idea_1 = {
+		build_cost = -0.20
+	}
+	QEO_idea_2 = {
+		tolerance_heretic = 2
+	}
+	QEO_idea_3 = {
+		siege_ability = 0.20
+	}
+	QEO_idea_4 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QEO_idea_5 = {
+		republican_tradition = 0.30
+	}
+	QEO_idea_6 = {
+		vassal_income = 0.20
+	}
+	QEO_idea_7 = {
+		production_efficiency = 0.15
+	}
+}
+
+QEP_ideas = {
+	start = {
+		heavy_ship_power = 0.20
+		religious_unity = 0.300
+	}
+	bonus = {
+		global_manpower_modifier = 0.300
+	}
+	trigger = {
+		tag = QEP
+	}
+	free = yes
+	QEP_idea_1 = {
+		war_exhaustion_cost = -0.20
+	}
+	QEP_idea_2 = {
+		free_mil_policy = 1
+	}
+	QEP_idea_3 = {
+		transport_power = 0.4
+	}
+	QEP_idea_4 = {
+		artillery_cost = -0.20
+	}
+	QEP_idea_5 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QEP_idea_6 = {
+		naval_morale = 0.20
+	}
+	QEP_idea_7 = {
+		leader_land_fire = 1
+	}
+}
+
+QEQ_ideas = {
+	start = {
+		diplomatic_upkeep = 1
+		global_autonomy = -0.10
+	}
+	bonus = {
+		stability_cost_modifier = -0.20
+	}
+	trigger = {
+		tag = QEQ
+	}
+	free = yes
+	QEQ_idea_1 = {
+		production_efficiency = 0.15
+	}
+	QEQ_idea_2 = {
+		tolerance_heathen = 2
+	}
+	QEQ_idea_3 = {
+		imperial_authority = 0.1
+	}
+	QEQ_idea_4 = {
+		spy_offence = 0.3
+	}
+	QEQ_idea_5 = {
+		technology_cost = -0.10
+	}
+	QEQ_idea_6 = {
+		idea_cost = -0.10
+	}
+	QEQ_idea_7 = {
+		ae_impact = -0.20
+	}
+}
+
+QER_ideas = {
+	start = {
+		heavy_ship_cost = -0.20
+		devotion = 1.0
+	}
+	bonus = {
+		free_mil_policy = 1
+	}
+	trigger = {
+		tag = QER
+	}
+	free = yes
+	QER_idea_1 = {
+		cavalry_cost = -0.20
+	}
+	QER_idea_2 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QER_idea_3 = {
+		infantry_cost = -0.20
+	}
+	QER_idea_4 = {
+		trade_steering = 0.10
+	}
+	QER_idea_5 = {
+		tolerance_own = 2
+	}
+	QER_idea_6 = {
+		mercenary_manpower = 0.500
+	}
+	QER_idea_7 = {
+		blockade_efficiency = 0.4
+	}
+}
+
+QES_ideas = {
+	start = {
+		manpower_in_accepted_culture_provinces = 0.125
+		discipline = 0.025
+	}
+	bonus = {
+		republican_tradition = 0.15
+	}
+	trigger = {
+		tag = QES
+	}
+	free = yes
+	QES_idea_1 = {
+		possible_dip_policy = 1
+	}
+	QES_idea_2 = {
+		leader_land_shock = 1
+	}
+	QES_idea_3 = {
+		leader_land_manuever = 1
+	}
+	QES_idea_4 = {
+		free_mil_policy = 1
+	}
+	QES_idea_5 = {
+		leader_siege = 1
+	}
+	QES_idea_6 = {
+		global_tax_modifier = 0.05
+	}
+	QES_idea_7 = {
+		years_of_nationalism = -5
+	}
+}
+
+QET_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.300
+		core_creation = -0.20
+	}
+	bonus = {
+		heavy_ship_power = 0.20
+	}
+	trigger = {
+		tag = QET
+	}
+	free = yes
+	QET_idea_1 = {
+		global_trade_power = 0.20
+	}
+	QET_idea_2 = {
+		inflation_reduction = 0.20
+	}
+	QET_idea_3 = {
+		global_tax_modifier = 0.20
+	}
+	QET_idea_4 = {
+		blockade_efficiency = 0.4
+	}
+	QET_idea_5 = {
+		advisor_cost = -0.20
+	}
+	QET_idea_6 = {
+		global_missionary_strength = 0.020
+	}
+	QET_idea_7 = {
+		discipline = 0.100
+	}
+}
+
+QEU_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.225
+		global_missionary_strength = 0.020
+	}
+	bonus = {
+		naval_maintenance_modifier = -0.10
+	}
+	trigger = {
+		tag = QEU
+	}
+	free = yes
+	QEU_idea_1 = {
+		embargo_efficiency = 0.4
+	}
+	QEU_idea_2 = {
+		transport_cost = -0.20
+	}
+	QEU_idea_3 = {
+		global_tax_modifier = 0.20
+	}
+	QEU_idea_4 = {
+		infantry_cost = -0.20
+	}
+	QEU_idea_5 = {
+		advisor_cost = -0.20
+	}
+	QEU_idea_6 = {
+		enemy_core_creation = 0.60
+	}
+	QEU_idea_7 = {
+		free_dip_policy = 1
+	}
+}
+
+QEV_ideas = {
+	start = {
+		light_ship_power = 0.20
+		possible_dip_policy = 1
+	}
+	bonus = {
+		trade_steering = 0.20
+	}
+	trigger = {
+		tag = QEV
+	}
+	free = yes
+	QEV_idea_1 = {
+		build_cost = -0.20
+	}
+	QEV_idea_2 = {
+		merc_maintenance_modifier = -0.4
+	}
+	QEV_idea_3 = {
+		diplomatic_upkeep = 2
+	}
+	QEV_idea_4 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QEV_idea_5 = {
+		spy_offence = 0.3
+	}
+	QEV_idea_6 = {
+		war_exhaustion = -0.05
+	}
+	QEV_idea_7 = {
+		global_manpower_modifier = 0.300
+	}
+}
+
+QEW_ideas = {
+	start = {
+		embargo_efficiency = 0.4
+		global_regiment_recruit_speed = -0.20
+	}
+	bonus = {
+		stability_cost_modifier = -0.20
+	}
+	trigger = {
+		tag = QEW
+	}
+	free = yes
+	QEW_idea_1 = {
+		global_ship_recruit_speed = -0.20
+	}
+	QEW_idea_2 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QEW_idea_3 = {
+		vassal_forcelimit_bonus = 2.0
+	}
+	QEW_idea_4 = {
+		global_unrest = -2.0
+	}
+	QEW_idea_5 = {
+		land_maintenance_modifier = -0.20
+	}
+	QEW_idea_6 = {
+		ae_impact = -0.20
+	}
+	QEW_idea_7 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+}
+
+QEX_ideas = {
+	start = {
+		leader_land_shock = 1
+		range = 0.4
+	}
+	bonus = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	trigger = {
+		tag = QEX
+	}
+	free = yes
+	QEX_idea_1 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QEX_idea_2 = {
+		disengagement_chance = 0.20
+	}
+	QEX_idea_3 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QEX_idea_4 = {
+		legitimacy = 1.0
+	}
+	QEX_idea_5 = {
+		artillery_cost = -0.20
+	}
+	QEX_idea_6 = {
+		light_ship_cost = -0.20
+	}
+	QEX_idea_7 = {
+		army_tradition_decay = -0.010
+	}
+}
+
+QEY_ideas = {
+	start = {
+		privateer_efficiency = 0.300
+		navy_tradition = 1.0
+	}
+	bonus = {
+		cavalry_power = 0.20
+	}
+	trigger = {
+		tag = QEY
+	}
+	free = yes
+	QEY_idea_1 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QEY_idea_2 = {
+		idea_cost = -0.10
+	}
+	QEY_idea_3 = {
+		army_tradition = 1.0
+	}
+	QEY_idea_4 = {
+		reinforce_speed = 0.300
+	}
+	QEY_idea_5 = {
+		vassal_income = 0.20
+	}
+	QEY_idea_6 = {
+		sailors_recovery_speed = 0.20
+	}
+	QEY_idea_7 = {
+		heavy_ship_cost = -0.20
+	}
+}
+
+QEZ_ideas = {
+	start = {
+		missionaries = 1
+		legitimacy = 1.0
+	}
+	bonus = {
+		infantry_power = 0.15
+	}
+	trigger = {
+		tag = QEZ
+	}
+	free = yes
+	QEZ_idea_1 = {
+		global_trade_power = 0.20
+	}
+	QEZ_idea_2 = {
+		naval_morale = 0.10
+	}
+	QEZ_idea_3 = {
+		possible_adm_policy = 1
+	}
+	QEZ_idea_4 = {
+		diplomatic_upkeep = 2
+	}
+	QEZ_idea_5 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QEZ_idea_6 = {
+		leader_naval_fire = 1
+	}
+	QEZ_idea_7 = {
+		build_cost = -0.15
+	}
+}
+
+QFA_ideas = {
+	start = {
+		prestige_from_naval = 1.00
+		development_cost = -0.1
+	}
+	bonus = {
+		army_tradition = 1.0
+	}
+	trigger = {
+		tag = QFA
+	}
+	free = yes
+	QFA_idea_1 = {
+		heavy_ship_cost = -0.10
+	}
+	QFA_idea_2 = {
+		sailors_recovery_speed = 0.15
+	}
+	QFA_idea_3 = {
+		fort_maintenance_modifier = -0.15
+	}
+	QFA_idea_4 = {
+		leader_land_shock = 1
+	}
+	QFA_idea_5 = {
+		num_accepted_cultures = 4
+	}
+	QFA_idea_6 = {
+		free_mil_policy = 1
+	}
+	QFA_idea_7 = {
+		diplomatic_reputation = 2
+	}
+}
+
+QFB_ideas = {
+	start = {
+		idea_cost = -0.10
+		tolerance_own = 2
+	}
+	bonus = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	trigger = {
+		tag = QFB
+	}
+	free = yes
+	QFB_idea_1 = {
+		sailors_recovery_speed = 0.20
+	}
+	QFB_idea_2 = {
+		diplomats = 1
+	}
+	QFB_idea_3 = {
+		navy_tradition_decay = -0.010
+	}
+	QFB_idea_4 = {
+		manpower_recovery_speed = 0.20
+	}
+	QFB_idea_5 = {
+		yearly_karma_decay = 0.20
+	}
+	QFB_idea_6 = {
+		prestige_decay = -0.020
+	}
+	QFB_idea_7 = {
+		heavy_ship_cost = -0.20
+	}
+}
+
+QFC_ideas = {
+	start = {
+		diplomats = 1
+		trade_efficiency = 0.10
+	}
+	bonus = {
+		cavalry_power = 0.20
+	}
+	trigger = {
+		tag = QFC
+	}
+	free = yes
+	QFC_idea_1 = {
+		reinforce_speed = 0.300
+	}
+	QFC_idea_2 = {
+		vassal_forcelimit_bonus = 1.5
+	}
+	QFC_idea_3 = {
+		cavalry_cost = -0.20
+	}
+	QFC_idea_4 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QFC_idea_5 = {
+		disengagement_chance = 0.20
+	}
+	QFC_idea_6 = {
+		diplomatic_upkeep = 2
+	}
+	QFC_idea_7 = {
+		leader_land_fire = 1
+	}
+}
+
+QFD_ideas = {
+	start = {
+		prestige_from_land = 0.50
+		infantry_power = 0.20
+	}
+	bonus = {
+		global_tax_modifier = 0.20
+	}
+	trigger = {
+		tag = QFD
+	}
+	free = yes
+	QFD_idea_1 = {
+		global_regiment_recruit_speed = -0.05
+	}
+	QFD_idea_2 = {
+		leader_naval_shock = 1
+	}
+	QFD_idea_3 = {
+		manpower_recovery_speed = 0.15
+	}
+	QFD_idea_4 = {
+		leader_land_manuever = 2
+	}
+	QFD_idea_5 = {
+		cavalry_cost = -0.10
+	}
+	QFD_idea_6 = {
+		tolerance_heretic = 2
+	}
+	QFD_idea_7 = {
+		culture_conversion_cost = -0.15
+	}
+}
+
+QFE_ideas = {
+	start = {
+		trade_steering = 0.15
+		privateer_efficiency = 0.300
+	}
+	bonus = {
+		global_manpower_modifier = 0.300
+	}
+	trigger = {
+		tag = QFE
+	}
+	free = yes
+	QFE_idea_1 = {
+		transport_cost = -0.05
+	}
+	QFE_idea_2 = {
+		tolerance_heretic = 2
+	}
+	QFE_idea_3 = {
+		missionaries = 2
+	}
+	QFE_idea_4 = {
+		fort_maintenance_modifier = -0.10
+	}
+	QFE_idea_5 = {
+		years_of_nationalism = -5
+	}
+	QFE_idea_6 = {
+		cavalry_power = 0.15
+	}
+	QFE_idea_7 = {
+		technology_cost = -0.10
+	}
+}
+
+QFF_ideas = {
+	start = {
+		diplomatic_upkeep = 2
+		ship_durability = 0.15
+	}
+	bonus = {
+		army_tradition_decay = -0.010
+	}
+	trigger = {
+		tag = QFF
+	}
+	free = yes
+	QFF_idea_1 = {
+		possible_mil_policy = 1
+	}
+	QFF_idea_2 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QFF_idea_3 = {
+		possible_dip_policy = 1
+	}
+	QFF_idea_4 = {
+		inflation_action_cost = -0.10
+	}
+	QFF_idea_5 = {
+		enemy_core_creation = 0.15
+	}
+	QFF_idea_6 = {
+		trade_steering = 0.20
+	}
+	QFF_idea_7 = {
+		manpower_in_culture_group_provinces = 0.250
+	}
+}
+
+QFG_ideas = {
+	start = {
+		free_mil_policy = 1
+		diplomatic_annexation_cost = -0.20
+	}
+	bonus = {
+		interest = -1.0
+	}
+	trigger = {
+		tag = QFG
+	}
+	free = yes
+	QFG_idea_1 = {
+		artillery_cost = -0.10
+	}
+	QFG_idea_2 = {
+		navy_tradition_decay = -0.010
+	}
+	QFG_idea_3 = {
+		vassal_forcelimit_bonus = 1.0
+	}
+	QFG_idea_4 = {
+		leader_land_manuever = 2
+	}
+	QFG_idea_5 = {
+		heir_chance = 0.25
+	}
+	QFG_idea_6 = {
+		manpower_in_accepted_culture_provinces = 0.375
+	}
+	QFG_idea_7 = {
+		trade_steering = 0.15
+	}
+}
+
+QFH_ideas = {
+	start = {
+		advisor_pool = 2
+		siege_ability = 0.20
+	}
+	bonus = {
+		global_sailors_modifier = 0.4
+	}
+	trigger = {
+		tag = QFH
+	}
+	free = yes
+	QFH_idea_1 = {
+		embargo_efficiency = 0.4
+	}
+	QFH_idea_2 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QFH_idea_3 = {
+		leader_land_manuever = 1
+	}
+	QFH_idea_4 = {
+		global_autonomy = -0.10
+	}
+	QFH_idea_5 = {
+		ae_impact = -0.20
+	}
+	QFH_idea_6 = {
+		cavalry_power = 0.20
+	}
+	QFH_idea_7 = {
+		galley_power = 0.15
+	}
+}
+
+QFI_ideas = {
+	start = {
+		legitimacy = 1.0
+		female_advisor_chance = 1.0
+	}
+	bonus = {
+		land_forcelimit_modifier = 0.300
+	}
+	trigger = {
+		tag = QFI
+	}
+	free = yes
+	QFI_idea_1 = {
+		possible_adm_policy = 1
+	}
+	QFI_idea_2 = {
+		cavalry_cost = -0.20
+	}
+	QFI_idea_3 = {
+		trade_steering = 0.20
+	}
+	QFI_idea_4 = {
+		production_efficiency = 0.20
+	}
+	QFI_idea_5 = {
+		tolerance_heretic = 2
+	}
+	QFI_idea_6 = {
+		siege_ability = 0.20
+	}
+	QFI_idea_7 = {
+		light_ship_power = 0.20
+	}
+}
+
+QFJ_ideas = {
+	start = {
+		light_ship_power = 0.20
+		yearly_karma_decay = 0.10
+	}
+	bonus = {
+		colonists = 1
+	}
+	trigger = {
+		tag = QFJ
+	}
+	free = yes
+	QFJ_idea_1 = {
+		land_morale = 0.15
+	}
+	QFJ_idea_2 = {
+		diplomats = 1
+	}
+	QFJ_idea_3 = {
+		possible_dip_policy = 1
+	}
+	QFJ_idea_4 = {
+		army_tradition = 1.0
+	}
+	QFJ_idea_5 = {
+		production_efficiency = 0.15
+	}
+	QFJ_idea_6 = {
+		global_colonial_growth = 20
+	}
+	QFJ_idea_7 = {
+		naval_maintenance_modifier = -0.15
+	}
+}
+
+QFK_ideas = {
+	start = {
+		years_of_nationalism = -10
+		possible_adm_policy = 1
+	}
+	bonus = {
+		light_ship_cost = -0.20
+	}
+	trigger = {
+		tag = QFK
+	}
+	free = yes
+	QFK_idea_1 = {
+		global_autonomy = -0.05
+	}
+	QFK_idea_2 = {
+		trade_steering = 0.15
+	}
+	QFK_idea_3 = {
+		female_advisor_chance = 1.0
+	}
+	QFK_idea_4 = {
+		embargo_efficiency = 0.4
+	}
+	QFK_idea_5 = {
+		prestige = 2.0
+	}
+	QFK_idea_6 = {
+		prestige_from_naval = 1.00
+	}
+	QFK_idea_7 = {
+		yearly_karma_decay = 0.15
+	}
+}
+
+QFL_ideas = {
+	start = {
+		leader_naval_fire = 1
+		prestige_decay = -0.020
+	}
+	bonus = {
+		mercenary_manpower = 0.500
+	}
+	trigger = {
+		tag = QFL
+	}
+	free = yes
+	QFL_idea_1 = {
+		imperial_authority = 0.2
+	}
+	QFL_idea_2 = {
+		production_efficiency = 0.20
+	}
+	QFL_idea_3 = {
+		prestige_from_land = 1.00
+	}
+	QFL_idea_4 = {
+		yearly_karma_decay = 0.15
+	}
+	QFL_idea_5 = {
+		diplomatic_upkeep = 2
+	}
+	QFL_idea_6 = {
+		galley_cost = -0.10
+	}
+	QFL_idea_7 = {
+		diplomatic_annexation_cost = -0.10
+	}
+}
+
+QFM_ideas = {
+	start = {
+		legitimacy = 1.0
+		tolerance_heathen = 2
+	}
+	bonus = {
+		prestige_from_naval = 0.75
+	}
+	trigger = {
+		tag = QFM
+	}
+	free = yes
+	QFM_idea_1 = {
+		leader_naval_shock = 2
+	}
+	QFM_idea_2 = {
+		heir_chance = 0.25
+	}
+	QFM_idea_3 = {
+		horde_unity = 1.0
+	}
+	QFM_idea_4 = {
+		ae_impact = -0.05
+	}
+	QFM_idea_5 = {
+		republican_tradition = 0.15
+	}
+	QFM_idea_6 = {
+		artillery_cost = -0.20
+	}
+	QFM_idea_7 = {
+		inflation_reduction = 0.15
+	}
+}
+
+QFN_ideas = {
+	start = {
+		development_cost = -0.2
+		land_forcelimit_modifier = 0.075
+	}
+	bonus = {
+		hostile_attrition = 1.5
+	}
+	trigger = {
+		tag = QFN
+	}
+	free = yes
+	QFN_idea_1 = {
+		heir_chance = 0.25
+	}
+	QFN_idea_2 = {
+		tolerance_heretic = 2
+	}
+	QFN_idea_3 = {
+		years_of_nationalism = -10
+	}
+	QFN_idea_4 = {
+		land_maintenance_modifier = -0.15
+	}
+	QFN_idea_5 = {
+		possible_mil_policy = 1
+	}
+	QFN_idea_6 = {
+		imperial_authority = 0.2
+	}
+	QFN_idea_7 = {
+		stability_cost_modifier = -0.10
+	}
+}
+
+QFO_ideas = {
+	start = {
+		vassal_income = 0.15
+		years_of_nationalism = -5
+	}
+	bonus = {
+		infantry_cost = -0.20
+	}
+	trigger = {
+		tag = QFO
+	}
+	free = yes
+	QFO_idea_1 = {
+		naval_maintenance_modifier = -0.20
+	}
+	QFO_idea_2 = {
+		possible_adm_policy = 1
+	}
+	QFO_idea_3 = {
+		female_advisor_chance = 1.0
+	}
+	QFO_idea_4 = {
+		sailors_recovery_speed = 0.20
+	}
+	QFO_idea_5 = {
+		tolerance_own = 2
+	}
+	QFO_idea_6 = {
+		global_colonial_growth = 20
+	}
+	QFO_idea_7 = {
+		leader_naval_fire = 2
+	}
+}
+
+QFP_ideas = {
+	start = {
+		navy_tradition = 1.0
+		global_prov_trade_power_modifier = 0.20
+	}
+	bonus = {
+		ae_impact = -0.20
+	}
+	trigger = {
+		tag = QFP
+	}
+	free = yes
+	QFP_idea_1 = {
+		manpower_recovery_speed = 0.20
+	}
+	QFP_idea_2 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QFP_idea_3 = {
+		cavalry_cost = -0.20
+	}
+	QFP_idea_4 = {
+		cavalry_power = 0.20
+	}
+	QFP_idea_5 = {
+		diplomatic_reputation = 2
+	}
+	QFP_idea_6 = {
+		blockade_efficiency = 0.4
+	}
+	QFP_idea_7 = {
+		naval_maintenance_modifier = -0.20
+	}
+}
+
+QFQ_ideas = {
+	start = {
+		religious_unity = 0.300
+		ae_impact = -0.05
+	}
+	bonus = {
+		global_tax_modifier = 0.05
+	}
+	trigger = {
+		tag = QFQ
+	}
+	free = yes
+	QFQ_idea_1 = {
+		legitimacy = 1.0
+	}
+	QFQ_idea_2 = {
+		stability_cost_modifier = -0.10
+	}
+	QFQ_idea_3 = {
+		free_adm_policy = 1
+	}
+	QFQ_idea_4 = {
+		transport_power = 0.2
+	}
+	QFQ_idea_5 = {
+		republican_tradition = 0.30
+	}
+	QFQ_idea_6 = {
+		yearly_karma_decay = 0.10
+	}
+	QFQ_idea_7 = {
+		vassal_income = 0.20
+	}
+}
+
+QFR_ideas = {
+	start = {
+		embargo_efficiency = 0.4
+		culture_conversion_cost = -0.15
+	}
+	bonus = {
+		global_tax_modifier = 0.20
+	}
+	trigger = {
+		tag = QFR
+	}
+	free = yes
+	QFR_idea_1 = {
+		war_exhaustion_cost = -0.20
+	}
+	QFR_idea_2 = {
+		privateer_efficiency = 0.225
+	}
+	QFR_idea_3 = {
+		transport_power = 0.4
+	}
+	QFR_idea_4 = {
+		development_cost = -0.2
+	}
+	QFR_idea_5 = {
+		idea_cost = -0.10
+	}
+	QFR_idea_6 = {
+		ship_durability = 0.20
+	}
+	QFR_idea_7 = {
+		defensiveness = 0.20
+	}
+}
+
+QFS_ideas = {
+	start = {
+		technology_cost = -0.10
+		free_dip_policy = 1
+	}
+	bonus = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	trigger = {
+		tag = QFS
+	}
+	free = yes
+	QFS_idea_1 = {
+		privateer_efficiency = 0.150
+	}
+	QFS_idea_2 = {
+		horde_unity = 1.0
+	}
+	QFS_idea_3 = {
+		advisor_cost = -0.20
+	}
+	QFS_idea_4 = {
+		light_ship_power = 0.15
+	}
+	QFS_idea_5 = {
+		tolerance_own = 2
+	}
+	QFS_idea_6 = {
+		diplomatic_annexation_cost = -0.20
+	}
+	QFS_idea_7 = {
+		navy_tradition_decay = -0.010
+	}
+}
+
+QFT_ideas = {
+	start = {
+		embargo_efficiency = 0.3
+		heavy_ship_cost = -0.20
+	}
+	bonus = {
+		defensiveness = 0.20
+	}
+	trigger = {
+		tag = QFT
+	}
+	free = yes
+	QFT_idea_1 = {
+		build_cost = -0.20
+	}
+	QFT_idea_2 = {
+		advisor_cost = -0.10
+	}
+	QFT_idea_3 = {
+		infantry_power = 0.20
+	}
+	QFT_idea_4 = {
+		possible_adm_policy = 1
+	}
+	QFT_idea_5 = {
+		fort_maintenance_modifier = -0.15
+	}
+	QFT_idea_6 = {
+		war_exhaustion = -0.10
+	}
+	QFT_idea_7 = {
+		religious_unity = 0.225
+	}
+}
+
+QFU_ideas = {
+	start = {
+		fort_maintenance_modifier = -0.20
+		heavy_ship_cost = -0.20
+	}
+	bonus = {
+		religious_unity = 0.300
+	}
+	trigger = {
+		tag = QFU
+	}
+	free = yes
+	QFU_idea_1 = {
+		legitimacy = 1.0
+	}
+	QFU_idea_2 = {
+		leader_land_shock = 1
+	}
+	QFU_idea_3 = {
+		blockade_efficiency = 0.3
+	}
+	QFU_idea_4 = {
+		army_tradition = 1.0
+	}
+	QFU_idea_5 = {
+		num_accepted_cultures = 4
+	}
+	QFU_idea_6 = {
+		interest = -1.0
+	}
+	QFU_idea_7 = {
+		heir_chance = 0.50
+	}
+}
+
+QFV_ideas = {
+	start = {
+		global_ship_recruit_speed = -0.05
+		production_efficiency = 0.15
+	}
+	bonus = {
+		galley_power = 0.20
+	}
+	trigger = {
+		tag = QFV
+	}
+	free = yes
+	QFV_idea_1 = {
+		global_tariffs = 0.10
+	}
+	QFV_idea_2 = {
+		cavalry_power = 0.15
+	}
+	QFV_idea_3 = {
+		global_tax_modifier = 0.10
+	}
+	QFV_idea_4 = {
+		possible_adm_policy = 1
+	}
+	QFV_idea_5 = {
+		inflation_action_cost = -0.20
+	}
+	QFV_idea_6 = {
+		technology_cost = -0.10
+	}
+	QFV_idea_7 = {
+		free_dip_policy = 1
+	}
+}
+
+QFW_ideas = {
+	start = {
+		global_manpower_modifier = 0.300
+		interest = -1.0
+	}
+	bonus = {
+		trade_steering = 0.15
+	}
+	trigger = {
+		tag = QFW
+	}
+	free = yes
+	QFW_idea_1 = {
+		advisor_pool = 1
+	}
+	QFW_idea_2 = {
+		leader_siege = 1
+	}
+	QFW_idea_3 = {
+		colonists = 1
+	}
+	QFW_idea_4 = {
+		stability_cost_modifier = -0.20
+	}
+	QFW_idea_5 = {
+		tolerance_heathen = 2
+	}
+	QFW_idea_6 = {
+		artillery_power = 0.15
+	}
+	QFW_idea_7 = {
+		yearly_karma_decay = 0.05
+	}
+}
+
+QFX_ideas = {
+	start = {
+		years_of_nationalism = -10
+		build_cost = -0.20
+	}
+	bonus = {
+		naval_forcelimit_modifier = 0.300
+	}
+	trigger = {
+		tag = QFX
+	}
+	free = yes
+	QFX_idea_1 = {
+		vassal_income = 0.20
+	}
+	QFX_idea_2 = {
+		global_spy_defence = 0.4
+	}
+	QFX_idea_3 = {
+		range = 0.4
+	}
+	QFX_idea_4 = {
+		female_advisor_chance = 1.0
+	}
+	QFX_idea_5 = {
+		stability_cost_modifier = -0.20
+	}
+	QFX_idea_6 = {
+		vassal_forcelimit_bonus = 2.0
+	}
+	QFX_idea_7 = {
+		technology_cost = -0.10
+	}
+}
+
+QFY_ideas = {
+	start = {
+		idea_cost = -0.10
+		transport_cost = -0.20
+	}
+	bonus = {
+		global_colonial_growth = 20
+	}
+	trigger = {
+		tag = QFY
+	}
+	free = yes
+	QFY_idea_1 = {
+		inflation_action_cost = -0.20
+	}
+	QFY_idea_2 = {
+		navy_tradition_decay = -0.010
+	}
+	QFY_idea_3 = {
+		army_tradition_decay = -0.010
+	}
+	QFY_idea_4 = {
+		global_sailors_modifier = 0.4
+	}
+	QFY_idea_5 = {
+		heavy_ship_cost = -0.20
+	}
+	QFY_idea_6 = {
+		army_tradition = 1.0
+	}
+	QFY_idea_7 = {
+		possible_dip_policy = 1
+	}
+}
+
+QFZ_ideas = {
+	start = {
+		tolerance_own = 2
+		artillery_cost = -0.10
+	}
+	bonus = {
+		manpower_recovery_speed = 0.15
+	}
+	trigger = {
+		tag = QFZ
+	}
+	free = yes
+	QFZ_idea_1 = {
+		global_autonomy = -0.10
+	}
+	QFZ_idea_2 = {
+		imperial_authority = 0.2
+	}
+	QFZ_idea_3 = {
+		vassal_forcelimit_bonus = 2.0
+	}
+	QFZ_idea_4 = {
+		cavalry_cost = -0.20
+	}
+	QFZ_idea_5 = {
+		diplomatic_reputation = 1
+	}
+	QFZ_idea_6 = {
+		war_exhaustion = -0.10
+	}
+	QFZ_idea_7 = {
+		disengagement_chance = 0.20
+	}
+}
+
+QGA_ideas = {
+	start = {
+		defensiveness = 0.20
+		artillery_power = 0.20
+	}
+	bonus = {
+		leader_naval_shock = 2
+	}
+	trigger = {
+		tag = QGA
+	}
+	free = yes
+	QGA_idea_1 = {
+		trade_efficiency = 0.20
+	}
+	QGA_idea_2 = {
+		artillery_cost = -0.20
+	}
+	QGA_idea_3 = {
+		global_missionary_strength = 0.005
+	}
+	QGA_idea_4 = {
+		trade_steering = 0.15
+	}
+	QGA_idea_5 = {
+		ship_durability = 0.20
+	}
+	QGA_idea_6 = {
+		stability_cost_modifier = -0.20
+	}
+	QGA_idea_7 = {
+		fort_maintenance_modifier = -0.20
+	}
+}
+
+QGB_ideas = {
+	start = {
+		advisor_pool = 2
+		army_tradition = 1.0
+	}
+	bonus = {
+		global_regiment_recruit_speed = -0.20
+	}
+	trigger = {
+		tag = QGB
+	}
+	free = yes
+	QGB_idea_1 = {
+		vassal_forcelimit_bonus = 1.5
+	}
+	QGB_idea_2 = {
+		development_cost = -0.2
+	}
+	QGB_idea_3 = {
+		core_creation = -0.15
+	}
+	QGB_idea_4 = {
+		ae_impact = -0.20
+	}
+	QGB_idea_5 = {
+		transport_cost = -0.20
+	}
+	QGB_idea_6 = {
+		land_forcelimit_modifier = 0.300
+	}
+	QGB_idea_7 = {
+		tolerance_heretic = 2
+	}
+}
+
+QGC_ideas = {
+	start = {
+		army_tradition_decay = -0.010
+		diplomats = 1
+	}
+	bonus = {
+		idea_cost = -0.05
+	}
+	trigger = {
+		tag = QGC
+	}
+	free = yes
+	QGC_idea_1 = {
+		possible_mil_policy = 1
+	}
+	QGC_idea_2 = {
+		devotion = 1.0
+	}
+	QGC_idea_3 = {
+		infantry_power = 0.15
+	}
+	QGC_idea_4 = {
+		spy_offence = 0.1
+	}
+	QGC_idea_5 = {
+		imperial_authority = 0.2
+	}
+	QGC_idea_6 = {
+		galley_power = 0.15
+	}
+	QGC_idea_7 = {
+		prestige_from_naval = 0.50
+	}
+}
+
+QGD_ideas = {
+	start = {
+		blockade_efficiency = 0.4
+		possible_adm_policy = 1
+	}
+	bonus = {
+		sailors_recovery_speed = 0.20
+	}
+	trigger = {
+		tag = QGD
+	}
+	free = yes
+	QGD_idea_1 = {
+		reinforce_speed = 0.300
+	}
+	QGD_idea_2 = {
+		female_advisor_chance = 1.0
+	}
+	QGD_idea_3 = {
+		infantry_cost = -0.20
+	}
+	QGD_idea_4 = {
+		imperial_authority = 0.2
+	}
+	QGD_idea_5 = {
+		global_colonial_growth = 20
+	}
+	QGD_idea_6 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QGD_idea_7 = {
+		vassal_forcelimit_bonus = 2.0
+	}
+}
+
+QGE_ideas = {
+	start = {
+		galley_power = 0.15
+		leader_land_manuever = 2
+	}
+	bonus = {
+		cavalry_power = 0.20
+	}
+	trigger = {
+		tag = QGE
+	}
+	free = yes
+	QGE_idea_1 = {
+		artillery_power = 0.20
+	}
+	QGE_idea_2 = {
+		legitimacy = 1.0
+	}
+	QGE_idea_3 = {
+		global_ship_recruit_speed = -0.20
+	}
+	QGE_idea_4 = {
+		horde_unity = 1.0
+	}
+	QGE_idea_5 = {
+		sailors_recovery_speed = 0.20
+	}
+	QGE_idea_6 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	QGE_idea_7 = {
+		manpower_recovery_speed = 0.20
+	}
+}
+
+QGF_ideas = {
+	start = {
+		free_mil_policy = 1
+		light_ship_power = 0.10
+	}
+	bonus = {
+		naval_forcelimit_modifier = 0.225
+	}
+	trigger = {
+		tag = QGF
+	}
+	free = yes
+	QGF_idea_1 = {
+		inflation_action_cost = -0.05
+	}
+	QGF_idea_2 = {
+		missionaries = 2
+	}
+	QGF_idea_3 = {
+		sailors_recovery_speed = 0.20
+	}
+	QGF_idea_4 = {
+		merc_maintenance_modifier = -0.4
+	}
+	QGF_idea_5 = {
+		war_exhaustion = -0.10
+	}
+	QGF_idea_6 = {
+		female_advisor_chance = 1.0
+	}
+	QGF_idea_7 = {
+		transport_cost = -0.15
+	}
+}
+
+QGG_ideas = {
+	start = {
+		heavy_ship_cost = -0.10
+		cavalry_power = 0.20
+	}
+	bonus = {
+		free_mil_policy = 1
+	}
+	trigger = {
+		tag = QGG
+	}
+	free = yes
+	QGG_idea_1 = {
+		interest = -1.0
+	}
+	QGG_idea_2 = {
+		army_tradition_decay = -0.010
+	}
+	QGG_idea_3 = {
+		merc_maintenance_modifier = -0.3
+	}
+	QGG_idea_4 = {
+		religious_unity = 0.300
+	}
+	QGG_idea_5 = {
+		global_missionary_strength = 0.015
+	}
+	QGG_idea_6 = {
+		global_prov_trade_power_modifier = 0.15
+	}
+	QGG_idea_7 = {
+		navy_tradition = 1.0
+	}
+}
+
+QGH_ideas = {
+	start = {
+		light_ship_cost = -0.10
+		leader_siege = 1
+	}
+	bonus = {
+		land_morale = 0.10
+	}
+	trigger = {
+		tag = QGH
+	}
+	free = yes
+	QGH_idea_1 = {
+		infantry_cost = -0.15
+	}
+	QGH_idea_2 = {
+		interest = -1.0
+	}
+	QGH_idea_3 = {
+		inflation_action_cost = -0.15
+	}
+	QGH_idea_4 = {
+		advisor_pool = 2
+	}
+	QGH_idea_5 = {
+		stability_cost_modifier = -0.10
+	}
+	QGH_idea_6 = {
+		war_exhaustion_cost = -0.10
+	}
+	QGH_idea_7 = {
+		leader_land_shock = 1
+	}
+}
+
+QGI_ideas = {
+	start = {
+		free_dip_policy = 1
+		global_missionary_strength = 0.015
+	}
+	bonus = {
+		tolerance_heathen = 2
+	}
+	trigger = {
+		tag = QGI
+	}
+	free = yes
+	QGI_idea_1 = {
+		artillery_power = 0.15
+	}
+	QGI_idea_2 = {
+		diplomatic_upkeep = 1
+	}
+	QGI_idea_3 = {
+		female_advisor_chance = 1.0
+	}
+	QGI_idea_4 = {
+		leader_land_manuever = 2
+	}
+	QGI_idea_5 = {
+		infantry_power = 0.05
+	}
+	QGI_idea_6 = {
+		infantry_cost = -0.15
+	}
+	QGI_idea_7 = {
+		advisor_pool = 2
+	}
+}
+
+QGJ_ideas = {
+	start = {
+		leader_naval_manuever = 2
+		naval_forcelimit_modifier = 0.300
+	}
+	bonus = {
+		disengagement_chance = 0.20
+	}
+	trigger = {
+		tag = QGJ
+	}
+	free = yes
+	QGJ_idea_1 = {
+		legitimacy = 1.0
+	}
+	QGJ_idea_2 = {
+		global_manpower_modifier = 0.300
+	}
+	QGJ_idea_3 = {
+		cavalry_power = 0.20
+	}
+	QGJ_idea_4 = {
+		siege_ability = 0.20
+	}
+	QGJ_idea_5 = {
+		trade_efficiency = 0.20
+	}
+	QGJ_idea_6 = {
+		devotion = 1.0
+	}
+	QGJ_idea_7 = {
+		inflation_action_cost = -0.20
+	}
+}
+
+QGK_ideas = {
+	start = {
+		transport_cost = -0.05
+		war_exhaustion_cost = -0.20
+	}
+	bonus = {
+		infantry_power = 0.15
+	}
+	trigger = {
+		tag = QGK
+	}
+	free = yes
+	QGK_idea_1 = {
+		prestige_from_naval = 1.00
+	}
+	QGK_idea_2 = {
+		enemy_core_creation = 0.60
+	}
+	QGK_idea_3 = {
+		artillery_cost = -0.05
+	}
+	QGK_idea_4 = {
+		devotion = 1.0
+	}
+	QGK_idea_5 = {
+		tolerance_heretic = 2
+	}
+	QGK_idea_6 = {
+		years_of_nationalism = -10
+	}
+	QGK_idea_7 = {
+		prestige_from_land = 1.00
+	}
+}
+
+QGL_ideas = {
+	start = {
+		prestige_from_naval = 1.00
+		heavy_ship_cost = -0.20
+	}
+	bonus = {
+		privateer_efficiency = 0.300
+	}
+	trigger = {
+		tag = QGL
+	}
+	free = yes
+	QGL_idea_1 = {
+		vassal_income = 0.20
+	}
+	QGL_idea_2 = {
+		mercenary_manpower = 0.500
+	}
+	QGL_idea_3 = {
+		disengagement_chance = 0.20
+	}
+	QGL_idea_4 = {
+		artillery_power = 0.20
+	}
+	QGL_idea_5 = {
+		global_spy_defence = 0.4
+	}
+	QGL_idea_6 = {
+		culture_conversion_cost = -0.20
+	}
+	QGL_idea_7 = {
+		global_sailors_modifier = 0.4
+	}
+}
+
+QGM_ideas = {
+	start = {
+		enemy_core_creation = 0.45
+		blockade_efficiency = 0.4
+	}
+	bonus = {
+		embargo_efficiency = 0.4
+	}
+	trigger = {
+		tag = QGM
+	}
+	free = yes
+	QGM_idea_1 = {
+		war_exhaustion_cost = -0.20
+	}
+	QGM_idea_2 = {
+		fort_maintenance_modifier = -0.15
+	}
+	QGM_idea_3 = {
+		inflation_action_cost = -0.20
+	}
+	QGM_idea_4 = {
+		leader_siege = 1
+	}
+	QGM_idea_5 = {
+		sailors_recovery_speed = 0.20
+	}
+	QGM_idea_6 = {
+		land_maintenance_modifier = -0.20
+	}
+	QGM_idea_7 = {
+		light_ship_cost = -0.20
+	}
+}
+
+QGN_ideas = {
+	start = {
+		legitimacy = 1.0
+		global_sailors_modifier = 0.3
+	}
+	bonus = {
+		manpower_in_accepted_culture_provinces = 0.375
+	}
+	trigger = {
+		tag = QGN
+	}
+	free = yes
+	QGN_idea_1 = {
+		discipline = 0.100
+	}
+	QGN_idea_2 = {
+		development_cost = -0.2
+	}
+	QGN_idea_3 = {
+		leader_land_fire = 1
+	}
+	QGN_idea_4 = {
+		build_cost = -0.20
+	}
+	QGN_idea_5 = {
+		colonists = 1
+	}
+	QGN_idea_6 = {
+		light_ship_cost = -0.20
+	}
+	QGN_idea_7 = {
+		global_missionary_strength = 0.020
+	}
+}
+
+QGO_ideas = {
+	start = {
+		manpower_in_accepted_culture_provinces = 0.500
+		devotion = 1.0
+	}
+	bonus = {
+		transport_cost = -0.20
+	}
+	trigger = {
+		tag = QGO
+	}
+	free = yes
+	QGO_idea_1 = {
+		free_adm_policy = 1
+	}
+	QGO_idea_2 = {
+		reinforce_speed = 0.300
+	}
+	QGO_idea_3 = {
+		production_efficiency = 0.20
+	}
+	QGO_idea_4 = {
+		range = 0.4
+	}
+	QGO_idea_5 = {
+		navy_tradition_decay = -0.010
+	}
+	QGO_idea_6 = {
+		discipline = 0.100
+	}
+	QGO_idea_7 = {
+		leader_land_manuever = 1
+	}
+}
+
+QGP_ideas = {
+	start = {
+		female_advisor_chance = 1.0
+		horde_unity = 1.0
+	}
+	bonus = {
+		republican_tradition = 0.15
+	}
+	trigger = {
+		tag = QGP
+	}
+	free = yes
+	QGP_idea_1 = {
+		reinforce_speed = 0.300
+	}
+	QGP_idea_2 = {
+		culture_conversion_cost = -0.20
+	}
+	QGP_idea_3 = {
+		global_colonial_growth = 20
+	}
+	QGP_idea_4 = {
+		advisor_pool = 2
+	}
+	QGP_idea_5 = {
+		land_maintenance_modifier = -0.20
+	}
+	QGP_idea_6 = {
+		leader_land_shock = 1
+	}
+	QGP_idea_7 = {
+		defensiveness = 0.20
+	}
+}
+
+QGQ_ideas = {
+	start = {
+		production_efficiency = 0.20
+		fort_maintenance_modifier = -0.10
+	}
+	bonus = {
+		heavy_ship_cost = -0.20
+	}
+	trigger = {
+		tag = QGQ
+	}
+	free = yes
+	QGQ_idea_1 = {
+		siege_ability = 0.20
+	}
+	QGQ_idea_2 = {
+		religious_unity = 0.225
+	}
+	QGQ_idea_3 = {
+		reinforce_speed = 0.300
+	}
+	QGQ_idea_4 = {
+		galley_power = 0.20
+	}
+	QGQ_idea_5 = {
+		inflation_reduction = 0.15
+	}
+	QGQ_idea_6 = {
+		leader_naval_fire = 2
+	}
+	QGQ_idea_7 = {
+		imperial_authority = 0.2
+	}
+}
+
+QGR_ideas = {
+	start = {
+		navy_tradition_decay = -0.010
+		discipline = 0.100
+	}
+	bonus = {
+		war_exhaustion = -0.10
+	}
+	trigger = {
+		tag = QGR
+	}
+	free = yes
+	QGR_idea_1 = {
+		trade_steering = 0.15
+	}
+	QGR_idea_2 = {
+		global_ship_recruit_speed = -0.15
+	}
+	QGR_idea_3 = {
+		missionaries = 2
+	}
+	QGR_idea_4 = {
+		defensiveness = 0.20
+	}
+	QGR_idea_5 = {
+		manpower_recovery_speed = 0.20
+	}
+	QGR_idea_6 = {
+		artillery_power = 0.15
+	}
+	QGR_idea_7 = {
+		cavalry_cost = -0.10
+	}
+}
+
+QGS_ideas = {
+	start = {
+		artillery_cost = -0.05
+		leader_siege = 1
+	}
+	bonus = {
+		land_maintenance_modifier = -0.20
+	}
+	trigger = {
+		tag = QGS
+	}
+	free = yes
+	QGS_idea_1 = {
+		development_cost = -0.2
+	}
+	QGS_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	QGS_idea_3 = {
+		discipline = 0.100
+	}
+	QGS_idea_4 = {
+		transport_power = 0.3
+	}
+	QGS_idea_5 = {
+		merchants = 1
+	}
+	QGS_idea_6 = {
+		global_spy_defence = 0.3
+	}
+	QGS_idea_7 = {
+		technology_cost = -0.05
+	}
+}
+
+QGT_ideas = {
+	start = {
+		years_of_nationalism = -10
+		global_manpower_modifier = 0.075
+	}
+	bonus = {
+		infantry_cost = -0.15
+	}
+	trigger = {
+		tag = QGT
+	}
+	free = yes
+	QGT_idea_1 = {
+		culture_conversion_cost = -0.15
+	}
+	QGT_idea_2 = {
+		global_unrest = -1.5
+	}
+	QGT_idea_3 = {
+		development_cost = -0.2
+	}
+	QGT_idea_4 = {
+		transport_power = 0.4
+	}
+	QGT_idea_5 = {
+		possible_dip_policy = 1
+	}
+	QGT_idea_6 = {
+		prestige_from_naval = 0.75
+	}
+	QGT_idea_7 = {
+		cavalry_cost = -0.20
+	}
+}
+
+QGU_ideas = {
+	start = {
+		heavy_ship_cost = -0.20
+		range = 0.4
+	}
+	bonus = {
+		inflation_action_cost = -0.20
+	}
+	trigger = {
+		tag = QGU
+	}
+	free = yes
+	QGU_idea_1 = {
+		artillery_power = 0.20
+	}
+	QGU_idea_2 = {
+		privateer_efficiency = 0.300
+	}
+	QGU_idea_3 = {
+		artillery_cost = -0.20
+	}
+	QGU_idea_4 = {
+		global_manpower_modifier = 0.300
+	}
+	QGU_idea_5 = {
+		prestige = 2.0
+	}
+	QGU_idea_6 = {
+		land_maintenance_modifier = -0.20
+	}
+	QGU_idea_7 = {
+		mercenary_manpower = 0.500
+	}
+}
+
+QGV_ideas = {
+	start = {
+		yearly_karma_decay = 0.20
+		reinforce_speed = 0.075
+	}
+	bonus = {
+		diplomats = 1
+	}
+	trigger = {
+		tag = QGV
+	}
+	free = yes
+	QGV_idea_1 = {
+		possible_mil_policy = 1
+	}
+	QGV_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	QGV_idea_3 = {
+		imperial_authority = 0.1
+	}
+	QGV_idea_4 = {
+		diplomatic_annexation_cost = -0.10
+	}
+	QGV_idea_5 = {
+		army_tradition = 1.0
+	}
+	QGV_idea_6 = {
+		army_tradition_decay = -0.010
+	}
+	QGV_idea_7 = {
+		discipline = 0.075
+	}
+}
+
+QGW_ideas = {
+	start = {
+		mercenary_manpower = 0.250
+		tolerance_own = 1
+	}
+	bonus = {
+		free_dip_policy = 1
+	}
+	trigger = {
+		tag = QGW
+	}
+	free = yes
+	QGW_idea_1 = {
+		legitimacy = 1.0
+	}
+	QGW_idea_2 = {
+		num_accepted_cultures = 2
+	}
+	QGW_idea_3 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QGW_idea_4 = {
+		possible_dip_policy = 1
+	}
+	QGW_idea_5 = {
+		manpower_recovery_speed = 0.15
+	}
+	QGW_idea_6 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QGW_idea_7 = {
+		leader_naval_shock = 2
+	}
+}
+
+QGX_ideas = {
+	start = {
+		army_tradition = 1.0
+		free_mil_policy = 1
+	}
+	bonus = {
+		land_morale = 0.15
+	}
+	trigger = {
+		tag = QGX
+	}
+	free = yes
+	QGX_idea_1 = {
+		tolerance_heathen = 2
+	}
+	QGX_idea_2 = {
+		leader_siege = 1
+	}
+	QGX_idea_3 = {
+		infantry_cost = -0.20
+	}
+	QGX_idea_4 = {
+		land_forcelimit_modifier = 0.150
+	}
+	QGX_idea_5 = {
+		manpower_in_culture_group_provinces = 0.500
+	}
+	QGX_idea_6 = {
+		prestige_from_land = 0.75
+	}
+	QGX_idea_7 = {
+		enemy_core_creation = 0.60
+	}
+}
+
+QGY_ideas = {
+	start = {
+		trade_efficiency = 0.20
+		diplomatic_reputation = 2
+	}
+	bonus = {
+		army_tradition = 1.0
+	}
+	trigger = {
+		tag = QGY
+	}
+	free = yes
+	QGY_idea_1 = {
+		global_sailors_modifier = 0.4
+	}
+	QGY_idea_2 = {
+		heavy_ship_cost = -0.20
+	}
+	QGY_idea_3 = {
+		prestige_decay = -0.020
+	}
+	QGY_idea_4 = {
+		merchants = 1
+	}
+	QGY_idea_5 = {
+		merc_maintenance_modifier = -0.4
+	}
+	QGY_idea_6 = {
+		core_creation = -0.20
+	}
+	QGY_idea_7 = {
+		discipline = 0.100
+	}
+}
+
+QGZ_ideas = {
+	start = {
+		free_mil_policy = 1
+		war_exhaustion = -0.10
+	}
+	bonus = {
+		colonists = 1
+	}
+	trigger = {
+		tag = QGZ
+	}
+	free = yes
+	QGZ_idea_1 = {
+		defensiveness = 0.15
+	}
+	QGZ_idea_2 = {
+		enemy_core_creation = 0.60
+	}
+	QGZ_idea_3 = {
+		manpower_in_accepted_culture_provinces = 0.375
+	}
+	QGZ_idea_4 = {
+		technology_cost = -0.05
+	}
+	QGZ_idea_5 = {
+		culture_conversion_cost = -0.15
+	}
+	QGZ_idea_6 = {
+		prestige_decay = -0.020
+	}
+	QGZ_idea_7 = {
+		global_spy_defence = 0.3
+	}
+}
+
+QHA_ideas = {
+	start = {
+		production_efficiency = 0.15
+		tolerance_heretic = 2
+	}
+	bonus = {
+		cavalry_power = 0.15
+	}
+	trigger = {
+		tag = QHA
+	}
+	free = yes
+	QHA_idea_1 = {
+		leader_land_manuever = 2
+	}
+	QHA_idea_2 = {
+		global_prov_trade_power_modifier = 0.15
+	}
+	QHA_idea_3 = {
+		global_missionary_strength = 0.020
+	}
+	QHA_idea_4 = {
+		interest = -1.0
+	}
+	QHA_idea_5 = {
+		range = 0.3
+	}
+	QHA_idea_6 = {
+		prestige = 1.5
+	}
+	QHA_idea_7 = {
+		global_tariffs = 0.20
+	}
+}
+
+QHB_ideas = {
+	start = {
+		global_manpower_modifier = 0.300
+		global_ship_recruit_speed = -0.20
+	}
+	bonus = {
+		prestige_from_land = 0.75
+	}
+	trigger = {
+		tag = QHB
+	}
+	free = yes
+	QHB_idea_1 = {
+		global_autonomy = -0.10
+	}
+	QHB_idea_2 = {
+		global_tax_modifier = 0.20
+	}
+	QHB_idea_3 = {
+		tolerance_heretic = 2
+	}
+	QHB_idea_4 = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	QHB_idea_5 = {
+		privateer_efficiency = 0.300
+	}
+	QHB_idea_6 = {
+		spy_offence = 0.3
+	}
+	QHB_idea_7 = {
+		army_tradition_decay = -0.010
+	}
+}
+
+QHC_ideas = {
+	start = {
+		artillery_cost = -0.15
+		enemy_core_creation = 0.60
+	}
+	bonus = {
+		range = 0.3
+	}
+	trigger = {
+		tag = QHC
+	}
+	free = yes
+	QHC_idea_1 = {
+		female_advisor_chance = 1.0
+	}
+	QHC_idea_2 = {
+		merchants = 1
+	}
+	QHC_idea_3 = {
+		fort_maintenance_modifier = -0.15
+	}
+	QHC_idea_4 = {
+		transport_power = 0.4
+	}
+	QHC_idea_5 = {
+		leader_naval_fire = 2
+	}
+	QHC_idea_6 = {
+		global_ship_recruit_speed = -0.15
+	}
+	QHC_idea_7 = {
+		naval_forcelimit_modifier = 0.300
+	}
+}
+
+QHD_ideas = {
+	start = {
+		diplomatic_annexation_cost = -0.20
+		manpower_in_own_culture_provinces = 0.500
+	}
+	bonus = {
+		global_tariffs = 0.20
+	}
+	trigger = {
+		tag = QHD
+	}
+	free = yes
+	QHD_idea_1 = {
+		merchants = 1
+	}
+	QHD_idea_2 = {
+		free_dip_policy = 1
+	}
+	QHD_idea_3 = {
+		prestige = 2.0
+	}
+	QHD_idea_4 = {
+		light_ship_power = 0.20
+	}
+	QHD_idea_5 = {
+		idea_cost = -0.10
+	}
+	QHD_idea_6 = {
+		global_colonial_growth = 20
+	}
+	QHD_idea_7 = {
+		army_tradition = 1.0
+	}
+}
+
+QHE_ideas = {
+	start = {
+		artillery_cost = -0.15
+		leader_naval_shock = 1
+	}
+	bonus = {
+		prestige_decay = -0.020
+	}
+	trigger = {
+		tag = QHE
+	}
+	free = yes
+	QHE_idea_1 = {
+		leader_land_shock = 1
+	}
+	QHE_idea_2 = {
+		free_dip_policy = 1
+	}
+	QHE_idea_3 = {
+		infantry_power = 0.05
+	}
+	QHE_idea_4 = {
+		advisor_pool = 1
+	}
+	QHE_idea_5 = {
+		colonists = 1
+	}
+	QHE_idea_6 = {
+		global_ship_recruit_speed = -0.20
+	}
+	QHE_idea_7 = {
+		diplomatic_reputation = 1
+	}
+}
+
+QHF_ideas = {
+	start = {
+		infantry_power = 0.15
+		vassal_forcelimit_bonus = 2.0
+	}
+	bonus = {
+		tolerance_own = 2
+	}
+	trigger = {
+		tag = QHF
+	}
+	free = yes
+	QHF_idea_1 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QHF_idea_2 = {
+		prestige = 2.0
+	}
+	QHF_idea_3 = {
+		war_exhaustion_cost = -0.20
+	}
+	QHF_idea_4 = {
+		devotion = 1.0
+	}
+	QHF_idea_5 = {
+		enemy_core_creation = 0.60
+	}
+	QHF_idea_6 = {
+		spy_offence = 0.4
+	}
+	QHF_idea_7 = {
+		imperial_authority = 0.2
+	}
+}
+
+QHG_ideas = {
+	start = {
+		sailors_recovery_speed = 0.15
+		prestige_decay = -0.015
+	}
+	bonus = {
+		global_spy_defence = 0.1
+	}
+	trigger = {
+		tag = QHG
+	}
+	free = yes
+	QHG_idea_1 = {
+		legitimacy = 1.0
+	}
+	QHG_idea_2 = {
+		leader_land_fire = 1
+	}
+	QHG_idea_3 = {
+		technology_cost = -0.10
+	}
+	QHG_idea_4 = {
+		religious_unity = 0.150
+	}
+	QHG_idea_5 = {
+		build_cost = -0.15
+	}
+	QHG_idea_6 = {
+		mercenary_manpower = 0.375
+	}
+	QHG_idea_7 = {
+		leader_naval_manuever = 2
+	}
+}
+
+QHH_ideas = {
+	start = {
+		blockade_efficiency = 0.4
+		global_colonial_growth = 20
+	}
+	bonus = {
+		female_advisor_chance = 1.0
+	}
+	trigger = {
+		tag = QHH
+	}
+	free = yes
+	QHH_idea_1 = {
+		global_regiment_recruit_speed = -0.20
+	}
+	QHH_idea_2 = {
+		naval_forcelimit_modifier = 0.300
+	}
+	QHH_idea_3 = {
+		prestige_from_land = 1.00
+	}
+	QHH_idea_4 = {
+		army_tradition_decay = -0.010
+	}
+	QHH_idea_5 = {
+		idea_cost = -0.10
+	}
+	QHH_idea_6 = {
+		discipline = 0.100
+	}
+	QHH_idea_7 = {
+		diplomatic_annexation_cost = -0.20
+	}
+}
+
+QHI_ideas = {
+	start = {
+		mercenary_manpower = 0.375
+		global_ship_recruit_speed = -0.15
+	}
+	bonus = {
+		infantry_power = 0.15
+	}
+	trigger = {
+		tag = QHI
+	}
+	free = yes
+	QHI_idea_1 = {
+		leader_land_fire = 1
+	}
+	QHI_idea_2 = {
+		defensiveness = 0.20
+	}
+	QHI_idea_3 = {
+		navy_tradition = 0.5
+	}
+	QHI_idea_4 = {
+		female_advisor_chance = 1.0
+	}
+	QHI_idea_5 = {
+		horde_unity = 1.0
+	}
+	QHI_idea_6 = {
+		land_maintenance_modifier = -0.15
+	}
+	QHI_idea_7 = {
+		leader_land_manuever = 2
+	}
+}
+
+QHJ_ideas = {
+	start = {
+		heavy_ship_cost = -0.20
+		mercenary_manpower = 0.375
+	}
+	bonus = {
+		galley_cost = -0.20
+	}
+	trigger = {
+		tag = QHJ
+	}
+	free = yes
+	QHJ_idea_1 = {
+		cavalry_cost = -0.15
+	}
+	QHJ_idea_2 = {
+		merc_maintenance_modifier = -0.2
+	}
+	QHJ_idea_3 = {
+		advisor_cost = -0.20
+	}
+	QHJ_idea_4 = {
+		leader_naval_shock = 2
+	}
+	QHJ_idea_5 = {
+		infantry_cost = -0.15
+	}
+	QHJ_idea_6 = {
+		global_prov_trade_power_modifier = 0.20
+	}
+	QHJ_idea_7 = {
+		global_unrest = -1.5
+	}
+}
+
+QHK_ideas = {
+	start = {
+		possible_adm_policy = 1
+		discipline = 0.075
+	}
+	bonus = {
+		disengagement_chance = 0.15
+	}
+	trigger = {
+		tag = QHK
+	}
+	free = yes
+	QHK_idea_1 = {
+		manpower_in_own_culture_provinces = 0.375
+	}
+	QHK_idea_2 = {
+		artillery_cost = -0.10
+	}
+	QHK_idea_3 = {
+		free_dip_policy = 1
+	}
+	QHK_idea_4 = {
+		manpower_recovery_speed = 0.05
+	}
+	QHK_idea_5 = {
+		leader_siege = 1
+	}
+	QHK_idea_6 = {
+		possible_mil_policy = 1
+	}
+	QHK_idea_7 = {
+		navy_tradition = 1.0
+	}
+}
+
+QHL_ideas = {
+	start = {
+		galley_power = 0.15
+		privateer_efficiency = 0.150
+	}
+	bonus = {
+		manpower_in_own_culture_provinces = 0.500
+	}
+	trigger = {
+		tag = QHL
+	}
+	free = yes
+	QHL_idea_1 = {
+		spy_offence = 0.3
+	}
+	QHL_idea_2 = {
+		years_of_nationalism = -10
+	}
+	QHL_idea_3 = {
+		heavy_ship_power = 0.20
+	}
+	QHL_idea_4 = {
+		defensiveness = 0.20
+	}
+	QHL_idea_5 = {
+		technology_cost = -0.10
+	}
+	QHL_idea_6 = {
+		leader_land_shock = 1
+	}
+	QHL_idea_7 = {
+		prestige_from_naval = 0.75
+	}
+}
+
+QHM_ideas = {
+	start = {
+		global_autonomy = -0.10
+		global_prov_trade_power_modifier = 0.05
+	}
+	bonus = {
+		leader_naval_manuever = 2
+	}
+	trigger = {
+		tag = QHM
+	}
+	free = yes
+	QHM_idea_1 = {
+		embargo_efficiency = 0.4
+	}
+	QHM_idea_2 = {
+		manpower_in_accepted_culture_provinces = 0.500
+	}
+	QHM_idea_3 = {
+		manpower_in_own_culture_provinces = 0.375
+	}
+	QHM_idea_4 = {
+		discipline = 0.075
+	}
+	QHM_idea_5 = {
+		heir_chance = 0.50
+	}
+	QHM_idea_6 = {
+		diplomats = 1
+	}
+	QHM_idea_7 = {
+		build_cost = -0.15
+	}
+}
+
+QHN_ideas = {
+	start = {
+		diplomatic_annexation_cost = -0.20
+		trade_steering = 0.15
+	}
+	bonus = {
+		devotion = 0.5
+	}
+	trigger = {
+		tag = QHN
+	}
+	free = yes
+	QHN_idea_1 = {
+		culture_conversion_cost = -0.20
+	}
+	QHN_idea_2 = {
+		global_trade_power = 0.15
+	}
+	QHN_idea_3 = {
+		range = 0.3
+	}
+	QHN_idea_4 = {
+		fort_maintenance_modifier = -0.20
+	}
+	QHN_idea_5 = {
+		galley_power = 0.20
+	}
+	QHN_idea_6 = {
+		missionaries = 2
+	}
+	QHN_idea_7 = {
+		reinforce_speed = 0.300
+	}
+}
+
+QHO_ideas = {
+	start = {
+		infantry_cost = -0.15
+		land_forcelimit_modifier = 0.300
+	}
+	bonus = {
+		leader_naval_shock = 2
+	}
+	trigger = {
+		tag = QHO
+	}
+	free = yes
+	QHO_idea_1 = {
+		enemy_core_creation = 0.45
+	}
+	QHO_idea_2 = {
+		manpower_recovery_speed = 0.20
+	}
+	QHO_idea_3 = {
+		ship_durability = 0.15
+	}
+	QHO_idea_4 = {
+		possible_dip_policy = 1
+	}
+	QHO_idea_5 = {
+		navy_tradition = 0.5
+	}
+	QHO_idea_6 = {
+		global_unrest = -2.0
+	}
+	QHO_idea_7 = {
+		tolerance_own = 2
+	}
+}
+
+QHP_ideas = {
+	start = {
+		global_manpower_modifier = 0.300
+		global_trade_power = 0.20
+	}
+	bonus = {
+		vassal_forcelimit_bonus = 1.0
+	}
+	trigger = {
+		tag = QHP
+	}
+	free = yes
+	QHP_idea_1 = {
+		trade_steering = 0.10
+	}
+	QHP_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	QHP_idea_3 = {
+		religious_unity = 0.150
+	}
+	QHP_idea_4 = {
+		leader_naval_fire = 1
+	}
+	QHP_idea_5 = {
+		spy_offence = 0.4
+	}
+	QHP_idea_6 = {
+		inflation_reduction = 0.15
+	}
+	QHP_idea_7 = {
+		missionaries = 2
+	}
+}

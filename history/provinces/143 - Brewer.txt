@@ -1,0 +1,18 @@
+#143 - Brewer
+
+culture = castillian
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 4
+trade_goods = cloth
+capital = "Brewer"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFO
+	controller = QFO
+	add_core = QFO
+}

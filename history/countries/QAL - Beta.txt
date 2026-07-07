@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = saxon
+capital = 12
+
+0.1.1 = {
+	monarch = {
+		name = "Beta I"
+		dynasty = "of Beta"
+		adm = 5
+		dip = 4
+		mil = 4
+	}
+}

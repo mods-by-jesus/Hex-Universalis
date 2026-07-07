@@ -1,0 +1,18 @@
+#150 - Puppis
+
+culture = cosmopolitan_french
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 3
+trade_goods = iron
+capital = "Puppis"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFV
+	controller = QFV
+	add_core = QFV
+}

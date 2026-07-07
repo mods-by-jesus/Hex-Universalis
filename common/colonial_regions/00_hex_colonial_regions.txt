@@ -1,0 +1,661 @@
+# Vanilla compatibility stubs. provinces lists must stay non-empty (crash fix).
+
+colonial_alaska = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		1
+	}
+}
+
+colonial_canada = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		2
+	}
+}
+
+colonial_eastern_america = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		3
+	}
+}
+
+colonial_louisiana = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		4
+	}
+}
+
+colonial_california = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		5
+	}
+}
+
+colonial_mexico = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		6
+	}
+}
+
+colonial_the_carribean = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		7
+	}
+}
+
+colonial_colombia = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		8
+	}
+}
+
+colonial_peru = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		9
+	}
+}
+
+colonial_la_plata = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		10
+	}
+}
+
+colonial_brazil = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		11
+	}
+}
+
+colonial_australia = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		12
+	}
+}
+
+colonial_placeholder_1 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		13
+	}
+}
+
+colonial_placeholder_2 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		14
+	}
+}
+
+colonial_placeholder_3 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		15
+	}
+}
+
+colonial_placeholder_4 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		16
+	}
+}
+
+colonial_placeholder_5 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		17
+	}
+}
+
+colonial_placeholder_6 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		18
+	}
+}
+
+colonial_placeholder_7 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		19
+	}
+}
+
+colonial_placeholder_8 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		20
+	}
+}
+
+colonial_placeholder_9 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		21
+	}
+}
+
+colonial_placeholder_10 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		22
+	}
+}
+
+colonial_placeholder_11 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		23
+	}
+}
+
+colonial_placeholder_12 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		24
+	}
+}
+
+colonial_placeholder_13 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		25
+	}
+}
+
+colonial_placeholder_14 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		26
+	}
+}
+
+colonial_placeholder_15 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		27
+	}
+}
+
+colonial_placeholder_16 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		28
+	}
+}
+
+colonial_placeholder_17 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		29
+	}
+}
+
+colonial_placeholder_18 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		30
+	}
+}
+
+colonial_placeholder_19 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		31
+	}
+}
+
+colonial_placeholder_20 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		32
+	}
+}
+
+colonial_placeholder_21 = {
+	color = { 96 96 96 }
+	tax_income = 0
+	native_size = 0
+	native_ferocity = 0
+	native_hostileness = 0
+	trade_goods = {
+		grain = 1
+	}
+	culture = {
+		english = 1
+	}
+	religion = {
+		catholic = 1
+	}
+	provinces = {
+		33
+	}
+}

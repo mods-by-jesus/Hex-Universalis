@@ -1,0 +1,18 @@
+#106 - Liverpool
+
+culture = english
+religion = sunni
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+trade_goods = cloth
+capital = "Liverpool"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QED
+	controller = QED
+	add_core = QED
+}

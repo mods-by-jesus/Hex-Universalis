@@ -1,0 +1,20 @@
+372 = "Tir Eoghain"
+373 = "Mide"
+374 = "Laighin"
+375 = "Tuadhmhumhain"
+376 = "Connacht"
+
+236 = "Londain" #London
+233 = "Corn na Breataine" #Cornwall
+245 = "Eabhrac" #York
+247 = "Kembrea" #Cumbria
+248 = "Dun Eideann" #Lothian
+253 = "Inse Gall" #Outer Hebridies
+69 = "Caerfyrddin" #Carmarthen
+240 = "An t-Inbhear" #Shrewsbury
+239 = "PROVINCE239IRISH" #Gloucester
+234 = "Contae an Deiscirt" #Hampshire
+237 = "Stoc Adhmaid" #Oxford
+235 = "PROVINCE235IRISH" #Kent
+238 = "PROVINCE238IRISH" #Essex
+243 = "Deontasham" #Lincolnshire

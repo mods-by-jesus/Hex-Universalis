@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = cosmopolitan_french
+capital = 11
+
+0.1.1 = {
+	monarch = {
+		name = "William I"
+		dynasty = "of William"
+		adm = 6
+		dip = 2
+		mil = 3
+	}
+}

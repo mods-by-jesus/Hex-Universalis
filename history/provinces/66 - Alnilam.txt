@@ -1,0 +1,18 @@
+#66 - Alnilam
+
+culture = english
+religion = sunni
+hre = no
+base_tax = 3
+base_production = 4
+base_manpower = 2
+trade_goods = livestock
+capital = "Alnilam"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCP
+	controller = QCP
+	add_core = QCP
+}

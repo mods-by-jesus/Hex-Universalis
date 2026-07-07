@@ -1,0 +1,18 @@
+#134 - Ocean
+
+culture = english
+religion = orthodox
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 5
+trade_goods = fur
+capital = "Ocean"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFF
+	controller = QFF
+	add_core = QFF
+}

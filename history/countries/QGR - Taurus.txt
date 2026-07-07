@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = swedish
+capital = 172
+
+0.1.1 = {
+	monarch = {
+		name = "Taurus I"
+		dynasty = "of Taurus"
+		adm = 5
+		dip = 5
+		mil = 4
+	}
+}

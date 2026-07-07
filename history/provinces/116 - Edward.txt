@@ -1,0 +1,18 @@
+#116 - Edward
+
+culture = swedish
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 4
+trade_goods = cloth
+capital = "Edward"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEN
+	controller = QEN
+	add_core = QEN
+}

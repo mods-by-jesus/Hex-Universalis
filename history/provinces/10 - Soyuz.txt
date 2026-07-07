@@ -1,0 +1,18 @@
+#10 - Soyuz
+
+culture = andalucian
+religion = sunni
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 4
+trade_goods = copper
+capital = "Soyuz"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAJ
+	controller = QAJ
+	add_core = QAJ
+}

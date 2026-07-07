@@ -1,0 +1,18 @@
+#79 - Dover
+
+culture = prussian
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+trade_goods = copper
+capital = "Dover"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDC
+	controller = QDC
+	add_core = QDC
+}

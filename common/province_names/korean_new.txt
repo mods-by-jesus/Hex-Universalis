@@ -1,0 +1,148 @@
+667 = Gwangdong
+668 = Omun
+679 = Seongdo
+688 = Gaebong
+700 = Seoan
+704 = "Yeongwon"
+726 = "Simyang"
+730 = "Gillim"
+731 = "Samseong"
+732 = Hamheung
+733 = Hwangju
+734 = Wonju
+735 = Hanseong
+736 = Sangju
+737 = Jeonju
+1013 = Cheongju
+1020 = Gyeongdo
+1021 = Seobjin
+1028 = Mujang
+
+
+#Manchu/Mongol
+722 = "Cheollimok" #Jirem
+723 = "Seoklimgwak" #Xilin Gol
+727 = "Hoewon" #Aigun
+728 = "Goju" #Tuwan
+729 = "Yeongju" #Bohori
+1049 = "Haeranpo" #Hailanboo
+1053 = "Heungan" #Hinggan
+
+
+
+#Japan
+1033 = Garyangbuji #Sakhalin, Karafuto
+1032 = "Cheondo Yeoldo" #The Kurils
+1015 = { "Yugu" "Suri" } #Okinawa
+1031 = { "Jeunguya" "Sangcheon" } #Kamikawa
+1025 = { "Ujeon" "Sanhyeong" } #Uzen
+1026 = { "Yukjeon" "Hoejin" } #Rikuzen
+1027 = { "Sangryuk" "Daejeon" } #Hitachi
+1029 = { "Gapbi" "Gapbu" } #Kai
+1030 = { "Mijang" "Cheongsu" } #Owari
+1024 = { "Wolhu" "Jikgangjin" } #Echigo
+1023 = { "Woljeon" "Musaeng" } #Echizen
+1018 = { "Unju" "Songgang" } #Izumo
+1019 = { "Pama" "Huiro" } #Harima
+1017 = { "Jubang" "Sangu" } #Suo
+1012 = { "Salma" "Nok'ado" } #Satsuma
+1014 = { "Punghu" "Bunae" } #Bungo
+1020 = { "Gyeongdo" "Gyeongdo" } #Kyoto
+1021 = { "Seobjin" "Nanpa" } #Settsu
+1028 = { "Mujang" "Cheonwol" } #Musashi
+
+#North China
+703 = Yeolha #Chengde, Rehe
+
+695 = Hagan #Hejian
+696 = Bojeong #Baoding
+
+697 = Daedong #Datong
+693 = Taewon #Taiyuan
+694 = Aneup #Pingyang
+
+689 = Hanjung #Hanzhong
+
+698 = Yeongha #Ningxia
+699 = Nanju #Lanzhou
+
+708 = Jangaek #Zhangye
+707 = Okmun #Yumen
+
+692 = Hoegyeong #Huaiqing
+
+691 = Jenam #Jinan
+690 = Ikdo #Qingzhou
+
+687 = Namyang #Nanyang
+
+
+
+#Xinan
+
+680 = Junggyeong #Chongqing
+
+675 = Omong #Umung
+
+661 = Daeri #Dali
+
+673 = Jinwon #Zhenyuan
+674 = Gwiyang #Guiyang
+662 = Unnam #Yunnan
+663 = Gwangnam #Guangnan
+
+#South China
+685 = Yangju #Yangzhou
+
+686 = Angyeong #Anqing
+
+682 = Muchang #Wuchang
+
+672 = Mureung #Wuling
+671 = Jangsa #Changsha
+
+683 = Namchang #Nanchang
+670 = Gamju #Ganzhou
+
+684 = Hangju #Hangzhou
+
+669 = Bokju #Fuzhou
+
+
+664 = Neungun #Lingyun
+
+665 = Jogyeong #Shiuhing
+666 = Haegu #Kingchow
+
+738 = Daenam #Sakam, Tainan
+
+#More China
+660 = "Gyeonghong" #Sibsongbanna
+701 = "I'geuk" #Ordos
+702 = "Gwihwa" #Hohhot
+709 = "Anapseon" #Alxa
+
+#Tibet
+676 = "Ilgaekcheuk" #Shigatse
+677 = { "Seonggwan" "Napsal" }#Lhasa
+678 = "Tajeonro" #Tachienlu
+705 = "Gyeonggo" #Gyegu
+706 = "Sidalmok" #Tsaidam
+
+#Vietnam
+605 = "Gajeong" #Gia Dinh
+607 = "Pyeongjeong" #Qui Nhon
+610 = "Cheonghwa" #Thanh Hoa
+613 = "Donggyeong" #Dong Kinh
+616 = "Gopyeong" #Cao Bang
+1016 = "Hajeong" #Ha Tinh
+1022 = "Tanang" #Da Nang
+
+
+#New World
+868 = Naseong #Chumash, Los Angeles
+
+#Others
+714 = "Hwabong" #Hoboksar
+739 = "Gaeksip" #Kashgar
+1177 = "Huimangbong" #Cape

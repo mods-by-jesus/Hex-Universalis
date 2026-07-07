@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = english
+capital = 66
+
+0.1.1 = {
+	monarch = {
+		name = "Alnilam I"
+		dynasty = "of Alnilam"
+		adm = 3
+		dip = 4
+		mil = 5
+	}
+}

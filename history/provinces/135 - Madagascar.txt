@@ -1,0 +1,18 @@
+#135 - Madagascar
+
+culture = cosmopolitan_french
+religion = sunni
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 3
+trade_goods = fur
+capital = "Madagascar"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFG
+	controller = QFG
+	add_core = QFG
+}

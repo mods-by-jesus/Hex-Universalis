@@ -1,0 +1,18 @@
+#159 - Yorker
+
+culture = andalucian
+religion = sunni
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 2
+trade_goods = fur
+capital = "Yorker"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGE
+	controller = QGE
+	add_core = QGE
+}

@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = castillian
+capital = 178
+
+0.1.1 = {
+	monarch = {
+		name = "Chicago I"
+		dynasty = "of Chicago"
+		adm = 4
+		dip = 4
+		mil = 2
+	}
+}

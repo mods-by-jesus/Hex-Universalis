@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = swedish
+capital = 64
+
+0.1.1 = {
+	monarch = {
+		name = "Kilo I"
+		dynasty = "of Kilo"
+		adm = 1
+		dip = 4
+		mil = 3
+	}
+}

@@ -1,0 +1,1796 @@
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+import re
+import shutil
+import subprocess
+import sys
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+
+REPLACE_PATHS = [
+    "map",
+    "common/bookmarks",
+    "common/colonial_regions",
+    "common/great_projects",
+    "common/institutions",
+    "common/mercenary_companies",
+    "common/province_triggered_modifiers",
+    "common/trade_companies",
+    "decisions",
+    "history/provinces",
+    "history/countries",
+]
+
+LAUNCHER_CHECKSUM_MIRROR_ROOTS = {"common", "history"}
+
+TERRAIN_SPECS = {
+    "grasslands": {
+        "category": "grasslands",
+        "display": "Grasslands",
+        "index": 0,
+        "palette": (86, 124, 27),
+        "height": 98,
+    },
+    "farmlands": {
+        "category": "farmlands",
+        "display": "Farmlands",
+        "index": 10,
+        "palette": (170, 204, 80),
+        "height": 97,
+    },
+    "woods": {
+        "category": "woods",
+        "display": "Woods",
+        "index": 255,
+        "palette": (41, 155, 22),
+        "height": 104,
+    },
+    "forest": {
+        "category": "forest",
+        "display": "Forest",
+        "index": 12,
+        "palette": (18, 74, 9),
+        "height": 105,
+    },
+    "hills": {
+        "category": "hills",
+        "display": "Hills",
+        "index": 1,
+        "palette": (53, 77, 17),
+        "height": 116,
+    },
+    "mountains": {
+        "category": "mountain",
+        "display": "Mountains",
+        "index": 6,
+        "palette": (65, 42, 17),
+        "height": 136,
+    },
+    "marsh": {
+        "category": "marsh",
+        "display": "Marsh",
+        "index": 9,
+        "palette": (75, 147, 174),
+        "height": 94,
+    },
+    "drylands": {
+        "category": "drylands",
+        "display": "Drylands",
+        "index": 22,
+        "palette": (232, 172, 102),
+        "height": 99,
+    },
+}
+
+TRADE_GOODS = ["grain", "livestock", "iron", "copper", "fur", "salt", "cloth", "wine"]
+
+GENERATED_DIRS = [
+    "common/bookmarks",
+    "common/colonial_regions",
+    "common/countries",
+    "common/country_tags",
+    "common/great_projects",
+    "common/institutions",
+    "common/mercenary_companies",
+    "common/province_triggered_modifiers",
+    "common/trade_companies",
+    "common/tradenodes",
+    "decisions",
+    "history/countries",
+    "history/provinces",
+]
+
+STALE_DIRS = [
+    "common/disasters",
+    "common/natives",
+    "common/on_actions",
+    "common/province_names",
+    "common/revolt_triggers",
+    "common/scripted_effects",
+    "common/scripted_functions",
+    "events",
+    "history/diplomacy",
+    "history/wars",
+    "localisation/replace",
+    "missions",
+]
+
+
+@dataclass(frozen=True)
+class Province:
+    province_id: int
+    name: str
+    row: int
+    column: int
+    center_x: float
+    center_y: float
+    color: tuple[int, int, int]
+    terrain_key: str
+    polygon: list[tuple[int, int]]
+
+
+def root_dir() -> Path:
+    return Path(__file__).resolve().parents[1]
+
+
+def load_config(path: Path) -> dict:
+    with path.open("r", encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def parse_vdf_paths(text: str) -> list[Path]:
+    paths = []
+    for match in re.finditer(r'"path"\s+"([^"]+)"', text):
+        paths.append(Path(match.group(1).replace("\\\\", "\\")))
+    return paths
+
+
+def read_registry_steam_paths() -> list[Path]:
+    if os.name != "nt":
+        return []
+    try:
+        import winreg
+    except ImportError:
+        return []
+
+    keys = [
+        (winreg.HKEY_CURRENT_USER, r"Software\Valve\Steam"),
+        (winreg.HKEY_LOCAL_MACHINE, r"SOFTWARE\WOW6432Node\Valve\Steam"),
+        (winreg.HKEY_LOCAL_MACHINE, r"SOFTWARE\Valve\Steam"),
+    ]
+    results = []
+    for hive, key_path in keys:
+        try:
+            with winreg.OpenKey(hive, key_path) as key:
+                for value_name in ("SteamPath", "InstallPath"):
+                    try:
+                        value, _ = winreg.QueryValueEx(key, value_name)
+                    except FileNotFoundError:
+                        continue
+                    if value:
+                        results.append(Path(value))
+        except FileNotFoundError:
+            continue
+    return results
+
+
+def parse_acf_install_dir(path: Path) -> str | None:
+    if not path.exists():
+        return None
+    text = path.read_text(encoding="utf-8", errors="ignore")
+    match = re.search(r'"installdir"\s+"([^"]+)"', text)
+    return match.group(1) if match else None
+
+
+def find_eu4_install() -> Path:
+    explicit = os.environ.get("EU4_INSTALL_PATH")
+    candidates = []
+    if explicit:
+        candidates.append(Path(explicit))
+
+    candidates.extend(
+        [
+            Path(r"C:\Program Files (x86)\Steam\steamapps\common\Europa Universalis IV"),
+            Path(r"C:\Program Files\Steam\steamapps\common\Europa Universalis IV"),
+            Path(r"D:\SteamLibrary\steamapps\common\Europa Universalis IV"),
+            Path(r"E:\SteamLibrary\steamapps\common\Europa Universalis IV"),
+            Path(r"D:\Steam\steamapps\common\Europa Universalis IV"),
+            Path(r"C:\XboxGames\Europa Universalis IV"),
+        ]
+    )
+
+    steam_roots = read_registry_steam_paths()
+    for steam_root in steam_roots:
+        library_file = steam_root / "steamapps" / "libraryfolders.vdf"
+        if not library_file.exists():
+            continue
+        libraries = parse_vdf_paths(library_file.read_text(encoding="utf-8", errors="ignore"))
+        for library in libraries:
+            manifest = library / "steamapps" / "appmanifest_236850.acf"
+            install_dir = parse_acf_install_dir(manifest)
+            if install_dir:
+                candidates.append(library / "steamapps" / "common" / install_dir)
+
+    for candidate in candidates:
+        if (candidate / "eu4.exe").exists() and (candidate / "map" / "default.map").exists():
+            return candidate.resolve()
+
+    raise RuntimeError(
+        "Could not find a local Europa Universalis IV install. "
+        "Set EU4_INSTALL_PATH to the game directory and run the generator again."
+    )
+
+
+def detect_supported_version(game_dir: Path) -> str:
+    launcher_settings = game_dir / "launcher-settings.json"
+    if launcher_settings.exists():
+        data = json.loads(launcher_settings.read_text(encoding="utf-8"))
+        raw = data.get("rawVersion", "").lstrip("v")
+        if raw and all(part.isdigit() for part in raw.split(".")):
+            return f"v{raw}"
+    return "v1.37.*"
+
+
+def ensure_dirs(base: Path, directories: list[str]) -> None:
+    for directory in directories:
+        (base / directory).mkdir(parents=True, exist_ok=True)
+
+
+def reset_generated_dirs(base: Path) -> None:
+    root = base.resolve()
+    remove_stale_root_text_files(base)
+    for directory in GENERATED_DIRS:
+        target = (base / directory).resolve()
+        if os.path.commonpath([str(root), str(target)]) != str(root):
+            raise RuntimeError(f"Refusing to delete generated directory outside the mod root: {target}")
+        if target.exists():
+            shutil.rmtree(target)
+        target.mkdir(parents=True, exist_ok=True)
+
+    for directory in STALE_DIRS:
+        target = (base / directory).resolve()
+        if os.path.commonpath([str(root), str(target)]) != str(root):
+            raise RuntimeError(f"Refusing to delete stale directory outside the mod root: {target}")
+        if target.exists():
+            shutil.rmtree(target)
+
+
+def remove_stale_root_text_files(base: Path) -> None:
+    root = base.resolve()
+    for directory in ("common", "history"):
+        target = (base / directory).resolve()
+        if os.path.commonpath([str(root), str(target)]) != str(root):
+            raise RuntimeError(f"Refusing to clean stale root text files outside the mod root: {target}")
+        if not target.exists():
+            continue
+        for source in target.glob("*.txt"):
+            if source.is_file():
+                source.unlink()
+
+
+def launcher_checksum_mirror_dirs() -> list[str]:
+    directories = []
+    for replace_path in REPLACE_PATHS:
+        parts = replace_path.split("/")
+        if len(parts) == 2 and parts[0] in LAUNCHER_CHECKSUM_MIRROR_ROOTS:
+            directories.append(replace_path)
+    return directories
+
+
+def launcher_checksum_mirror_names(base: Path) -> dict[str, set[str]]:
+    names: dict[str, set[str]] = {root: set() for root in LAUNCHER_CHECKSUM_MIRROR_ROOTS}
+    for directory in launcher_checksum_mirror_dirs():
+        root_name = directory.split("/", 1)[0]
+        source_dir = base / directory
+        if not source_dir.exists():
+            continue
+        for source in source_dir.rglob("*.txt"):
+            if source.is_file():
+                names[root_name].add(source.name)
+    return names
+
+
+def write_launcher_checksum_mirrors(base: Path) -> None:
+    # The Paradox launcher rewrites .mod descriptors before EU4 starts. On this
+    # setup, nested replace_path entries then get checksummed as common/foo.txt
+    # and history/foo.txt, so empty root mirrors keep launcher starts stable.
+    remove_stale_root_text_files(base)
+    for root_name, filenames in launcher_checksum_mirror_names(base).items():
+        root_path = base / root_name
+        root_path.mkdir(parents=True, exist_ok=True)
+        for filename in sorted(filenames):
+            write_text(root_path / filename, "")
+
+
+def write_text(path: Path, content: str, encoding: str = "utf-8") -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding=encoding, newline="\n")
+
+
+def write_descriptor_file(path: Path, content: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8-sig", newline="\r\n")
+
+
+def shadow_text_files(base: Path, game_dir: Path, directory: str, pattern: str = "*.txt") -> None:
+    source_dir = game_dir / directory
+    destination_dir = base / directory
+    destination_dir.mkdir(parents=True, exist_ok=True)
+    if not source_dir.exists():
+        return
+    for source in source_dir.glob(pattern):
+        if source.is_file():
+            write_text(destination_dir / source.name, "")
+
+
+def space_join(ids: list[int], per_line: int = 16, indent: str = "\t") -> str:
+    chunks = []
+    for index in range(0, len(ids), per_line):
+        chunks.append(indent + " ".join(str(item) for item in ids[index : index + per_line]))
+    return "\n".join(chunks)
+
+
+def province_color(province_id: int) -> tuple[int, int, int]:
+    # Deterministic, high-variance colors for provinces.bmp and definition.csv.
+    value = province_id * 9973
+    return (value & 255, (value >> 8) & 255, (value >> 16) & 255)
+
+
+def hex_points(center_x: float, center_y: float, radius: float) -> list[tuple[int, int]]:
+    points = []
+    for degrees in (0, 60, 120, 180, 240, 300):
+        radians = math.radians(degrees)
+        points.append((round(center_x + radius * math.cos(radians)), round(center_y + radius * math.sin(radians))))
+    return points
+
+
+def build_provinces(config: dict) -> list[Province]:
+    map_config = config["map"]
+    if map_config["orientation"] != "flat_top":
+        raise ValueError("Only flat_top hexes are implemented for this prototype.")
+
+    columns = map_config["grid_columns"]
+    rows = map_config["grid_rows"]
+    radius = map_config["hex_radius"]
+    province_start = map_config["province_start_id"]
+    width = map_config["width"]
+    height = map_config["height"]
+    terrain_keys = config["terrain_palette"]
+
+    hex_height = math.sqrt(3) * radius
+    grid_width = 2 * radius + (columns - 1) * 1.5 * radius
+    grid_height = rows * hex_height + (hex_height / 2)
+    start_x = (width - grid_width) / 2 + radius
+    start_y = (height - grid_height) / 2 + (hex_height / 2)
+
+    provinces = []
+    for row in range(rows):
+        for column in range(columns):
+            province_id = province_start + row * columns + column
+            center_x = start_x + column * 1.5 * radius
+            center_y = start_y + row * hex_height + (column % 2) * (hex_height / 2)
+            terrain_key = terrain_keys[(row * columns + column) % len(terrain_keys)]
+            provinces.append(
+                Province(
+                    province_id=province_id,
+                    name=f"Hex {province_id:02d}",
+                    row=row,
+                    column=column,
+                    center_x=center_x,
+                    center_y=center_y,
+                    color=province_color(province_id),
+                    terrain_key=terrain_key,
+                    polygon=hex_points(center_x, center_y, radius),
+                )
+            )
+    return provinces
+
+
+def build_technical_seas(config: dict, land_provinces: list[Province]) -> list[Province]:
+    map_config = config["map"]
+    radius = map_config["hex_radius"]
+    width = map_config["width"]
+    height = map_config["height"]
+    hex_height = math.sqrt(3) * radius
+    start_x = next(province.center_x for province in land_provinces if province.row == 0 and province.column == 0)
+    start_y = next(province.center_y for province in land_provinces if province.row == 0 and province.column == 0)
+    visible_cells = {(province.row, province.column) for province in land_provinces}
+
+    min_column = math.floor((-radius * 2 - start_x) / (1.5 * radius)) - 1
+    max_column = math.ceil((width + radius * 2 - start_x) / (1.5 * radius)) + 1
+    min_row = math.floor((-hex_height * 2 - start_y) / hex_height) - 1
+    max_row = math.ceil((height + hex_height * 2 - start_y) / hex_height) + 1
+
+    technical = []
+    province_id = map_config["wasteland_id"]
+    for row in range(min_row, max_row + 1):
+        for column in range(min_column, max_column + 1):
+            if (row, column) in visible_cells:
+                continue
+            center_x = start_x + column * 1.5 * radius
+            center_y = start_y + row * hex_height + (column % 2) * (hex_height / 2)
+            if center_x < 0 or center_x > width or center_y < 0 or center_y > height:
+                continue
+            technical.append(
+                Province(
+                    province_id=province_id,
+                    name=f"Hex Sea {province_id:03d}",
+                    row=row,
+                    column=column,
+                    center_x=center_x,
+                    center_y=center_y,
+                    color=province_color(province_id),
+                    terrain_key="ocean",
+                    polygon=hex_points(center_x, center_y, radius),
+                )
+            )
+            province_id += 1
+    return technical
+
+
+def palette_with(entries: dict[int, tuple[int, int, int]], default: tuple[int, int, int] = (0, 0, 0)) -> list[int]:
+    palette = []
+    for index in range(256):
+        palette.extend(entries.get(index, default))
+    return palette
+
+
+def save_indexed(path: Path, size: tuple[int, int], fill: int, palette: list[int]) -> Image.Image:
+    image = Image.new("P", size, fill)
+    image.putpalette(palette)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    image.save(path)
+    return image
+
+
+def draw_hexes(draw: ImageDraw.ImageDraw, provinces: list[Province], fill_for: callable) -> None:
+    for province in provinces:
+        draw.polygon(province.polygon, fill=fill_for(province))
+
+
+def generate_images(base: Path, config: dict, provinces: list[Province], technical_provinces: list[Province]) -> None:
+    map_config = config["map"]
+    width = map_config["width"]
+    height = map_config["height"]
+    border_color = technical_provinces[0].color
+
+    map_dir = base / "map"
+    map_dir.mkdir(parents=True, exist_ok=True)
+
+    provinces_bmp = Image.new("RGB", (width, height), border_color)
+    draw_hexes(ImageDraw.Draw(provinces_bmp), technical_provinces, lambda province: province.color)
+    draw_hexes(ImageDraw.Draw(provinces_bmp), provinces, lambda province: province.color)
+    provinces_bmp.save(map_dir / "provinces.bmp")
+
+    terrain_entries = {15: (8, 31, 130), 16: (255, 255, 255), 17: (55, 90, 220)}
+    for spec in TERRAIN_SPECS.values():
+        terrain_entries[spec["index"]] = spec["palette"]
+    terrain_palette = palette_with(terrain_entries)
+    terrain_bmp = save_indexed(map_dir / "terrain.bmp", (width, height), 15, terrain_palette)
+    draw_hexes(
+        ImageDraw.Draw(terrain_bmp),
+        provinces,
+        lambda province: TERRAIN_SPECS[province.terrain_key]["index"],
+    )
+    terrain_bmp.save(map_dir / "terrain.bmp")
+
+    rivers_palette = palette_with(
+        {
+            0: (0, 255, 0),
+            1: (255, 0, 0),
+            2: (255, 252, 0),
+            3: (0, 225, 255),
+            4: (0, 200, 255),
+            6: (0, 100, 255),
+            9: (0, 0, 200),
+            10: (0, 0, 150),
+            11: (0, 0, 100),
+            254: (122, 122, 122),
+            255: (255, 255, 255),
+        }
+    )
+    save_indexed(map_dir / "rivers.bmp", (width, height), 254, rivers_palette)
+
+    tree_width = width // 8
+    tree_height = round(height / (2048 / 293))
+    trees_palette = palette_with(
+        {
+            0: (0, 0, 0),
+            2: (30, 139, 109),
+            3: (18, 100, 78),
+            4: (8, 58, 44),
+            5: (76, 156, 51),
+            6: (47, 120, 24),
+            7: (20, 85, 0),
+            12: (213, 160, 0),
+            13: (0, 183, 0),
+            14: (0, 128, 0),
+            15: (0, 60, 0),
+            20: (4, 75, 62),
+            27: (169, 93, 255),
+            28: (150, 0, 255),
+            29: (88, 0, 138),
+            30: (252, 0, 255),
+        }
+    )
+    save_indexed(map_dir / "trees.bmp", (tree_width, tree_height), 0, trees_palette)
+
+    heightmap = Image.new("L", (width, height), 80)
+    height_draw = ImageDraw.Draw(heightmap)
+    draw_hexes(height_draw, provinces, lambda province: TERRAIN_SPECS[province.terrain_key]["height"])
+    heightmap.save(map_dir / "heightmap.bmp")
+
+    world_normal = Image.new("RGB", (width // 2, height // 2), (128, 128, 255))
+    world_normal.save(map_dir / "world_normal.bmp")
+
+    minimap = provinces_bmp.resize((256, 192), Image.Resampling.NEAREST)
+    minimap.save(map_dir / "minimap_base.bmp")
+
+    flag = Image.new("RGB", (128, 128), (26, 41, 58))
+    flag_draw = ImageDraw.Draw(flag)
+    flag_draw.rectangle((0, 0, 127, 127), outline=(218, 185, 94), width=8)
+    flag_draw.polygon(hex_points(64, 64, 39), outline=(218, 185, 94), fill=(52, 111, 113))
+    flag_draw.line((24, 64, 104, 64), fill=(218, 185, 94), width=5)
+    flag_draw.line((64, 24, 64, 104), fill=(218, 185, 94), width=5)
+    flags_dir = base / "gfx" / "flags"
+    flags_dir.mkdir(parents=True, exist_ok=True)
+    flag.save(flags_dir / "HEX.tga")
+
+
+def tint_image(image: Image.Image, tint: tuple[float, float, float]) -> Image.Image:
+    src = image.convert("RGBA")
+    out = Image.new("RGBA", src.size)
+    pixels = []
+    for red, green, blue, alpha in iter_pixels(src):
+        pixels.append(
+            (
+                min(255, round(red * tint[0])),
+                min(255, round(green * tint[1])),
+                min(255, round(blue * tint[2])),
+                alpha,
+            )
+        )
+    out.putdata(pixels)
+    return out
+
+
+def iter_pixels(image: Image.Image):
+    if hasattr(image, "get_flattened_data"):
+        return image.get_flattened_data()
+    return image.getdata()
+
+
+def definition_csv(config: dict, provinces: list[Province], technical_provinces: list[Province]) -> str:
+    rows = ["province;red;green;blue;x;x"]
+    for province in provinces:
+        red, green, blue = province.color
+        rows.append(f"{province.province_id};{red};{green};{blue};{province.name};x")
+    for province in technical_provinces:
+        red, green, blue = province.color
+        rows.append(f"{province.province_id};{red};{green};{blue};{province.name};x")
+    return "\n".join(rows) + "\n"
+
+
+def default_map(config: dict, technical_provinces: list[Province]) -> str:
+    width = config["map"]["width"]
+    height = config["map"]["height"]
+    required_max_provinces = max(province.province_id for province in technical_provinces) + 1
+    max_provinces = config["map"].get("max_provinces", required_max_provinces)
+    if max_provinces != required_max_provinces:
+        raise ValueError(
+            "map.max_provinces must be exactly one higher than the highest generated province ID "
+            f"({required_max_provinces} for this prototype), got {max_provinces}"
+        )
+    sea_ids = [province.province_id for province in technical_provinces]
+    return f"""width = {width}
+height = {height}
+
+max_provinces = {max_provinces}
+
+sea_starts = {{
+{space_join(sea_ids)}
+}}
+
+only_used_for_random = {{
+}}
+
+lakes = {{
+}}
+
+force_coastal = {{
+}}
+
+definitions = "definition.csv"
+provinces = "provinces.bmp"
+positions = "positions.txt"
+terrain = "terrain.bmp"
+rivers = "rivers.bmp"
+terrain_definition = "terrain.txt"
+heightmap = "heightmap.bmp"
+tree_definition = "trees.bmp"
+continent = "continent.txt"
+adjacencies = "adjacencies.csv"
+climate = "climate.txt"
+region = "region.txt"
+superregion = "superregion.txt"
+area = "area.txt"
+provincegroup = "provincegroup.txt"
+ambient_object = "ambient_object.txt"
+seasons = "seasons.txt"
+trade_winds = "trade_winds.txt"
+
+tree = {{ 3 4 7 10 }}
+"""
+
+
+def terrain_txt(config: dict, provinces: list[Province], technical_provinces: list[Province]) -> str:
+    by_category: dict[str, list[int]] = defaultdict(list)
+    for province in provinces:
+        by_category[TERRAIN_SPECS[province.terrain_key]["category"]].append(province.province_id)
+
+    def overrides(category: str) -> str:
+        ids = by_category.get(category, [])
+        if not ids:
+            return ""
+        return "\n\t\tterrain_override = {\n" + space_join(ids, per_line=12, indent="\t\t\t") + "\n\t\t}\n"
+
+    sea_ids = [province.province_id for province in technical_provinces]
+    return f"""categories = {{
+\tpti = {{
+\t\ttype = pti
+\t}}
+
+\tocean = {{
+\t\tcolor = {{ 255 255 255 }}
+\t\tsound_type = sea
+\t\tis_water = yes
+\t\tmovement_cost = 1.0
+\t\tterrain_override = {{
+{space_join(sea_ids, per_line=12, indent="\t\t\t")}
+\t\t}}
+\t}}
+
+\tinland_ocean = {{
+\t\tcolor = {{ 0 0 200 }}
+\t\tsound_type = sea
+\t\tis_water = yes
+\t\tinland_sea = yes
+\t\tmovement_cost = 1.0
+\t}}
+
+\tfarmlands = {{
+\t\tcolor = {{ 179 255 64 }}
+\t\ttype = plains
+\t\tsound_type = plains
+\t\tmovement_cost = 1.10
+\t\tlocal_development_cost = -0.05
+\t\tsupply_limit = 10
+\t\tallowed_num_of_buildings = 1
+\t\tnation_designer_cost_multiplier = 1.05
+{overrides("farmlands")}\t}}
+
+\tforest = {{
+\t\tcolor = {{ 18 74 9 }}
+\t\ttype = forest
+\t\tsound_type = forest
+\t\tmovement_cost = 1.25
+\t\tdefence = 1
+\t\tsupply_limit = 4
+\t\tlocal_development_cost = 0.2
+\t\tnation_designer_cost_multiplier = 0.9
+{overrides("forest")}\t}}
+
+\twoods = {{
+\t\tcolor = {{ 41 155 22 }}
+\t\ttype = forest
+\t\tsound_type = forest
+\t\tmovement_cost = 1.10
+\t\tdefence = 1
+\t\tlocal_development_cost = 0.15
+\t\tnation_designer_cost_multiplier = 0.9
+\t\tsupply_limit = 6
+{overrides("woods")}\t}}
+
+\thills = {{
+\t\tcolor = {{ 113 176 151 }}
+\t\ttype = hills
+\t\tsound_type = mountains
+\t\tmovement_cost = 1.40
+\t\tdefence = 1
+\t\tlocal_defensiveness = 0.1
+\t\tlocal_development_cost = 0.25
+\t\tnation_designer_cost_multiplier = 0.85
+\t\tsupply_limit = 5
+{overrides("hills")}\t}}
+
+\tmountain = {{
+\t\tcolor = {{ 105 24 4 }}
+\t\ttype = mountains
+\t\tsound_type = mountains
+\t\tmovement_cost = 1.5
+\t\tdefence = 2
+\t\tlocal_defensiveness = 0.25
+\t\tlocal_development_cost = 0.35
+\t\tnation_designer_cost_multiplier = 0.75
+\t\tsupply_limit = 4
+{overrides("mountain")}\t}}
+
+\tgrasslands = {{
+\t\tcolor = {{ 90 235 27 }}
+\t\ttype = plains
+\t\tsound_type = plains
+\t\tmovement_cost = 1.0
+\t\tsupply_limit = 8
+\t\tallowed_num_of_buildings = 1
+\t\tnation_designer_cost_multiplier = 1
+{overrides("grasslands")}\t}}
+
+\tmarsh = {{
+\t\tcolor = {{ 13 189 130 }}
+\t\ttype = marsh
+\t\tsound_type = forest
+\t\tmovement_cost = 1.3
+\t\tdefence = 1
+\t\tlocal_development_cost = 0.25
+\t\tnation_designer_cost_multiplier = 0.85
+\t\tsupply_limit = 5
+{overrides("marsh")}\t}}
+
+\tdrylands = {{
+\t\tcolor = {{ 232 172 102 }}
+\t\ttype = plains
+\t\tsound_type = plains
+\t\tmovement_cost = 1.00
+\t\tlocal_development_cost = 0.05
+\t\tnation_designer_cost_multiplier = 0.95
+\t\tsupply_limit = 7
+\t\tallowed_num_of_buildings = 1
+{overrides("drylands")}\t}}
+
+\tdesert = {{
+\t\tcolor = {{ 206 169 99 }}
+\t\ttype = desert
+\t\tsound_type = desert
+\t\tmovement_cost = 1.0
+\t\tlocal_development_cost = 0.35
+\t\tnation_designer_cost_multiplier = 0.9
+\t\tsupply_limit = 4
+\t}}
+
+\tcoastline = {{
+\t\tcolor = {{ 49 175 191 }}
+\t\tsound_type = sea
+\t\tmovement_cost = 1.0
+\t\tlocal_development_cost = 0.15
+\t\tnation_designer_cost_multiplier = 0.85
+\t\tsupply_limit = 6
+\t}}
+
+\tcoastal_desert = {{
+\t\tcolor = {{ 255 211 110 }}
+\t\ttype = desert
+\t\tsound_type = desert
+\t\tmovement_cost = 1.0
+\t\tlocal_development_cost = 0.35
+\t\tnation_designer_cost_multiplier = 0.9
+\t\tsupply_limit = 4
+\t}}
+
+\thighlands = {{
+\t\tcolor = {{ 176 129 21 }}
+\t\ttype = hills
+\t\tsound_type = mountains
+\t\tsupply_limit = 6
+\t\tmovement_cost = 1.40
+\t\tdefence = 1
+\t\tlocal_defensiveness = 0.1
+\t\tlocal_development_cost = 0.2
+\t\tnation_designer_cost_multiplier = 0.9
+\t}}
+
+\tsavannah = {{
+\t\tcolor = {{ 248 199 23 }}
+\t\tsound_type = plains
+\t\ttype = plains
+\t\tsupply_limit = 6
+\t\tmovement_cost = 1.00
+\t\tlocal_development_cost = 0.15
+\t\tnation_designer_cost_multiplier = 0.95
+\t}}
+
+\tsteppe = {{
+\t\tcolor = {{ 191 179 85 }}
+\t\tsound_type = plains
+\t\ttype = plains
+\t\tsupply_limit = 5
+\t\tmovement_cost = 1.00
+\t\tlocal_development_cost = 0.2
+\t\tnation_designer_cost_multiplier = 0.9
+\t}}
+
+\tglacier = {{
+\t\tcolor = {{ 210 230 240 }}
+\t\tsound_type = mountains
+\t\ttype = mountains
+\t\tsupply_limit = 2
+\t\tmovement_cost = 1.50
+\t\tlocal_development_cost = 0.5
+\t\tnation_designer_cost_multiplier = 0.5
+\t}}
+
+\tjungle = {{
+\t\tcolor = {{ 33 94 15 }}
+\t\ttype = jungle
+\t\tsound_type = jungle
+\t\tmovement_cost = 1.25
+\t\tdefence = 1
+\t\tlocal_development_cost = 0.25
+\t\tnation_designer_cost_multiplier = 0.8
+\t\tsupply_limit = 4
+\t}}
+}}
+
+terrain = {{
+\tgrasslands = {{ type = grasslands color = {{ 0 }} }}
+\thills = {{ type = hills color = {{ 1 }} }}
+\tdesert_mountain = {{ type = mountain color = {{ 2 }} }}
+\tdesert = {{ type = desert color = {{ 3 }} }}
+\tplains = {{ type = grasslands color = {{ 4 }} }}
+\tterrain_5 = {{ type = grasslands color = {{ 5 }} }}
+\tmountain = {{ type = mountain color = {{ 6 }} }}
+\tdesert_mountain_low = {{ type = desert color = {{ 7 }} }}
+\tterrain_8 = {{ type = hills color = {{ 8 }} }}
+\tmarsh = {{ type = marsh color = {{ 9 }} }}
+\tterrain_10 = {{ type = farmlands color = {{ 10 }} }}
+\tterrain_11 = {{ type = farmlands color = {{ 11 }} }}
+\tforest_12 = {{ type = forest color = {{ 12 }} }}
+\tforest_13 = {{ type = forest color = {{ 13 }} }}
+\tforest_14 = {{ type = forest color = {{ 14 }} }}
+\tocean = {{ type = ocean color = {{ 15 }} }}
+\tsnow = {{ type = mountain color = {{ 16 }} }}
+\tinland_ocean_17 = {{ type = inland_ocean color = {{ 17 }} }}
+\tcoastal_desert_18 = {{ type = coastal_desert color = {{ 19 }} }}
+\tcoastline = {{ type = coastline color = {{ 35 }} }}
+\tsavannah = {{ type = savannah color = {{ 20 }} }}
+\tdrylands = {{ type = drylands color = {{ 22 }} }}
+\thighlands = {{ type = highlands color = {{ 23 }} }}
+\tdry_highlands = {{ type = highlands color = {{ 24 }} }}
+\tsteppe = {{ type = steppe color = {{ 25 }} }}
+\tglacier = {{ type = glacier color = {{ 26 }} }}
+\twoods = {{ type = woods color = {{ 255 }} }}
+\tjungle = {{ type = jungle color = {{ 254 }} }}
+\tterrain_21 = {{ type = farmlands color = {{ 21 }} }}
+}}
+
+tree = {{
+\tforest = {{ terrain = forest color = {{ 3 4 6 7 19 20 }} }}
+\twoods = {{ terrain = woods color = {{ 2 5 8 18 }} }}
+\tjungle = {{ terrain = jungle color = {{ 13 14 15 }} }}
+\tpalms = {{ terrain = desert color = {{ 12 }} }}
+\tsavana = {{ terrain = grasslands color = {{ 27 28 29 30 }} }}
+}}
+"""
+
+
+def positions_txt(config: dict, provinces: list[Province], technical_provinces: list[Province]) -> str:
+    height = config["map"]["height"]
+    chunks = []
+    for province in provinces + technical_provinces:
+        x = province.center_x
+        y = height - province.center_y
+        chunks.append(
+            f"""{province.province_id}={{
+\tposition={{
+\t\t{x:.3f} {y:.3f} {x + 10:.3f} {y:.3f} {x:.3f} {y:.3f} {x:.3f} {y:.3f} {x:.3f} {y:.3f} {x + 10:.3f} {y + 10:.3f} {x:.3f} {y:.3f}
+\t}}
+\trotation={{
+\t\t0.000 0.000 0.000 0.000 0.000 0.000 0.000
+\t}}
+\theight={{
+\t\t0.000 0.000 1.000 0.000 0.000 0.000 0.000
+\t}}
+}}
+"""
+        )
+
+    return "\n".join(chunks)
+
+
+def write_map_text_files(base: Path, game_dir: Path, config: dict, provinces: list[Province], technical_provinces: list[Province]) -> None:
+    map_dir = base / "map"
+    province_ids = [province.province_id for province in provinces]
+    sea_ids = [province.province_id for province in technical_provinces]
+    all_ids = province_ids + sea_ids
+    required_max_provinces = max(all_ids) + 1
+    max_provinces = config["map"].get("max_provinces", required_max_provinces)
+    if max_provinces != required_max_provinces:
+        raise ValueError(
+            "map.max_provinces must be exactly one higher than the highest generated province ID "
+            f"({required_max_provinces} for this prototype), got {max_provinces}"
+        )
+    unused_ids = list(range(max(all_ids) + 1, max_provinces))
+    continent_ids = all_ids + unused_ids
+
+    write_text(map_dir / "definition.csv", definition_csv(config, provinces, technical_provinces), encoding="cp1252")
+    write_text(map_dir / "default.map", default_map(config, technical_provinces))
+    write_text(map_dir / "terrain.txt", terrain_txt(config, provinces, technical_provinces))
+    write_text(map_dir / "positions.txt", positions_txt(config, provinces, technical_provinces))
+    vanilla_map_dir = game_dir / "map"
+    vanilla_continents = top_level_keys(vanilla_map_dir / "continent.txt")
+    vanilla_areas = top_level_keys(vanilla_map_dir / "area.txt")
+    vanilla_regions = top_level_keys(vanilla_map_dir / "region.txt")
+    vanilla_superregions = top_level_keys(vanilla_map_dir / "superregion.txt")
+
+    write_text(
+        map_dir / "continent.txt",
+        "hex_continent = {\n"
+        + space_join(continent_ids)
+        + "\n}\n\n"
+        + "\n".join(f"{name} = {{\n}}\n" for name in vanilla_continents if name != "hex_continent"),
+    )
+    unused_area = ""
+    if unused_ids:
+        unused_area = "\n\nhex_unused_area = {\n" + space_join(unused_ids) + "\n}"
+    write_text(
+        map_dir / "area.txt",
+        "hex_core_area = {\n"
+        + space_join(province_ids)
+        + "\n}\n\nhex_sea_area = {\n"
+        + space_join(sea_ids)
+        + "\n}"
+        + unused_area
+        + "\n\n"
+        + "\n".join(f"{name} = {{\n}}\n" for name in vanilla_areas if name not in {"hex_core_area", "hex_sea_area"}),
+    )
+    region_areas = "\t\thex_core_area\n\t\thex_sea_area\n"
+    if unused_ids:
+        region_areas += "\t\thex_unused_area\n"
+    write_text(
+        map_dir / "region.txt",
+        "hex_region = {\n\tareas = {\n"
+        + region_areas
+        + "\t}\n}\n\n"
+        + "\n".join(f"{name} = {{\n\tareas = {{\n\t}}\n}}\n" for name in vanilla_regions if name != "hex_region"),
+    )
+    write_text(
+        map_dir / "superregion.txt",
+        "hex_superregion = {\n\thex_region\n}\n\n"
+        + "\n".join(f"{name} = {{\n}}\n" for name in vanilla_superregions if name != "hex_superregion"),
+    )
+    write_text(
+        map_dir / "climate.txt",
+        "tropical = {\n}\n\n"
+        "arid = {\n}\n\n"
+        "arctic = {\n}\n\n"
+        "mild_winter = {\n}\n\n"
+        "normal_winter = {\n"
+        + space_join(province_ids)
+        + "\n}\n\n"
+        "severe_winter = {\n}\n\n"
+        "impassable = {\n"
+        + "\n}\n",
+    )
+    write_text(
+        map_dir / "adjacencies.csv",
+        "From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment\n"
+        f"{province_ids[0]};{province_ids[1]};sea;{sea_ids[0]};-1;-1;-1;-1;technical hex strait\n"
+        "-1;-1;;-1;-1;-1;-1;-1;-1;\n",
+    )
+    write_text(map_dir / "provincegroup.txt", "# Hex Universalis currently has no province groups.\n")
+    write_text(map_dir / "ambient_object.txt", "")
+    write_text(map_dir / "trade_winds.txt", "# Hex Universalis currently has no trade winds.\n")
+
+    seasons_src = game_dir / "map" / "seasons.txt"
+    if seasons_src.exists():
+        shutil.copy2(seasons_src, map_dir / "seasons.txt")
+    else:
+        write_text(map_dir / "seasons.txt", "summer = {\n\tstart_date=00.06.01\n\tend_date=00.09.10\n}\n")
+
+
+def top_level_keys(path: Path) -> list[str]:
+    if not path.exists():
+        return []
+    keys = []
+    for line in path.read_text(encoding="cp1252", errors="ignore").splitlines():
+        match = re.match(r"^([A-Za-z0-9_]+)\s*=", line)
+        if match:
+            keys.append(match.group(1))
+    return list(dict.fromkeys(keys))
+
+
+def top_level_keys_from_dir(path: Path) -> list[str]:
+    keys = []
+    if not path.exists():
+        return keys
+    for source in sorted(path.glob("*.txt")):
+        keys.extend(top_level_keys(source))
+    return list(dict.fromkeys(keys))
+
+
+def numbers_from_file(path: Path) -> set[int]:
+    return {int(match) for match in re.findall(r"\b\d+\b", path.read_text(encoding="utf-8"))}
+
+
+def descriptor_replace_paths(path: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8")
+    return re.findall(r'replace_path="([^"]+)"', text)
+
+
+def generated_country_tags(base: Path) -> set[str]:
+    tags = set()
+    for source in (base / "common" / "country_tags").glob("*.txt"):
+        for line in source.read_text(encoding="utf-8", errors="ignore").splitlines():
+            match = re.match(r"\s*([A-Z0-9]{3})\s*=", line)
+            if match:
+                tags.add(match.group(1))
+    return tags
+
+
+def province_history_tag_references(path: Path) -> set[str]:
+    text = path.read_text(encoding="utf-8", errors="ignore")
+    references = set()
+    for key in ("owner", "controller", "add_core"):
+        references.update(re.findall(rf"^\s*{key}\s*=\s*([A-Z0-9]{{3}})\b", text, flags=re.MULTILINE))
+    return references
+
+
+def dummy_colonial_region(name: str) -> str:
+    return f"""{name} = {{
+\tcolor = {{ 96 96 96 }}
+\ttax_income = 0
+\tnative_size = 0
+\tnative_ferocity = 0
+\tnative_hostileness = 0
+\ttrade_goods = {{
+\t\tgrain = 1
+\t}}
+\tculture = {{
+\t\tenglish = 1
+\t}}
+\treligion = {{
+\t\tcatholic = 1
+\t}}
+\tprovinces = {{
+\t}}
+}}
+"""
+
+
+def dummy_province_triggered_modifier(name: str) -> str:
+    return f"""{name} = {{
+\tpotential = {{
+\t\talways = yes
+\t}}
+\ttrigger = {{
+\t\talways = no
+\t}}
+\ton_activation = {{
+\t}}
+\ton_deactivation = {{
+\t}}
+}}
+"""
+
+
+def dummy_great_project(name: str, province_id: int) -> str:
+    def tier_block(tier_name: str) -> str:
+        return (
+            f"\t{tier_name} = {{\n"
+            "\t\tupgrade_time = {\n"
+            "\t\t\tmonths = 0\n"
+            "\t\t}\n"
+            "\t\tcost_to_upgrade = {\n"
+            "\t\t\tfactor = 0\n"
+            "\t\t}\n"
+            "\t\tprovince_modifiers = {\n"
+            "\t\t}\n"
+            "\t\tarea_modifier = {\n"
+            "\t\t}\n"
+            "\t\tcountry_modifiers = {\n"
+            "\t\t}\n"
+            "\t\ton_upgraded = {\n"
+            "\t\t}\n"
+            "\t}\n"
+        )
+    tiers = "".join(tier_block(f"tier_{index}") for index in range(4))
+    return f"""{name} = {{
+\tstart = {province_id}
+\tdate = 9999.1.1
+\ttime = {{
+\t\tmonths = 1
+\t}}
+\tbuild_cost = 0
+\tcan_be_moved = no
+\tstarting_tier = 0
+\ttype = monument
+\tbuild_trigger = {{
+\t\talways = no
+\t}}
+\tcan_use_modifiers_trigger = {{
+\t\talways = no
+\t}}
+\tcan_upgrade_trigger = {{
+\t\talways = no
+\t}}
+\tkeep_trigger = {{
+\t\talways = yes
+\t}}
+{tiers}}}
+"""
+
+
+def write_history(base: Path, config: dict, provinces: list[Province]) -> None:
+    debug = config["debug_country"]
+    tag = debug["tag"]
+    culture = debug["primary_culture"]
+    religion = debug["religion"]
+
+    for index, province in enumerate(provinces):
+        trade_good = TRADE_GOODS[index % len(TRADE_GOODS)]
+        center_of_trade = "\ncenter_of_trade = 1" if province.province_id == debug["capital_province_id"] else ""
+        content = f"""#{province.province_id} - {province.name}
+
+owner = {tag}
+controller = {tag}
+add_core = {tag}
+culture = {culture}
+religion = {religion}
+hre = no
+base_tax = {3 + (index % 3)}
+base_production = {3 + ((index + 1) % 3)}
+base_manpower = {2 + ((index + 2) % 3)}
+trade_goods = {trade_good}
+capital = "{province.name}"
+is_city = yes
+discovered_by = western{center_of_trade}
+"""
+        filename = f"{province.province_id} - {province.name}.txt"
+        write_text(base / "history" / "provinces" / filename, content)
+
+    country_history = f"""government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = {debug["technology_group"]}
+religion = {religion}
+primary_culture = {culture}
+capital = {debug["capital_province_id"]}
+fixed_capital = {debug["capital_province_id"]}
+
+1444.11.11 = {{
+\tmonarch = {{
+\t\tname = "Hex Cartographer"
+\t\tdynasty = "Grid"
+\t\tadm = 3
+\t\tdip = 3
+\t\tmil = 3
+\t}}
+}}
+"""
+    write_text(base / "history" / "countries" / "HEX - Hex Universalis.txt", country_history)
+
+
+def copy_special_country_files(base: Path, game_dir: Path) -> None:
+    for filename in ("Rebels.txt", "Pirates.txt", "Natives.txt"):
+        source = game_dir / "common" / "countries" / filename
+        if source.exists():
+            shutil.copy2(source, base / "common" / "countries" / filename)
+
+    for filename in ("REB - Rebel Scum.txt", "PIR - Pirates.txt", "NAT - Natives.txt"):
+        source = game_dir / "history" / "countries" / filename
+        if source.exists():
+            shutil.copy2(source, base / "history" / "countries" / filename)
+
+
+def write_common_files(base: Path, game_dir: Path, config: dict, provinces: list[Province]) -> None:
+    province_ids = [province.province_id for province in provinces]
+    tag = config["debug_country"]["tag"]
+
+    write_text(base / "common" / "institutions" / "00_Core.txt", institutions_txt())
+    write_text(
+        base / "common" / "country_tags" / "00_hex_countries.txt",
+        'HEX = "countries/Hex Universalis.txt"\n',
+    )
+    write_text(
+        base / "common" / "countries" / "Hex Universalis.txt",
+        """# Debug country for testing the generated map.
+
+graphical_culture = westerngfx
+
+color = { 52 111 113 }
+revolutionary_colors = { 218 185 94 }
+
+historical_idea_groups = {
+\tdefensive_ideas
+\teconomic_ideas
+\ttrade_ideas
+\tadministrative_ideas
+\tquality_ideas
+\tdiplomatic_ideas
+\tinnovativeness_ideas
+\toffensive_ideas
+}
+
+historical_units = {
+\twestern_medieval_infantry
+\twestern_medieval_knights
+\twestern_men_at_arms
+\twestern_longbow
+}
+
+monarch_names = {
+\t"Cartographer #0" = 100
+\t"Surveyor #0" = 80
+\t"Mapper #0" = 60
+}
+
+leader_names = {
+\tGridmaker Hexbinder Cartline Surveyor Axial Meridian Compass Plotter Radius Vertex Atlas
+}
+
+ship_names = {
+\t"Hex Surveyor" "Grid Runner" "Axial Star" "Cartographer" "Meridian" "Radius" "Vertex" "Compass" "Atlas" "Flat Top"
+}
+
+army_names = {
+\t"Debug Host of $PROVINCE$"
+}
+
+fleet_names = {
+}
+""",
+    )
+    write_text(
+        base / "common" / "bookmarks" / "00_hex_bookmarks.txt",
+        f"""bookmark = {{
+\tname = "HEX_BOOKMARK_NAME"
+\tdesc = "HEX_BOOKMARK_DESC"
+\tdate = 1444.11.11
+\tcenter = {config["debug_country"]["capital_province_id"]}
+\tdefault = yes
+
+\tcountry = {tag}
+\teasy_country = {tag}
+}}
+""",
+    )
+    write_text(
+        base / "common" / "tradenodes" / "00_hex_tradenodes.txt",
+        "hex_node = {\n"
+        "\tlocation = "
+        + str(config["debug_country"]["capital_province_id"])
+        + "\n\tinland = yes\n\tcolor = { 52 111 113 }\n\tmembers = {\n"
+        + space_join(province_ids)
+        + "\n\t}\n}\n",
+    )
+    colonial_region_names = top_level_keys_from_dir(game_dir / "common" / "colonial_regions")
+    write_text(
+        base / "common" / "colonial_regions" / "00_hex_colonial_regions.txt",
+        "# Vanilla compatibility stubs; the first hex prototype has no colonial land.\n\n"
+        + "\n".join(dummy_colonial_region(name) for name in colonial_region_names),
+    )
+    write_text(base / "common" / "trade_companies" / "00_hex_trade_companies.txt", "# No trade companies in the first hex prototype.\n")
+    province_modifier_names = top_level_keys_from_dir(game_dir / "common" / "province_triggered_modifiers")
+    write_text(
+        base / "common" / "province_triggered_modifiers" / "00_hex_province_triggered_modifiers.txt",
+        "# Vanilla compatibility stubs for script compilation on the tiny hex map.\n\n"
+        + "\n".join(dummy_province_triggered_modifier(name) for name in province_modifier_names),
+    )
+    write_text(
+        base / "common" / "mercenary_companies" / "00_hex_mercenary_companies.txt",
+        """merc__local_free_company = {
+\tregiments_per_development = 0.025
+\tcavalry_weight = 0.1
+\tartillery_weight = 0.1
+\tcavalry_cap = 2
+\tcost_modifier = 0.75
+\ttrigger = {
+\t\tis_allowed_to_recruit_mercenaries = yes
+\t}
+}
+
+merc__local_small_company = {
+\tregiments_per_development = 0.05
+\tcavalry_weight = 0.1
+\tartillery_weight = 0.1
+\tcavalry_cap = 2
+\tcost_modifier = 0.5
+\ttrigger = {
+\t\tis_allowed_to_recruit_mercenaries = yes
+\t}
+}
+""",
+    )
+    great_project_names = top_level_keys_from_dir(game_dir / "common" / "great_projects")
+    write_text(
+        base / "common" / "great_projects" / "00_hex_great_projects.txt",
+        "# Vanilla compatibility stubs for script compilation on the tiny hex map.\n\n"
+        + "\n".join(
+            dummy_great_project(name, province_ids[index % len(province_ids)])
+            for index, name in enumerate(great_project_names)
+        ),
+    )
+
+
+def institutions_txt() -> str:
+    def institution(name: str, starting: bool) -> str:
+        history = "always = yes" if starting else "always = no"
+        return f"""{name} = {{
+\tbonus = {{
+\t}}
+\thistory = {{
+\t\t{history}
+\t}}
+\tcan_embrace = {{
+\t\talways = yes
+\t}}
+\tembracement_speed = {{
+\t\tmodifier = {{
+\t\t\tfactor = 1
+\t\t\tscale = yes
+\t\t\talways = yes
+\t\t}}
+\t}}
+\tai_will_do = {{
+\t\tfactor = 1
+\t}}
+}}
+"""
+
+    return (
+        "# Hex Universalis keeps the vanilla institution keys but removes old-map province references.\n\n"
+        + institution("feudalism", True)
+        + institution("renaissance", False)
+        + institution("new_world_i", False)
+        + institution("printing_press", False)
+        + institution("global_trade", False)
+        + institution("manufactories", False)
+        + institution("enlightenment", False)
+        + institution("industrialization", False)
+    )
+
+
+def write_localisation(base: Path, config: dict, provinces: list[Province], technical_provinces: list[Province]) -> None:
+    lines = [
+        "l_english:",
+        ' HEX:0 "Hex Universalis"',
+        ' HEX_ADJ:0 "Hex"',
+        ' HEX_BOOKMARK_NAME:0 "Hex Universalis"',
+        ' HEX_BOOKMARK_DESC:0 "Generated 7x7 hex-map prototype for testing the total conversion map."',
+        ' hex_startup_probe_title:0 "Inspect the Hex Grid"',
+        ' hex_startup_probe_desc:0 "A disabled debug decision used to keep startup decisions independent from vanilla map data."',
+        ' hex_node:0 "Hex Basin"',
+        ' hex_core_area:0 "Hex Core"',
+        ' hex_sea_area:0 "Hex Sea"',
+        ' hex_region:0 "Hex Region"',
+        ' hex_superregion:0 "Hex Superregion"',
+    ]
+    for province in provinces + technical_provinces:
+        lines.append(f' PROV{province.province_id}:0 "{province.name}"')
+        lines.append(f' PROV_ADJ{province.province_id}:0 "Hex"')
+    write_text(base / "localisation" / "hex_universalis_l_english.yml", "\n".join(lines) + "\n", encoding="utf-8-sig")
+
+
+def descriptor_text(config: dict, supported_version: str, include_path: str | None = None) -> str:
+    rows = []
+    if include_path is not None:
+        rows.append(f'path="{include_path}"')
+    rows.extend(
+        [
+            f'name="{config["mod_name"]}"',
+            f'version="{config["version"]}"',
+            f'supported_version="{supported_version}"',
+            'tags={',
+            '\t"Map"',
+            '\t"Total Conversion"',
+            "}",
+            f'user_dir="{config["mod_slug"]}"',
+        ]
+    )
+    rows.extend(f'replace_path="{path}"' for path in REPLACE_PATHS)
+    return "\n".join(rows) + "\n"
+
+
+def install_mod_descriptor(base: Path, config: dict, supported_version: str) -> Path:
+    docs_mod = documents_dir() / "Paradox Interactive" / "Europa Universalis IV" / "mod"
+    docs_mod.mkdir(parents=True, exist_ok=True)
+    slug = config["mod_slug"]
+    link_path = docs_mod / slug
+    descriptor_path = docs_mod / f"{slug}.mod"
+
+    include_path = base.resolve().as_posix()
+    if link_path.exists():
+        try:
+            if link_path.resolve() != base.resolve():
+                print(f"WARNING: Existing launcher link does not point to {base.resolve()}: {link_path}", file=sys.stderr)
+        except OSError:
+            pass
+    else:
+        try:
+            subprocess.run(
+                ["cmd", "/c", "mklink", "/J", str(link_path), str(base.resolve())],
+                check=True,
+                capture_output=True,
+                text=True,
+            )
+        except (subprocess.CalledProcessError, FileNotFoundError):
+            pass
+
+    write_descriptor_file(descriptor_path, descriptor_text(config, supported_version, include_path=include_path))
+    return descriptor_path
+
+
+def documents_dir() -> Path:
+    if os.name == "nt":
+        registry_paths = [
+            r"Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders",
+            r"Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders",
+        ]
+        try:
+            import winreg
+
+            for key_path in registry_paths:
+                try:
+                    with winreg.OpenKey(winreg.HKEY_CURRENT_USER, key_path) as key:
+                        value, _ = winreg.QueryValueEx(key, "Personal")
+                        if value:
+                            return Path(os.path.expandvars(value))
+                except FileNotFoundError:
+                    continue
+        except ImportError:
+            pass
+    return Path.home() / "Documents"
+
+
+def copy_terrain_assets(base: Path, game_dir: Path) -> None:
+    source_dir = game_dir / "map" / "terrain"
+    destination_dir = base / "map" / "terrain"
+    if not source_dir.exists():
+        return
+    for source in source_dir.rglob("*"):
+        if not source.is_file():
+            continue
+        relative = source.relative_to(source_dir)
+        destination = destination_dir / relative
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, destination)
+
+
+def write_decisions(base: Path) -> None:
+    write_text(
+        base / "decisions" / "00_hex_decisions.txt",
+        """country_decisions = {
+\thex_startup_probe = {
+\t\tmajor = yes
+\t\tpotential = {
+\t\t\talways = no
+\t\t}
+\t\tallow = {
+\t\t\talways = no
+\t\t}
+\t\teffect = {
+\t\t}
+\t}
+}
+""",
+    )
+
+
+def validate_generated(
+    base: Path,
+    config: dict,
+    provinces: list[Province],
+    technical_provinces: list[Province],
+    descriptor_path: Path,
+) -> list[str]:
+    errors = []
+    map_dir = base / "map"
+    required_map_files = [
+        "provinces.bmp",
+        "definition.csv",
+        "default.map",
+        "terrain.txt",
+        "terrain.bmp",
+        "heightmap.bmp",
+        "world_normal.bmp",
+        "rivers.bmp",
+        "trees.bmp",
+        "positions.txt",
+        "continent.txt",
+        "area.txt",
+        "region.txt",
+        "superregion.txt",
+        "climate.txt",
+        "adjacencies.csv",
+        "minimap_base.bmp",
+        "provincegroup.txt",
+        "ambient_object.txt",
+        "seasons.txt",
+        "trade_winds.txt",
+    ]
+    for filename in required_map_files:
+        if not (map_dir / filename).exists():
+            errors.append(f"Missing map/{filename}")
+
+    for directory in STALE_DIRS:
+        if (base / directory).exists():
+            errors.append(f"Stale generated directory still exists: {directory}")
+
+    expected_mirrors = launcher_checksum_mirror_names(base)
+    for directory in ("common", "history"):
+        root_text_files = {path.name for path in (base / directory).glob("*.txt")}
+        expected_root_files = expected_mirrors.get(directory, set())
+        if root_text_files != expected_root_files:
+            errors.append(
+                f"Root {directory}/*.txt launcher checksum mirrors do not match generated nested replace_path files: "
+                f"missing={sorted(expected_root_files - root_text_files)[:5]}, "
+                f"unexpected={sorted(root_text_files - expected_root_files)[:5]}"
+            )
+        for filename in sorted(root_text_files):
+            mirror_path = base / directory / filename
+            if mirror_path.read_text(encoding="utf-8") != "":
+                errors.append(f"Launcher checksum mirror must be empty: {directory}/{filename}")
+
+    decision_files = sorted(path.name for path in (base / "decisions").glob("*.txt"))
+    if decision_files != ["00_hex_decisions.txt"]:
+        errors.append(f"decisions/ must only contain 00_hex_decisions.txt, found: {decision_files[:5]}")
+
+    provinces_bmp = Image.open(map_dir / "provinces.bmp")
+    width, height = provinces_bmp.size
+    if width % 256 != 0 or height % 256 != 0:
+        errors.append("Map dimensions are not divisible by 256")
+    if provinces_bmp.mode != "RGB":
+        errors.append("provinces.bmp must be RGB")
+
+    definition_colors = {}
+    definition_text = (map_dir / "definition.csv").read_text(encoding="cp1252")
+    for line in definition_text.splitlines()[1:]:
+        if not line.strip():
+            continue
+        parts = line.split(";")
+        definition_colors[int(parts[0])] = tuple(int(part) for part in parts[1:4])
+
+    pixel_counts = Counter(iter_pixels(provinces_bmp))
+    allowed_colors = set(definition_colors.values())
+    extra_colors = set(pixel_counts) - allowed_colors
+    if extra_colors:
+        errors.append(f"provinces.bmp has colors not in definition.csv: {sorted(extra_colors)[:5]}")
+    for reserved_color in ((0, 0, 0), (255, 255, 255)):
+        if pixel_counts[reserved_color] > 0:
+            errors.append(f"provinces.bmp contains reserved color {reserved_color}")
+
+    for province_id, color in definition_colors.items():
+        if pixel_counts[color] == 0:
+            errors.append(f"Province {province_id} has no pixels in provinces.bmp")
+
+    default_map_text = (map_dir / "default.map").read_text(encoding="utf-8")
+    max_provinces_match = re.search(r"max_provinces\s*=\s*(\d+)", default_map_text)
+    expected_max_provinces = max(definition_colors) + 1
+    if not max_provinces_match:
+        errors.append("default.map is missing max_provinces")
+    elif int(max_provinces_match.group(1)) != expected_max_provinces:
+        errors.append(
+            "default.map max_provinces must equal highest generated province ID + 1 "
+            f"({expected_max_provinces})"
+        )
+
+    expected_ids = {province.province_id for province in provinces + technical_provinces}
+    land_ids = {province.province_id for province in provinces}
+    sea_ids = {province.province_id for province in technical_provinces}
+    if set(definition_colors) != expected_ids:
+        errors.append("definition.csv province IDs do not match generated land and technical sea IDs")
+
+    sea_starts_match = re.search(r"sea_starts\s*=\s*\{(?P<body>.*?)\}", default_map_text, flags=re.DOTALL)
+    if not sea_starts_match:
+        errors.append("default.map is missing sea_starts")
+    else:
+        sea_starts = {int(match) for match in re.findall(r"\b\d+\b", sea_starts_match.group("body"))}
+        if sea_starts != sea_ids:
+            errors.append("default.map sea_starts does not match generated technical sea IDs")
+
+    for filename in ("continent.txt", "area.txt", "region.txt", "superregion.txt"):
+        text = (map_dir / filename).read_text(encoding="utf-8")
+        if not text.strip():
+            errors.append(f"map/{filename} is empty")
+
+    continent_ids = numbers_from_file(map_dir / "continent.txt")
+    if not expected_ids.issubset(continent_ids):
+        errors.append("continent.txt does not contain every generated province ID")
+
+    area_ids = numbers_from_file(map_dir / "area.txt")
+    if not expected_ids.issubset(area_ids):
+        errors.append("area.txt does not contain every generated province ID")
+
+    region_text = (map_dir / "region.txt").read_text(encoding="utf-8")
+    if "hex_core_area" not in region_text or "hex_sea_area" not in region_text:
+        errors.append("region.txt does not reference both generated hex areas")
+
+    superregion_text = (map_dir / "superregion.txt").read_text(encoding="utf-8")
+    if "hex_region" not in superregion_text:
+        errors.append("superregion.txt does not reference hex_region")
+
+    climate_ids = numbers_from_file(map_dir / "climate.txt")
+    if not land_ids.issubset(climate_ids):
+        errors.append("climate.txt does not contain every land province ID")
+
+    positions_ids = {int(match) for match in re.findall(r"(?m)^(\d+)=", (map_dir / "positions.txt").read_text(encoding="utf-8"))}
+    if positions_ids != expected_ids:
+        errors.append("positions.txt province IDs do not match generated IDs")
+
+    terrain_text = (map_dir / "terrain.txt").read_text(encoding="utf-8")
+    for terrain_key in config["terrain_palette"]:
+        category = TERRAIN_SPECS[terrain_key]["category"]
+        if category not in terrain_text:
+            errors.append(f"terrain.txt is missing {category}")
+
+    tradenode_ids = numbers_from_file(base / "common" / "tradenodes" / "00_hex_tradenodes.txt")
+    if not land_ids.issubset(tradenode_ids):
+        errors.append("common/tradenodes/00_hex_tradenodes.txt does not contain every land province ID")
+
+    history_dir = base / "history" / "provinces"
+    history_files = {path.name for path in history_dir.glob("*.txt")}
+    expected_history_files = {f"{province.province_id} - {province.name}.txt" for province in provinces}
+    missing_history = expected_history_files - history_files
+    if missing_history:
+        errors.append(f"Missing deterministic province history files: {sorted(missing_history)[:5]}")
+    unexpected_history = history_files - expected_history_files
+    if unexpected_history:
+        errors.append(f"Unexpected province history files: {sorted(unexpected_history)[:5]}")
+
+    known_tags = generated_country_tags(base)
+    for source in history_dir.glob("*.txt"):
+        for referenced_tag in province_history_tag_references(source):
+            if referenced_tag not in known_tags:
+                errors.append(f"{source.name} references unknown tag {referenced_tag}")
+
+    for sea_id in sea_ids:
+        if list(history_dir.glob(f"{sea_id} -*.txt")):
+            errors.append(f"Technical sea province {sea_id} must not have province history")
+
+    debug = config["debug_country"]
+    tag = debug["tag"]
+    if tag not in known_tags:
+        errors.append(f"Missing generated country tag {tag}")
+    if not (base / "common" / "countries" / "Hex Universalis.txt").exists():
+        errors.append("Missing common/countries/Hex Universalis.txt")
+    country_history_path = base / "history" / "countries" / "HEX - Hex Universalis.txt"
+    if not country_history_path.exists():
+        errors.append("Missing history/countries/HEX - Hex Universalis.txt")
+    else:
+        country_history = country_history_path.read_text(encoding="utf-8")
+        required_country_tokens = [
+            "government = monarchy",
+            "add_government_reform = autocracy_reform",
+            f"technology_group = {debug['technology_group']}",
+            f"religion = {debug['religion']}",
+            f"primary_culture = {debug['primary_culture']}",
+            f"capital = {debug['capital_province_id']}",
+            'dynasty = "Grid"',
+        ]
+        for token in required_country_tokens:
+            if token not in country_history:
+                errors.append(f"HEX country history is missing {token}")
+
+    localisation = (base / "localisation" / "hex_universalis_l_english.yml").read_text(encoding="utf-8-sig")
+    for province_id in expected_ids:
+        if f"PROV{province_id}:" not in localisation:
+            errors.append(f"Missing localisation for PROV{province_id}")
+        if f"PROV_ADJ{province_id}:" not in localisation:
+            errors.append(f"Missing localisation for PROV_ADJ{province_id}")
+    if " HEX:" not in localisation or "HEX_ADJ:" not in localisation:
+        errors.append("Missing HEX localisation")
+    if "hex_startup_probe_title:" not in localisation or "hex_startup_probe_desc:" not in localisation:
+        errors.append("Missing HEX startup decision localisation")
+
+    if not (base / "gfx" / "flags" / "HEX.tga").exists():
+        errors.append("Missing HEX flag")
+    if not descriptor_path.exists():
+        errors.append("Installed .mod descriptor was not written")
+    else:
+        installed_replace_paths = descriptor_replace_paths(descriptor_path)
+        if installed_replace_paths != REPLACE_PATHS:
+            errors.append(
+                "Installed descriptor replace_path list does not match the startup-safe profile: "
+                f"{installed_replace_paths}"
+            )
+    local_descriptor = base / "descriptor.mod"
+    if local_descriptor.exists() and descriptor_replace_paths(local_descriptor) != REPLACE_PATHS:
+        errors.append("Local descriptor.mod replace_path list does not match the startup-safe profile")
+
+    for image_name, expected_mode in {
+        "terrain.bmp": "P",
+        "rivers.bmp": "P",
+        "trees.bmp": "P",
+        "heightmap.bmp": "L",
+        "world_normal.bmp": "RGB",
+    }.items():
+        image = Image.open(map_dir / image_name)
+        if image.mode != expected_mode:
+            errors.append(f"{image_name} mode is {image.mode}, expected {expected_mode}")
+
+    world_normal = Image.open(map_dir / "world_normal.bmp")
+    if world_normal.size != (width // 2, height // 2):
+        errors.append("world_normal.bmp is not exactly half the map size")
+
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Generate the Hex Universalis EU4 prototype mod.")
+    parser.add_argument("--config", type=Path, default=root_dir() / "tools" / "hex_map_config.json")
+    args = parser.parse_args()
+
+    base = root_dir()
+    config = load_config(args.config)
+    game_dir = find_eu4_install()
+    supported_version = detect_supported_version(game_dir)
+    provinces = build_provinces(config)
+    technical_provinces = build_technical_seas(config, provinces)
+
+    reset_generated_dirs(base)
+    ensure_dirs(
+        base,
+        [
+            "map",
+            "map/terrain",
+            "localisation",
+            "common/bookmarks",
+            "common/colonial_regions",
+            "common/country_tags",
+            "common/countries",
+            "common/tradenodes",
+            "common/great_projects",
+            "common/institutions",
+            "common/mercenary_companies",
+            "common/province_triggered_modifiers",
+            "common/trade_companies",
+            "decisions",
+            "history/provinces",
+            "history/countries",
+            "gfx/flags",
+        ],
+    )
+    write_decisions(base)
+    for directory in (
+        "common/bookmarks",
+        "common/colonial_regions",
+        "common/tradenodes",
+        "common/mercenary_companies",
+        "common/province_triggered_modifiers",
+        "common/trade_companies",
+        "common/great_projects",
+    ):
+        shadow_text_files(base, game_dir, directory)
+    copy_terrain_assets(base, game_dir)
+    generate_images(base, config, provinces, technical_provinces)
+    write_map_text_files(base, game_dir, config, provinces, technical_provinces)
+    write_history(base, config, provinces)
+    write_common_files(base, game_dir, config, provinces)
+    copy_special_country_files(base, game_dir)
+    write_localisation(base, config, provinces, technical_provinces)
+    write_launcher_checksum_mirrors(base)
+    write_descriptor_file(base / "descriptor.mod", descriptor_text(config, supported_version))
+    descriptor_path = install_mod_descriptor(base, config, supported_version)
+
+    errors = validate_generated(base, config, provinces, technical_provinces, descriptor_path)
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+
+    print(f"Generated {config['mod_name']} at {base}")
+    print(f"EU4 install: {game_dir}")
+    print(f"Supported version: {supported_version}")
+    print(f"Launcher descriptor: {descriptor_path}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

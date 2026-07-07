@@ -1,0 +1,18 @@
+#136 - Casablanca
+
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 3
+trade_goods = copper
+capital = "Casablanca"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFH
+	controller = QFH
+	add_core = QFH
+}

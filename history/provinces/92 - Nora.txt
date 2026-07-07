@@ -1,0 +1,18 @@
+#92 - Nora
+
+culture = saxon
+religion = orthodox
+hre = no
+base_tax = 3
+base_production = 5
+base_manpower = 3
+trade_goods = fish
+capital = "Nora"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDP
+	controller = QDP
+	add_core = QDP
+}

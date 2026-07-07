@@ -1,0 +1,18 @@
+#98 - Capella
+
+culture = saxon
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 2
+trade_goods = salt
+capital = "Capella"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDV
+	controller = QDV
+	add_core = QDV
+}

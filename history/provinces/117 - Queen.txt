@@ -1,0 +1,18 @@
+#117 - Queen
+
+culture = swedish
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 3
+trade_goods = cloth
+capital = "Queen"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEO
+	controller = QEO
+	add_core = QEO
+}

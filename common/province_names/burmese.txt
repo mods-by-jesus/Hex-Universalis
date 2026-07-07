@@ -1,0 +1,6 @@
+580 = "Kalaymyo"
+582 = "Mohnyin"
+583 = "Theinni"
+587 = "Kyaingtong"
+588 = "Mone"
+591 = "Dawei"

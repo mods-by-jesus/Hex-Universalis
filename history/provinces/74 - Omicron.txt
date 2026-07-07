@@ -1,0 +1,19 @@
+#74 - Omicron
+
+culture = cosmopolitan_french
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 2
+trade_goods = copper
+capital = "Omicron"
+is_city = yes
+discovered_by = western
+center_of_trade = 1
+
+0.1.1 = {
+	owner = QCX
+	controller = QCX
+	add_core = QCX
+}

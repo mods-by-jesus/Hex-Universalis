@@ -1,0 +1,9 @@
+605 = "Gia Dinh"
+606 = "Phang Rang"
+607 = "Qui Nhon"
+1022 = "Da Nang"
+
+613 = "Dong Kinh"
+616 = "Cao Bang"
+1016 = "Ha Tinh"
+610 = "Thanh Hoa"

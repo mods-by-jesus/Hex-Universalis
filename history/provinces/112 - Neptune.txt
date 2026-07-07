@@ -1,0 +1,18 @@
+#112 - Neptune
+
+culture = swedish
+religion = orthodox
+hre = no
+base_tax = 3
+base_production = 5
+base_manpower = 2
+trade_goods = salt
+capital = "Neptune"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEJ
+	controller = QEJ
+	add_core = QEJ
+}

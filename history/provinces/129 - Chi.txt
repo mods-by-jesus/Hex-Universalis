@@ -1,0 +1,18 @@
+#129 - Chi
+
+culture = andalucian
+religion = orthodox
+hre = no
+base_tax = 3
+base_production = 6
+base_manpower = 5
+trade_goods = cloth
+capital = "Chi"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFA
+	controller = QFA
+	add_core = QFA
+}

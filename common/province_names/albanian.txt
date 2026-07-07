@@ -1,0 +1,8 @@
+137 = "Dubrovniku"
+142 = "Korfuzi"
+143 = "Vlorë"
+144 = "Janinë"
+146 = "Athina"
+147 = "Thesalia"
+148 = "Selaniku"
+151 = "Kostandinopoja"

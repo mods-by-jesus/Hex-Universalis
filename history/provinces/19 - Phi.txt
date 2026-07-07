@@ -1,0 +1,18 @@
+#19 - Phi
+
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 3
+trade_goods = livestock
+capital = "Phi"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAU
+	controller = QAU
+	add_core = QAU
+}

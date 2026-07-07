@@ -1,0 +1,18 @@
+#46 - Delta
+
+culture = cosmopolitan_french
+religion = sunni
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 2
+trade_goods = iron
+capital = "Delta"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBV
+	controller = QBV
+	add_core = QBV
+}

@@ -1,0 +1,18 @@
+#80 - Union
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 5
+trade_goods = copper
+capital = "Union"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDD
+	controller = QDD
+	add_core = QDD
+}

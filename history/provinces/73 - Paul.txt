@@ -1,0 +1,18 @@
+#73 - Paul
+
+culture = english
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 5
+trade_goods = iron
+capital = "Paul"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCW
+	controller = QCW
+	add_core = QCW
+}

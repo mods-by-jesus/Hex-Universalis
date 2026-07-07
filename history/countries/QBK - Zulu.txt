@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = saxon
+capital = 35
+
+0.1.1 = {
+	monarch = {
+		name = "Zulu I"
+		dynasty = "of Zulu"
+		adm = 2
+		dip = 3
+		mil = 6
+	}
+}

@@ -1,0 +1,18 @@
+#37 - Eta
+
+culture = saxon
+religion = sunni
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 2
+trade_goods = naval_supplies
+capital = "Eta"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBM
+	controller = QBM
+	add_core = QBM
+}

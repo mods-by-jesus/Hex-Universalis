@@ -1,0 +1,18 @@
+#97 - Oslo
+
+culture = cosmopolitan_french
+religion = sunni
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 4
+trade_goods = iron
+capital = "Oslo"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDU
+	controller = QDU
+	add_core = QDU
+}

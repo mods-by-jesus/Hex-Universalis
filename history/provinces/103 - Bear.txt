@@ -1,0 +1,19 @@
+#103 - Bear
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 5
+base_manpower = 4
+trade_goods = iron
+capital = "Bear"
+is_city = yes
+discovered_by = western
+center_of_trade = 1
+
+0.1.1 = {
+	owner = QEA
+	controller = QEA
+	add_core = QEA
+}

@@ -1,0 +1,19 @@
+#31 - Sugar
+
+culture = saxon
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 3
+trade_goods = fish
+capital = "Sugar"
+is_city = yes
+discovered_by = western
+center_of_trade = 1
+
+0.1.1 = {
+	owner = QBG
+	controller = QBG
+	add_core = QBG
+}

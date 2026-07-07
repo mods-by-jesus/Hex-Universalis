@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = prussian
+capital = 3
+
+0.1.1 = {
+	monarch = {
+		name = "Tommy I"
+		dynasty = "of Tommy"
+		adm = 2
+		dip = 2
+		mil = 5
+	}
+}

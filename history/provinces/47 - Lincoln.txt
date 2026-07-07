@@ -1,0 +1,18 @@
+#47 - Lincoln
+
+culture = castillian
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+trade_goods = fish
+capital = "Lincoln"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBW
+	controller = QBW
+	add_core = QBW
+}

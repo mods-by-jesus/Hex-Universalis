@@ -1,0 +1,18 @@
+#43 - Thomas
+
+culture = andalucian
+religion = sunni
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 2
+trade_goods = iron
+capital = "Thomas"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBS
+	controller = QBS
+	add_core = QBS
+}

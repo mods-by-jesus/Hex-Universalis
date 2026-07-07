@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = saxon
+capital = 121
+
+0.1.1 = {
+	monarch = {
+		name = "Crater I"
+		dynasty = "of Crater"
+		adm = 4
+		dip = 6
+		mil = 2
+	}
+}

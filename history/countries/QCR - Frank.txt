@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = english
+capital = 68
+
+0.1.1 = {
+	monarch = {
+		name = "Frank I"
+		dynasty = "of Frank"
+		adm = 4
+		dip = 2
+		mil = 5
+	}
+}

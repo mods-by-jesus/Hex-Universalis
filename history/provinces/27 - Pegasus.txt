@@ -1,0 +1,18 @@
+#27 - Pegasus
+
+culture = andalucian
+religion = sunni
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 5
+trade_goods = naval_supplies
+capital = "Pegasus"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBC
+	controller = QBC
+	add_core = QBC
+}

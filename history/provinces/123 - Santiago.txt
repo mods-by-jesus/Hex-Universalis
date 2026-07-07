@@ -1,0 +1,18 @@
+#123 - Santiago
+
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 3
+trade_goods = salt
+capital = "Santiago"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEU
+	controller = QEU
+	add_core = QEU
+}

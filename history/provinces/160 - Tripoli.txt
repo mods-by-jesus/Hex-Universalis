@@ -1,0 +1,18 @@
+#160 - Tripoli
+
+culture = swedish
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 5
+base_manpower = 5
+trade_goods = grain
+capital = "Tripoli"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGF
+	controller = QGF
+	add_core = QGF
+}

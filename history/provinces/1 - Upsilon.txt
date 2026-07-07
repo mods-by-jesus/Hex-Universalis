@@ -1,0 +1,18 @@
+#1 - Upsilon
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 5
+trade_goods = naval_supplies
+capital = "Upsilon"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAA
+	controller = QAA
+	add_core = QAA
+}

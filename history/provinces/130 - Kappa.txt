@@ -1,0 +1,18 @@
+#130 - Kappa
+
+culture = cosmopolitan_french
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 2
+trade_goods = copper
+capital = "Kappa"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFB
+	controller = QFB
+	add_core = QFB
+}

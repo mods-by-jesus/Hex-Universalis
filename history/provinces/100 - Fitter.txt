@@ -1,0 +1,18 @@
+#100 - Fitter
+
+culture = andalucian
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 2
+trade_goods = salt
+capital = "Fitter"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDX
+	controller = QDX
+	add_core = QDX
+}

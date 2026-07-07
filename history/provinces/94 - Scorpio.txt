@@ -1,0 +1,18 @@
+#94 - Scorpio
+
+culture = cosmopolitan_french
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 4
+trade_goods = fur
+capital = "Scorpio"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDR
+	controller = QDR
+	add_core = QDR
+}

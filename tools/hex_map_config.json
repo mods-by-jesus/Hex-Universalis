@@ -1,0 +1,32 @@
+{
+  "mod_name": "Hex Universalis",
+  "mod_slug": "hex_universalis",
+  "version": "0.2",
+  "map": {
+    "width": 5632,
+    "height": 2048,
+    "grid_columns": 7,
+    "grid_rows": 7,
+    "orientation": "flat_top",
+    "hex_radius": 58,
+    "province_start_id": 1
+  },
+  "terrain_palette": [
+    "grasslands",
+    "savannah",
+    "woods",
+    "forest",
+    "hills",
+    "mountains",
+    "marsh",
+    "drylands"
+  ],
+  "countries": {
+    "religion": "catholic",
+    "technology_group": "western",
+    "idea_points": 150,
+    "centers_of_trade_per_continent": 2
+  },
+  "start_date": "0.1.1",
+  "end_date": "400.1.1"
+}

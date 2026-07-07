@@ -1,0 +1,18 @@
+#119 - Zeta
+
+culture = andalucian
+religion = sunni
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 4
+trade_goods = grain
+capital = "Zeta"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QEQ
+	controller = QEQ
+	add_core = QEQ
+}

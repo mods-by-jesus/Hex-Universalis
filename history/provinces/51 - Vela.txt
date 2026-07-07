@@ -1,0 +1,18 @@
+#51 - Vela
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 6
+base_manpower = 3
+trade_goods = cloth
+capital = "Vela"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCA
+	controller = QCA
+	add_core = QCA
+}

@@ -1,0 +1,18 @@
+#185 - Golf
+
+culture = saxon
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 4
+trade_goods = cloth
+capital = "Golf"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QHE
+	controller = QHE
+	add_core = QHE
+}

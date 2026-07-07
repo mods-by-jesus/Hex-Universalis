@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = prussian
+capital = 23
+
+0.1.1 = {
+	monarch = {
+		name = "Tare I"
+		dynasty = "of Tare"
+		adm = 4
+		dip = 1
+		mil = 1
+	}
+}

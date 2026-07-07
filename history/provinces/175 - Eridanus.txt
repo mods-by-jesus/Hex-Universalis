@@ -1,0 +1,18 @@
+#175 - Eridanus
+
+culture = saxon
+religion = sunni
+hre = no
+base_tax = 3
+base_production = 5
+base_manpower = 5
+trade_goods = iron
+capital = "Eridanus"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGU
+	controller = QGU
+	add_core = QGU
+}

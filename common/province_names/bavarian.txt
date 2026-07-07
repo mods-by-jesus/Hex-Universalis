@@ -1,0 +1,4 @@
+65 = "Minga"
+64 = "Landsad"
+132 = "Steiamoak"
+76 = "Soizbuag"

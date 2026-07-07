@@ -1,0 +1,154 @@
+hex_region_1 = {
+	areas = {
+		hex_c1_area_1
+		hex_c1_area_2
+		hex_c1_area_3
+		hex_c1_area_4
+		hex_c1_area_5
+		hex_c1_area_6
+		hex_c1_area_7
+	}
+}
+
+hex_region_2 = {
+	areas = {
+		hex_c2_area_1
+		hex_c2_area_2
+		hex_c2_area_3
+		hex_c2_area_4
+		hex_c2_area_5
+		hex_c2_area_6
+		hex_c2_area_7
+	}
+}
+
+hex_region_3 = {
+	areas = {
+		hex_c3_area_1
+		hex_c3_area_2
+		hex_c3_area_3
+		hex_c3_area_4
+		hex_c3_area_5
+		hex_c3_area_6
+		hex_c3_area_7
+	}
+}
+
+hex_region_4 = {
+	areas = {
+		hex_c4_area_1
+		hex_c4_area_2
+		hex_c4_area_3
+		hex_c4_area_4
+		hex_c4_area_5
+		hex_c4_area_6
+		hex_c4_area_7
+	}
+}
+
+hex_sea_region = {
+	areas = {
+		hex_sea_area_1
+		hex_sea_area_2
+		hex_sea_area_3
+		hex_sea_area_4
+		hex_sea_area_5
+		hex_sea_area_6
+		hex_sea_area_7
+		hex_sea_area_8
+		hex_sea_area_9
+		hex_sea_area_10
+		hex_sea_area_11
+		hex_sea_area_12
+		hex_sea_area_13
+		hex_sea_area_14
+		hex_sea_area_15
+		hex_sea_area_16
+		hex_sea_area_17
+		hex_sea_area_18
+		hex_sea_area_19
+		hex_sea_area_20
+		hex_sea_area_21
+		hex_sea_area_22
+		hex_sea_area_23
+		hex_sea_area_24
+		hex_sea_area_25
+		hex_sea_area_26
+		hex_sea_area_27
+		hex_sea_area_28
+		hex_sea_area_29
+		hex_sea_area_30
+		hex_sea_area_31
+		hex_sea_area_32
+		hex_sea_area_33
+		hex_sea_area_34
+		hex_sea_area_35
+		hex_sea_area_36
+		hex_sea_area_37
+		hex_sea_area_38
+		hex_sea_area_39
+		hex_sea_area_40
+		hex_sea_area_41
+		hex_sea_area_42
+		hex_sea_area_43
+		hex_sea_area_44
+		hex_sea_area_45
+		hex_sea_area_46
+		hex_sea_area_47
+		hex_sea_area_48
+		hex_sea_area_49
+		hex_sea_area_50
+		hex_sea_area_51
+		hex_sea_area_52
+		hex_sea_area_53
+		hex_sea_area_54
+		hex_sea_area_55
+		hex_sea_area_56
+		hex_sea_area_57
+		hex_sea_area_58
+		hex_sea_area_59
+		hex_sea_area_60
+		hex_sea_area_61
+		hex_sea_area_62
+		hex_sea_area_63
+		hex_sea_area_64
+		hex_sea_area_65
+		hex_sea_area_66
+		hex_sea_area_67
+		hex_sea_area_68
+		hex_sea_area_69
+		hex_sea_area_70
+		hex_sea_area_71
+		hex_sea_area_72
+		hex_sea_area_73
+		hex_sea_area_74
+		hex_sea_area_75
+		hex_sea_area_76
+		hex_sea_area_77
+		hex_sea_area_78
+		hex_sea_area_79
+		hex_sea_area_80
+		hex_sea_area_81
+		hex_sea_area_82
+		hex_sea_area_83
+		hex_sea_area_84
+		hex_sea_area_85
+		hex_sea_area_86
+		hex_sea_area_87
+		hex_sea_area_88
+		hex_sea_area_89
+		hex_sea_area_90
+		hex_sea_area_91
+		hex_sea_area_92
+		hex_sea_area_93
+		hex_sea_area_94
+		hex_sea_area_95
+		hex_sea_area_96
+		hex_sea_area_97
+		hex_sea_area_98
+		hex_sea_area_99
+		hex_sea_area_100
+		hex_sea_area_101
+		hex_sea_area_102
+	}
+}

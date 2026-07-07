@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = swedish
+capital = 70
+
+0.1.1 = {
+	monarch = {
+		name = "Challenger I"
+		dynasty = "of Challenger"
+		adm = 5
+		dip = 5
+		mil = 6
+	}
+}

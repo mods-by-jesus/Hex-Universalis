@@ -1,0 +1,87 @@
+# New World names
+
+893 = "Asahinoataruie"		# "House of the Rising Sun"
+
+#Sakhalin and Pacific islands
+1032 = {"Chishima Retto" "Shana" }
+1033 = {"Minami Karafuto" "Toyohara" }
+1034 = "Kamusasuka"
+
+#Korea
+732 = {"Kanko" "Kanko"}
+733 = {"Kokai Koshu" "Koshu"}
+734 = {"Genshu" "Genshu"}
+735 = {"Keijo" "Keijo"}
+736 = {"Shoshu" "Shoshu"}
+737 = {"Zenshu" "Zenshu"}
+1013 = {"Chusei Seishu" "Seishu"}
+
+
+#Taiwan
+738 = {"Tainan" "Tainan"}
+
+
+#Northern China
+687 = {"Nanyo" "Nanyo"}
+688 = {"Kaiho" "Kaiho"}
+689 = {"Kanchu" "Kanchu"}
+690 = {"Santo Seishu" "Seishu"}
+691 = {"Sainan" "Sainan"}
+692 = {"Kaikei" "Kaikei"}
+693 = {"Taigen" "Taigen"}
+694 = {"Heiyo" "Heiyo"}
+695 = {"Kakan" "Kakan"}
+696 = {"Hotei" "Hotei"}
+697 = {"Daido" "Daido"}
+698 = {"Neika" "Neika"}
+699 = {"Ranshu" "Ranshu"}
+700 = {"Seian" "Seian"}
+703 = {"Shotoku" "Shotoku"}
+707 = {"Gyokumon" "Gyokumon"}
+708 = {"Choeki" "Choeki"}
+
+
+#Southern China
+664 = {"Ryoun" "Ryoun"}
+665 = {"Chokei" "Chokei"}
+666 = {"Kainan Keishu" "Keishu"}
+667 = {"Koto Koshu" "Koshu"}
+668 = {"Omon" "Omon"}
+669 = {"Fukushu" "Fukushu"}
+670 = {"Kanshu" "Kanshu"}
+671 = {"Chosa" "Chosa"}
+672 = {"Buryo" "Buryo"}
+681 = {"Gisho" "Gisho"}
+682 = {"Busho" "Busho"}
+683 = {"Nansho" "Nansho"}
+684 = {"Sekko Koshu" "Koshu"}
+685 = {"Yoshu" "Yoshu"}
+686 = {"Ankei" "Ankei"}
+
+
+
+#Southwestern China
+661 = {"Dairi" "Dairi"}
+662 = {"Unnan" "Unnan"}
+663 = {"Konan" "Konan"}
+673 = {"Chinen" "Chinen"}
+674 = {"Kiyo" "Kiyo"}
+675 = {"Umo" "Umo"}
+679 = {"Seito" "Seito"}
+680 = {"Jukei" "Jukei"}
+
+
+#Vietnam
+610 = {"Seika" "Seika"}
+1016 = {"Kasei" "Kasei"}
+606 = {"Hanro" "Hanro"}
+607 = {"Kijin" "Kijin"}
+1022 = {"Dano" "Dano"}
+605 = {"Katei" "Katei"}
+613 = {"Tokei" "Tokei"}
+616 = {"Kohei" "Kohei"}
+
+
+#Manchuria
+704 = {"Neien" "Neien"}
+726 = {"Hoten" "Hoten"}

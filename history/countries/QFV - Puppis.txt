@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = cosmopolitan_french
+capital = 150
+
+0.1.1 = {
+	monarch = {
+		name = "Puppis I"
+		dynasty = "of Puppis"
+		adm = 2
+		dip = 1
+		mil = 4
+	}
+}

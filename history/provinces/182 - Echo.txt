@@ -1,0 +1,18 @@
+#182 - Echo
+
+culture = prussian
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+trade_goods = grain
+capital = "Echo"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QHB
+	controller = QHB
+	add_core = QHB
+}

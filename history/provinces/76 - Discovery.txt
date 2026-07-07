@@ -1,0 +1,18 @@
+#76 - Discovery
+
+culture = andalucian
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 2
+trade_goods = salt
+capital = "Discovery"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCZ
+	controller = QCZ
+	add_core = QCZ
+}

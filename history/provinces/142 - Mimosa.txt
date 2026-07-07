@@ -1,0 +1,18 @@
+#142 - Mimosa
+
+culture = saxon
+religion = orthodox
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 5
+trade_goods = grain
+capital = "Mimosa"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFN
+	controller = QFN
+	add_core = QFN
+}

@@ -1,0 +1,18 @@
+#5 - Cetus
+
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 4
+trade_goods = iron
+capital = "Cetus"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAE
+	controller = QAE
+	add_core = QAE
+}

@@ -1,0 +1,18 @@
+#89 - Lambda
+
+culture = cosmopolitan_french
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 4
+trade_goods = livestock
+capital = "Lambda"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDM
+	controller = QDM
+	add_core = QDM
+}

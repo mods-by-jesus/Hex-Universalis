@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = swedish
+capital = 112
+
+0.1.1 = {
+	monarch = {
+		name = "Neptune I"
+		dynasty = "of Neptune"
+		adm = 3
+		dip = 5
+		mil = 1
+	}
+}

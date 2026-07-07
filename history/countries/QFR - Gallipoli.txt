@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = saxon
+capital = 146
+
+0.1.1 = {
+	monarch = {
+		name = "Gallipoli I"
+		dynasty = "of Gallipoli"
+		adm = 6
+		dip = 2
+		mil = 2
+	}
+}

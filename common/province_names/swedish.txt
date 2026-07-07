@@ -1,0 +1,21 @@
+6 = "Skåne"
+10 = "Jämtland"
+12 = "Själland"
+15 = "Mittjylland"
+16 = "Bohuslän"
+32 = "Kexholm"
+33 = "Nöteborg"
+37 = "Livland"
+
+956 = "Nya Götheborg"
+957 = "Fort Kristina"
+962 = "Nya Elfsborg"
+
+
+1098 = "Sankta Helena"
+
+1096 = "Kap Verde"
+1095 = "Falklandsöarna"
+782 = "Eldslandet"
+367 = "Azorerna"
+1177 = { "Godahoppsudden" "Kapstaden" }

@@ -1,0 +1,19 @@
+#177 - Hercules
+
+culture = cosmopolitan_french
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 3
+trade_goods = fish
+capital = "Hercules"
+is_city = yes
+discovered_by = western
+center_of_trade = 1
+
+0.1.1 = {
+	owner = QGW
+	controller = QGW
+	add_core = QGW
+}

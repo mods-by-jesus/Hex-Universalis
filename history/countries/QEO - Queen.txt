@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = swedish
+capital = 117
+
+0.1.1 = {
+	monarch = {
+		name = "Queen I"
+		dynasty = "of Queen"
+		adm = 1
+		dip = 6
+		mil = 1
+	}
+}

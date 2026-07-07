@@ -1,0 +1,18 @@
+#67 - Uncle
+
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 2
+trade_goods = livestock
+capital = "Uncle"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCQ
+	controller = QCQ
+	add_core = QCQ
+}

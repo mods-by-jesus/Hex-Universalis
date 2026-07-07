@@ -1,0 +1,18 @@
+#40 - Alnitak
+
+culture = andalucian
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 4
+trade_goods = fur
+capital = "Alnitak"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBP
+	controller = QBP
+	add_core = QBP
+}

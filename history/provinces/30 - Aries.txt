@@ -1,0 +1,18 @@
+#30 - Aries
+
+culture = saxon
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 5
+trade_goods = wine
+capital = "Aries"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBF
+	controller = QBF
+	add_core = QBF
+}

@@ -1,0 +1,16 @@
+country_decisions = {
+	hex_startup_probe = {
+		potential = {
+			always = no
+		}
+		allow = {
+			always = no
+		}
+		effect = {
+			add_prestige = 0
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

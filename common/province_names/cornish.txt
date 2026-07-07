@@ -1,0 +1,6 @@
+233 = "Kernow" #Cornwall
+234 = "Belgae" #Hampshire
+236 = "Loundres" #London
+237 = "Rysoghen" #Oxford
+245 = "Evrek" #York
+373 = "Dulynn" #Dublin

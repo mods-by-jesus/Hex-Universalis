@@ -1,0 +1,18 @@
+#26 - Adam
+
+culture = castillian
+religion = orthodox
+hre = no
+base_tax = 3
+base_production = 5
+base_manpower = 5
+trade_goods = iron
+capital = "Adam"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBB
+	controller = QBB
+	add_core = QBB
+}

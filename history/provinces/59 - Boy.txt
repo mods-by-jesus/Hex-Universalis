@@ -1,0 +1,18 @@
+#59 - Boy
+
+culture = andalucian
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 2
+trade_goods = iron
+capital = "Boy"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCI
+	controller = QCI
+	add_core = QCI
+}

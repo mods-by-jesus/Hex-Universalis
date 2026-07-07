@@ -1,0 +1,18 @@
+#42 - Henry
+
+culture = saxon
+religion = sunni
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 2
+trade_goods = fur
+capital = "Henry"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBR
+	controller = QBR
+	add_core = QBR
+}

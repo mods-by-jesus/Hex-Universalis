@@ -1,0 +1,162 @@
+# Hex Universalis keeps the vanilla institution keys but removes old-map province references.
+
+feudalism = {
+	bonus = {
+	}
+	history = {
+		always = yes
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+renaissance = {
+	bonus = {
+	}
+	history = {
+		always = no
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+new_world_i = {
+	bonus = {
+	}
+	history = {
+		always = no
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+printing_press = {
+	bonus = {
+	}
+	history = {
+		always = no
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+global_trade = {
+	bonus = {
+	}
+	history = {
+		always = no
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+manufactories = {
+	bonus = {
+	}
+	history = {
+		always = no
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+enlightenment = {
+	bonus = {
+	}
+	history = {
+		always = no
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}
+industrialization = {
+	bonus = {
+	}
+	history = {
+		always = no
+	}
+	can_embrace = {
+		always = yes
+	}
+	embracement_speed = {
+		modifier = {
+			factor = 1
+			scale = yes
+			always = yes
+		}
+	}
+	ai_will_do = {
+		factor = 1
+	}
+}

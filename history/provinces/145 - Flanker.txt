@@ -1,0 +1,18 @@
+#145 - Flanker
+
+culture = swedish
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 5
+base_manpower = 2
+trade_goods = iron
+capital = "Flanker"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFQ
+	controller = QFQ
+	add_core = QFQ
+}

@@ -1,0 +1,18 @@
+#61 - Able
+
+culture = cosmopolitan_french
+religion = sunni
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 4
+trade_goods = cloth
+capital = "Able"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCK
+	controller = QCK
+	add_core = QCK
+}

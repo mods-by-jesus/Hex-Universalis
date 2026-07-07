@@ -1,0 +1,18 @@
+#172 - Taurus
+
+culture = swedish
+religion = sunni
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 4
+trade_goods = fish
+capital = "Taurus"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGR
+	controller = QGR
+	add_core = QGR
+}

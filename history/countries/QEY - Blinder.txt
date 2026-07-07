@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = english
+capital = 127
+
+0.1.1 = {
+	monarch = {
+		name = "Blinder I"
+		dynasty = "of Blinder"
+		adm = 1
+		dip = 2
+		mil = 6
+	}
+}

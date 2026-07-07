@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = catholic
+primary_culture = english
+capital = 166
+
+0.1.1 = {
+	monarch = {
+		name = "Sierra I"
+		dynasty = "of Sierra"
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

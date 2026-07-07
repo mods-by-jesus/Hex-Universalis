@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = saxon
+capital = 54
+
+0.1.1 = {
+	monarch = {
+		name = "Baltimore I"
+		dynasty = "of Baltimore"
+		adm = 3
+		dip = 6
+		mil = 2
+	}
+}

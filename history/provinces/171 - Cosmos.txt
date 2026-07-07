@@ -1,0 +1,18 @@
+#171 - Cosmos
+
+culture = english
+religion = sunni
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 2
+trade_goods = fish
+capital = "Cosmos"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGQ
+	controller = QGQ
+	add_core = QGQ
+}

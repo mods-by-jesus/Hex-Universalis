@@ -1,0 +1,18 @@
+#23 - Tare
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 3
+trade_goods = copper
+capital = "Tare"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAY
+	controller = QAY
+	add_core = QAY
+}

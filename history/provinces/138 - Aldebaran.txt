@@ -1,0 +1,18 @@
+#138 - Aldebaran
+
+culture = prussian
+religion = sunni
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 5
+trade_goods = wine
+capital = "Aldebaran"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFJ
+	controller = QFJ
+	add_core = QFJ
+}

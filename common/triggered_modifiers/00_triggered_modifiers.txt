@@ -1,0 +1,317 @@
+# Vanilla triggered modifiers reference old-map provinces and are
+# evaluated at campaign start. Stubbed out.
+
+east_indian_trade_route = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+custodian_of_the_two_holy_mosques = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+papal_subjugation = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+rapid_collapse_of_society = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+submission_to_emperor = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+counter_revolution = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+reaction = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+crusader = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+excommunication = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+pentarchy_mod = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+the_mandate_of_heaven = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+the_mandate_of_heaven_lost = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+ai_wants_chinese_capitals = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+lost_control_of_beijing = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+lost_control_of_nanjing = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+lost_control_of_canton = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+waging_war_for_china = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+hre_dominant_catholic = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+hre_dominant_protestant = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+hre_dominant_reformed = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+hre_dominant_hussite = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+synthetic_remnants = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+golden_age_of_piracy = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+great_peasants_war_triggered_modifier = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+great_peasants_war_concessions_triggered_modifier = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+pope_in_hre_triggered_modifier = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+italian_wars_triggered_modifier = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+defense_of_the_empire_modifier = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+judaism_yom_kippur_aspect_war_modifier = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+judaism_yom_kippur_aspect_defensive_war_modifier = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+ahmudan_system_attacker = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+ahmudan_system_defender = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+TIM_diwan_adm = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+TIM_diwan_dip = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}
+
+TIM_diwan_mil = {
+	potential = {
+		always = no
+	}
+	trigger = {
+		always = no
+	}
+}

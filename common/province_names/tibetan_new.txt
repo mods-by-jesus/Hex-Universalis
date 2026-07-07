@@ -1,0 +1,5 @@
+565 = "Paro"
+676 = "Shigatse"
+677 = "Lhasa"
+678 = "Tachienlu"
+705 = "Gyegu"

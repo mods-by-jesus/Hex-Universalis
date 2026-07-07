@@ -1,0 +1,18 @@
+#2 - Tango
+
+culture = cosmopolitan_french
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 4
+trade_goods = iron
+capital = "Tango"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAB
+	controller = QAB
+	add_core = QAB
+}

@@ -1,0 +1,18 @@
+#148 - Brother
+
+culture = prussian
+religion = sunni
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+trade_goods = salt
+capital = "Brother"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFT
+	controller = QFT
+	add_core = QFT
+}

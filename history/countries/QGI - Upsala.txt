@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = prussian
+capital = 163
+
+0.1.1 = {
+	monarch = {
+		name = "Upsala I"
+		dynasty = "of Upsala"
+		adm = 5
+		dip = 5
+		mil = 5
+	}
+}

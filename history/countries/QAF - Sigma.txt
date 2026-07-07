@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = saxon
+capital = 6
+
+0.1.1 = {
+	monarch = {
+		name = "Sigma I"
+		dynasty = "of Sigma"
+		adm = 4
+		dip = 2
+		mil = 2
+	}
+}

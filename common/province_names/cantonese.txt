@@ -1,0 +1,103 @@
+#China superregion
+
+660 = "Saiseungbannap" #Sibsongbanna
+661 = "Dailei" #Dali
+662 = "Wunnam" #Yunnan
+663 = "Kwongnam" #Guangnan
+664 = "Lingwun" #Lingyun
+665 = "Shiuhing" #Shiuhing
+666 = "Kingchow" #Kingchow
+667 = "Canton" #Canton
+668 = "Macau" #Macau
+669 = "Fukchow" #Fuzhou
+670 = "Gungchow" #Ganzhou
+671 = "Cheungsa" #Changsha
+672 = "Moling" #Wuling
+673 = "Junyuen" #Zhenyuan
+674 = "Kwaiyeung" #Guiyang
+679 = "Singdo" #Chengdu
+680 = "Chunghing" #Chongqing
+681 = "Yicheung" #Yichang
+682 = "Mocheung" #Wuchang
+683 = "Namcheung" #Nanchang
+684 = "Hongchow" #Hangzhou
+685 = "Yeungchow" #Yangzhou
+686 = "Onhing" #Anqing
+687 = "Namyeung" #Nanyang
+688 = "Hoifung" #Kaifeng
+689 = "Honjung" #Hanzhong
+690 = "Chingchow" #Qingzhou
+691 = "Jainam" #Jinan
+692 = "Waihing" #Huaiqing
+693 = "Taiyuen" #Taiyuan
+694 = "Pingyeung" #Pingyang
+695 = "Hawgan" #Hejian
+696 = "Boding" #Baoding
+697 = "Daitung" #Datong
+698 = "Ningha" #Ningxia
+699 = "Lanchow" #Lanzhou
+700 = "Sai-on" #Xi'an
+703 = "Singtak" #Chengde
+707 = "Yukmoon" #Yumen
+708 = "Jeungyik" #Zhangye
+#738 Sakam
+
+#Manchuria region
+704 = "Ningyuen" #Ningyuan
+726 = "Sumyeung" #Shenyang
+729 = "Baklik" #Bohori
+730 = "Gutlam" #Girin
+1033 = "Fuyipdo" #Sakhalin
+1048 = "Miugai" #Miyoo Gasan
+1049 = "Hoilanpau" #Haiilanboo
+1053 = "Hing-on" #Hinggan
+
+#Indochina region
+600 = "Daising" #Ayutthaya
+601 = "Sohawtai" #Sukhothai
+602 = "Chingloi" #Chiang Rai
+607 = "Sunchow" #Vijaya
+610 = "Chingfa" #Thanh Hoa
+613 = "Dungging" #Dong Kinh
+616 = "Goping" #Cao Bang
+1016 = "Hawjing" #Ha Tinh
+1022 = "Yin-gong" #Indrapura
+
+
+#Korea region
+732 = "Hamhing" #Hamheung
+733 = "Wongchow" #Hwangju
+734 = "Yuenchow" #Wonju
+735 = "Honsing" #Hanseong
+736 = "Seungchow" #Sangju
+737 = "Chuenchow" #Jeonju
+1013 = "Chingchow" #Cheongju
+
+#Japan region
+1012 = "Satmaw" #Satsuma
+1014 = "Funghau" #Bungo
+1015 = "Chungsing" #Okinawa
+1017 = "Chowfong" #Suo
+1018 = "Chutwan" #Izumo
+1019 = "Bawmaw" #Harima
+1020 = "Gingdo" #Kyoto
+1021 = "Sipjun" #Settsu
+1023 = "Yuetchin" #Echizen
+1024 = "Yuethau" #Echigo
+1025 = "Yuchin" #Uzen
+1026 = "Lukchin" #Rikuzen
+1027 = "Seungluk" #Hitachi
+1028 = "Mojong" #Musashi
+1029 = "Gapfei" #Kai
+1030 = "Meyjeung" #Owari
+1031 = "Seungchuen" #Kamikawa
+#1032 The Kurils
+
+#Others
+385 = "Tinfong" #Mecca
+534 = "Gulei" #Malabar
+558 = "Wasising" #Patna
+596 = "Moonlakga" #Malacca
+598 = "Panghang" #Pahang
+1203 = "Malamday" #Malindi
+1205 = "Mukkwatdochuk" #Mogadishu

@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = orthodox
+primary_culture = prussian
+capital = 80
+
+0.1.1 = {
+	monarch = {
+		name = "Union I"
+		dynasty = "of Union"
+		adm = 6
+		dip = 4
+		mil = 5
+	}
+}

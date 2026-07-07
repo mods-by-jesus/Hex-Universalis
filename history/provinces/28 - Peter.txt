@@ -1,0 +1,18 @@
+#28 - Peter
+
+culture = swedish
+religion = catholic
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 3
+trade_goods = iron
+capital = "Peter"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBD
+	controller = QBD
+	add_core = QBD
+}

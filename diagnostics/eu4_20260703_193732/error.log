@@ -1,0 +1,129 @@
+[dlc.cpp:254]: Invalid supported_version in  file: mod/ugc_2377113963.mod line: 11
+[dlc.cpp:254]: Invalid supported_version in  file: mod/ugc_2742244407.mod line: 11
+[dlc.cpp:254]: Invalid supported_version in  file: mod/ugc_2990971570.mod line: 6
+[localize.cpp:671]: Localization hash collision found, more info in text.log! Language: l_english
+[localize.cpp:671]: Localization hash collision found, more info in text.log! Language: l_english
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: common/00_hex_bookmarks.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: common/00_hex_bookmarks.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: common/00_hex_colonial_regions.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: common/00_hex_colonial_regions.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: common/00_hex_great_projects.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: common/00_hex_great_projects.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: common/00_hex_natives.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: common/00_hex_natives.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: common/00_hex_province_triggered_modifiers.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: common/00_hex_province_triggered_modifiers.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: common/00_hex_trade_companies.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: common/00_hex_trade_companies.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: common/00_hex_tradenodes.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: common/00_hex_tradenodes.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/HEX - Hex Universalis.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/HEX - Hex Universalis.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/NAT - Natives.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/NAT - Natives.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/PIR - Pirates.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/PIR - Pirates.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/REB - Rebel Scum.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/REB - Rebel Scum.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/1 - Hex 01.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/1 - Hex 01.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/10 - Hex 10.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/10 - Hex 10.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/11 - Hex 11.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/11 - Hex 11.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/12 - Hex 12.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/12 - Hex 12.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/13 - Hex 13.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/13 - Hex 13.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/14 - Hex 14.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/14 - Hex 14.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/15 - Hex 15.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/15 - Hex 15.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/16 - Hex 16.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/16 - Hex 16.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/17 - Hex 17.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/17 - Hex 17.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/18 - Hex 18.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/18 - Hex 18.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/19 - Hex 19.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/19 - Hex 19.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/2 - Hex 02.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/2 - Hex 02.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/20 - Hex 20.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/20 - Hex 20.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/21 - Hex 21.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/21 - Hex 21.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/22 - Hex 22.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/22 - Hex 22.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/23 - Hex 23.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/23 - Hex 23.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/24 - Hex 24.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/24 - Hex 24.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/25 - Hex 25.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/25 - Hex 25.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/26 - Hex 26.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/26 - Hex 26.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/27 - Hex 27.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/27 - Hex 27.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/28 - Hex 28.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/28 - Hex 28.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/29 - Hex 29.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/29 - Hex 29.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/3 - Hex 03.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/3 - Hex 03.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/30 - Hex 30.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/30 - Hex 30.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/31 - Hex 31.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/31 - Hex 31.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/32 - Hex 32.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/32 - Hex 32.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/33 - Hex 33.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/33 - Hex 33.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/34 - Hex 34.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/34 - Hex 34.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/35 - Hex 35.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/35 - Hex 35.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/36 - Hex 36.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/36 - Hex 36.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/37 - Hex 37.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/37 - Hex 37.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/38 - Hex 38.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/38 - Hex 38.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/39 - Hex 39.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/39 - Hex 39.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/4 - Hex 04.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/4 - Hex 04.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/40 - Hex 40.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/40 - Hex 40.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/41 - Hex 41.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/41 - Hex 41.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/42 - Hex 42.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/42 - Hex 42.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/43 - Hex 43.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/43 - Hex 43.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/44 - Hex 44.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/44 - Hex 44.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/45 - Hex 45.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/45 - Hex 45.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/46 - Hex 46.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/46 - Hex 46.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/47 - Hex 47.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/47 - Hex 47.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/48 - Hex 48.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/48 - Hex 48.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/49 - Hex 49.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/49 - Hex 49.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/5 - Hex 05.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/5 - Hex 05.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/50 - Hex Wasteland.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/50 - Hex Wasteland.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/6 - Hex 06.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/6 - Hex 06.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/7 - Hex 07.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/7 - Hex 07.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/8 - Hex 08.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/8 - Hex 08.txt
+[virtualfilesystem_physfs.cpp:1252]: Could not open file: history/9 - Hex 09.txt, error: not found
+[version.cpp:314]: Invalid file when updating checksum: history/9 - Hex 09.txt
+[countrydatabase.cpp:269]: HEX has less than 10 random leader names 
+[countrydatabase.cpp:272]: HEX has less than 10 random ship names 

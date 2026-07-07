@@ -1,0 +1,18 @@
+#167 - Aquila
+
+culture = castillian
+religion = orthodox
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 2
+trade_goods = fur
+capital = "Aquila"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGM
+	controller = QGM
+	add_core = QGM
+}

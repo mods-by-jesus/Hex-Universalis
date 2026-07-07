@@ -1,0 +1,19 @@
+#75 - Foxbat
+
+culture = andalucian
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = wine
+capital = "Foxbat"
+is_city = yes
+discovered_by = western
+center_of_trade = 1
+
+0.1.1 = {
+	owner = QCY
+	controller = QCY
+	add_core = QCY
+}

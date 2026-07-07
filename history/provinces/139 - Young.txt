@@ -1,0 +1,18 @@
+#139 - Young
+
+culture = english
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 6
+base_manpower = 2
+trade_goods = salt
+capital = "Young"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QFK
+	controller = QFK
+	add_core = QFK
+}

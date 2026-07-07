@@ -1,0 +1,53 @@
+# Generated hex country QDN (Bravo)
+
+graphical_culture = westerngfx
+
+color = { 51 205 46 }
+revolutionary_colors = { 20 20 20 }
+
+historical_idea_groups = {
+	defensive_ideas
+	economic_ideas
+	trade_ideas
+	administrative_ideas
+	quality_ideas
+	diplomatic_ideas
+	innovativeness_ideas
+	offensive_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	western_longbow
+}
+
+monarch_names = {
+	"Bravo #0" = 100
+	"Cartographer #0" = 40
+	"Surveyor #0" = 30
+	"Meridian #0" = 20
+	"Vertex #0" = 20
+	"Atlas #0" = 20
+	"Compass #0" = 10
+	"Radius #0" = 10
+	"Plotter #0" = 10
+	"Gridmaker #0" = 10
+}
+
+leader_names = {
+	Gridmaker Hexbinder Cartline Surveyor Axial Meridian Compass Plotter Radius Vertex Atlas
+}
+
+ship_names = {
+	"Bravo Pride" "Grid Runner" "Axial Star" "Cartographer" "Meridian" "Radius" "Vertex" "Compass" "Atlas" "Flat Top" "Sea Lane" "Basin Queen"
+}
+
+army_names = {
+	"Host of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of Bravo" "Basin Squadron" "Lane Patrol"
+}

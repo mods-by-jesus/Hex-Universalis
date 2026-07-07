@@ -1,0 +1,18 @@
+#33 - Sirius
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 4
+base_production = 6
+base_manpower = 4
+trade_goods = naval_supplies
+capital = "Sirius"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBI
+	controller = QBI
+	add_core = QBI
+}

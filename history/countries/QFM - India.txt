@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = saxon
+capital = 141
+
+0.1.1 = {
+	monarch = {
+		name = "India I"
+		dynasty = "of India"
+		adm = 2
+		dip = 4
+		mil = 5
+	}
+}

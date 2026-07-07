@@ -1,0 +1,18 @@
+#186 - Castor
+
+culture = saxon
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = cloth
+capital = "Castor"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QHF
+	controller = QHF
+	add_core = QHF
+}

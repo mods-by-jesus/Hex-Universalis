@@ -1,0 +1,18 @@
+#93 - Edison
+
+culture = saxon
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 5
+trade_goods = fish
+capital = "Edison"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QDQ
+	controller = QDQ
+	add_core = QDQ
+}

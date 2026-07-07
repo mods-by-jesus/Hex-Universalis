@@ -1,0 +1,18 @@
+#9 - Virgo
+
+culture = andalucian
+religion = sunni
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 4
+trade_goods = grain
+capital = "Virgo"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAI
+	controller = QAI
+	add_core = QAI
+}

@@ -1,0 +1,18 @@
+#52 - Denver
+
+culture = cosmopolitan_french
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 5
+base_manpower = 5
+trade_goods = cloth
+capital = "Denver"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCB
+	controller = QCB
+	add_core = QCB
+}

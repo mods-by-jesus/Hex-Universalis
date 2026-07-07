@@ -1,0 +1,18 @@
+#174 - Harry
+
+culture = prussian
+religion = orthodox
+hre = no
+base_tax = 3
+base_production = 6
+base_manpower = 5
+trade_goods = livestock
+capital = "Harry"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGT
+	controller = QGT
+	add_core = QGT
+}

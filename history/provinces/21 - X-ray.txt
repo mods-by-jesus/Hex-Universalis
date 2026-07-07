@@ -1,0 +1,18 @@
+#21 - X-ray
+
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 3
+base_production = 4
+base_manpower = 3
+trade_goods = grain
+capital = "X-ray"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QAW
+	controller = QAW
+	add_core = QAW
+}

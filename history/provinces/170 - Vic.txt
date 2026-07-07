@@ -1,0 +1,18 @@
+#170 - Vic
+
+culture = castillian
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 6
+base_manpower = 3
+trade_goods = grain
+capital = "Vic"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGP
+	controller = QGP
+	add_core = QGP
+}

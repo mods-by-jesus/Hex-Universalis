@@ -1,0 +1,18 @@
+#39 - Regulus
+
+culture = swedish
+religion = catholic
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 5
+trade_goods = wine
+capital = "Regulus"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QBO
+	controller = QBO
+	add_core = QBO
+}

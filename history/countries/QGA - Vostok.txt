@@ -1,0 +1,17 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 1
+technology_group = western
+religion = sunni
+primary_culture = saxon
+capital = 155
+
+0.1.1 = {
+	monarch = {
+		name = "Vostok I"
+		dynasty = "of Vostok"
+		adm = 4
+		dip = 2
+		mil = 5
+	}
+}

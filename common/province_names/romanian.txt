@@ -1,0 +1,6 @@
+156 = "Timis"
+157 = "Bihor"
+158 = "Mures"
+268 = "Suceava"
+157 = "Oradea"
+155 = "Bichis"

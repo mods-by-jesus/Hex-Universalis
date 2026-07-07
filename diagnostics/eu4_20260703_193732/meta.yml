@@ -1,0 +1,21 @@
+# Crash Information
+AppName: EUIV 
+AppVersion: EU4 v1.37.5.0 Inca 
+SCMBranch: HEAD 
+SCMCommit: 835bfdf8ca24c291a1b3f1b5bc72d47e7df1ae18 
+SCMTimeStamp: "2024-10-03 10:50:26 +0200" 
+DateTime: "2026-07-03 19:37:32" 
+BuildType: Release 
+Platform: Windows 
+Architecture: 64-bit 
+OperatingSystem: Windows 10 x86_64 
+SystemLanguage: ru 
+CPUModel: 12th Gen Intel(R) Core(TM) i5-12400F 
+CPUSpeed: 0 
+CPUPhysicalCores: 6 
+CPULogicalCores: 12 
+SystemMemory: 32597 
+LaunchArguments: --enabletelemetry --gdpr-compliant --paradox-account-userid="" --pdx-launcher-session-token="" 
+
+# Application Specific Data 
+Mods: mod/hex_universalis.mod 

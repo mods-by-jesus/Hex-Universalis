@@ -1,0 +1,35 @@
+#England
+233 = "Cernyw" #Cornwall
+234 = "Caerwynt" #Hampshire
+236 = "Llundain" #London
+237 = "Rhydychen" #Oxford
+240 = "Powys" #Shrewsbury
+245 = "Efrog" #York
+235 = "Dofr" #Kent
+244 = "Gwersyllbom" #Lancashire
+247 = "Manceinion" #Cumbria
+246 = "Castellnewydd" #Northumberland
+239 = "Caerloyw" #Gloucester
+238 = "Dwrdu" #Essex
+243 = "Lindo" #Lincoln
+#Scotland
+249 = "Aeron" #Ayrshire
+248 = "Lleuddiniawn" #Lothain
+253 = "Ynysoedd Heledd" #Outer Hebrides
+250 = "Moryd Gweryd" #Perth
+369 = "Ynysoedd Erch" #Orkney
+252 = "Llynness" #Inverness
+#Ireland
+373 = "Dulyn" #Dublin
+372 = "Gogledd Iwerddon" #Tyrone
+#Wales
+241 = "Morgannwg" #Glamorgan
+#Patagonia
+785 = "Lle Cul"
+#Misc
+168 = "Norddmandi" #Caen
+167 = "Abersyn" #Caux
+174 = "Gwasgwyn" #Gascogne
+112 = "Fenis" #Venezia
+118 = "Rhufain" #Rome
+379 = "Caersalem" #Jerusalem

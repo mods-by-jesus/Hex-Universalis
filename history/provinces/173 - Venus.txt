@@ -1,0 +1,18 @@
+#173 - Venus
+
+culture = castillian
+religion = sunni
+hre = no
+base_tax = 6
+base_production = 3
+base_manpower = 5
+trade_goods = salt
+capital = "Venus"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QGS
+	controller = QGS
+	add_core = QGS
+}

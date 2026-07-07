@@ -1,0 +1,18 @@
+#69 - Jam
+
+culture = andalucian
+religion = catholic
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 3
+trade_goods = fur
+capital = "Jam"
+is_city = yes
+discovered_by = western
+
+0.1.1 = {
+	owner = QCS
+	controller = QCS
+	add_core = QCS
+}
